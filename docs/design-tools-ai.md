@@ -19,6 +19,7 @@
 | [Craft Launcher](https://github.com/storytold/craft-launcher) | Open-source desktop launcher and manager for the Storytold Craft Apps suite in pure Rust. |
 | [DeckCraft](https://getartcraft.com/apps/deckcraft) | Open-source presentation and dynamic slide show design app built in pure Rust. |
 | [DesignCraft](https://getartcraft.com/apps/designcraft) | Open-source page layout and desktop publishing editor in pure Rust (InDesign alternative). |
+| [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) | Free, source-available (PolyForm Shield) desktop app for interface design, built in Rust. Opens and saves `.fig` files and includes a local MCP server for AI coding agents. |
 | [EffectCraft](https://getartcraft.com/apps/effectcraft) | Open-source motion graphics and visual effects compositing tool in pure Rust (After Effects alternative). |
 | [FigCraft](https://getartcraft.com/apps/figcraft) | Open-source interface design and interactive prototyping tool in pure Rust (Figma alternative). |
 | [FilmCraft](https://getartcraft.com/apps/filmcraft) | Open-source nonlinear video editor built from scratch in pure Rust (Premiere alternative). |
