@@ -131,6 +131,7 @@
 | [PixelArtHive](https://pixelarthive.com/) | Free browser-based pixel art toolkit for converting images to pixel art, nearest-neighbor upscaling, sprite sheets, and custom palettes. Runs locally with no sign-up. |
 | [PixCleaner](https://www.pixcleaner.com/) | Accurate and hassle free background removal tool |
 | [Pixlr](https://www.pixlr.com/) | Online photo editor |
+| [Play Color by Number](https://playcolorbynumber.com/) | Free, zero-upload browser studio for converting photos into pixel or vector SVG color-by-number artwork and printable PDF worksheets. |
 | [Pryzm](https://pryzm.design) | Browser studio for backgrounds and textures, with a free plan. |
 | [Ray.so](https://ray.so/) | Online tool to create beautiful images of your code. |
 | [RemoveBG](https://www.remove.bg/) | Remove image backgrounds |
