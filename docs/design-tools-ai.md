@@ -128,6 +128,7 @@
 | [Photo Creator](https://photos.icons8.com/creator) | Create your own photos instead of searching for stock |
 | [Photopea](https://www.photopea.com) | An Online Photoshop editor |
 | [Pic2Vector](https://pic2vector.com/) | Free browser-based converter that traces PNG, JPG, and WebP images into SVG vectors; runs locally with WebAssembly, no upload or account. |
+| [Picorn Halftone Effect](https://picorn.com/halftone-effect) | Free browser tool that turns a photo into a CMYK halftone with adjustable dot size, rosettes and paper tone; runs locally, PNG or JPG export. First download without an account. |
 | [PixelArtHive](https://pixelarthive.com/) | Free browser-based pixel art toolkit for converting images to pixel art, nearest-neighbor upscaling, sprite sheets, and custom palettes. Runs locally with no sign-up. |
 | [PixCleaner](https://www.pixcleaner.com/) | Accurate and hassle free background removal tool |
 | [Pixlr](https://www.pixlr.com/) | Online photo editor |
