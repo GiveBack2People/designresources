@@ -133,6 +133,7 @@
 | [Pixlr](https://www.pixlr.com/) | Online photo editor |
 | [Play Color by Number](https://playcolorbynumber.com/) | Free, zero-upload browser studio for converting photos into pixel or vector SVG color-by-number artwork and printable PDF worksheets. |
 | [Pryzm](https://pryzm.design) | Browser studio for backgrounds and textures, with a free plan. |
+| [Qiayan SVG Layer Extractor](https://tools.qiayanai.com/tools/svg-layer-extractor/) | Export each named top-level group of a layered SVG as a separate SVG in a ZIP archive, retaining shared definitions. |
 | [Ray.so](https://ray.so/) | Online tool to create beautiful images of your code. |
 | [RemoveBG](https://www.remove.bg/) | Remove image backgrounds |
 | [Scrollbar.app](https://scrollbar.app) | Simple online editor for creating custom CSS scrollbars |
