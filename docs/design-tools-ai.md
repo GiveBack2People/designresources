@@ -251,6 +251,7 @@
 | [Plerdy UX & Usability Testing](https://chromewebstore.google.com/detail/plerdy-ux-usability-testi/cdbneippcpjnpjenabkgfljgpjmamobg) | Chrome extension for analyzing user behavior and optimizing site UX with heatmaps. |
 | [PolyGlyph](https://polyglyph.io/) | AI-powered SVG generation and editing tool with in-browser vector manipulation. |
 | [Render AI](https://www.rendair.ai/) | AI rendering tool that transforms sketches into realistic architectural visualizations. |
+| [Seele AI](https://www.seeles.ai/) | Turn a game idea into a playable scene, adjust the level layout and share a web build for playtesting. |
 | [State of AI in Design](https://www.stateofaidesign.com/) | Annual research report on how AI tools are transforming design workflows, craft, and team structures. |
 | [Tost](https://tost.ai/) | Directory of free generative AI tools for images, videos, and 3D assets. |
 | [Unblurimage.Ai](https://unblurimage.ai/) | Online AI utility for unblurring and sharpening photos with no sign-up required. |
