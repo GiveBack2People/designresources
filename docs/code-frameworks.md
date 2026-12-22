@@ -187,6 +187,7 @@
 | [Vanta.js](https://www.vantajs.com/) | Animated website backgrounds in a few lines of code. |
 | [Velocity.js](https://velocityjs.org/) | Velocity is a lightweight animation engine with the same API as jQuery's $.animate() |
 | [Vivus](https://maxwellito.github.io/vivus/) | Vivus is a lightweight JavaScript class (with no dependencies) that allows you to animate SVGs, giving them the appearence of being drawn. |
+| [WebGPU storm clouds](https://github.com/anriku-ventures/webgpu-storm-clouds) | A JavaScript library for drawing volumetric clouds and lightning on a canvas. The demo includes a WGSL shader viewer and flashing effects. |
 | [wow.js](https://wowjs.uk/) | Reveal Animations When You Scroll. |
 
 ## JS Chart Libraries
