@@ -129,6 +129,7 @@
 | [Gradientos](https://www.gradientos.app/) | Find and test gradients easily. |
 | [Happy Hues](https://www.happyhues.co/) | Happy Hues is a color palette inspiration site that features beautiful color combinations for designers and developers. |
 | [HEX Color Codes](https://hexcolorcodes.org/) | It gets HTML color codes, Hex color codes, RGB and HSL values with our color picker, color chart and HTML color names. |
+| [Hex Color Picker](https://z-ax.com/hexcolor/) | Free online hex color picker: pick a color, copy its HEX, RGB and HSL codes and see matching shades, with a companion Android app. |
 | [HTML Color Codes](https://htmlcolorcodes.com/) | Get HTML color codes, Hex color codes, RGB and HSL values with our color picker, color chart and HTML color names |
 | [HTML CSS Color](https://www.htmlcsscolor.com/) | Free online Color (USA) or Colour (British) tools: information, gradient generator, color wheels etc. |
 | [Huemint](https://huemint.com/) | Huemint uses machine learning to create unique color schemes for your brand, website or graphic |
