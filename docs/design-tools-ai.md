@@ -106,6 +106,7 @@
 | [Flex Malven](https://flexbox.malven.co/) | A flexbox grid cheatsheet to reference when working with flexbox |
 | [Fotor](https://www.fotor.com/) | Photo editor and design maker |
 | [Framer](https://www.framer.com/) | Is prototyping tool for teams |
+| [Free Bubble Letters](https://freebubbleletters.org/) | Browser-based printable bubble letters generator with 3 bubble fonts, outline or color styles, one-letter-per-page banner mode, and free PDF export with no sign-up. |
 | [Get Waves](https://getwaves.io/) | A free SVG wave generator to make unique SVG waves for web design |
 | [GetAvataaars](https://getavataaars.com/) | Fun and Colorful free avatars web generator tool by Fang-Pen Lin using Pablo Stanley sketch library |
 | [Glass UI](https://ui.glass/generator) | A modern CSS UI library based on the glassmorphism design principles that will help you quickly design and build beautiful websites and applications. |
