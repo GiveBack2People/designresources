@@ -149,6 +149,7 @@
 | [Vectr](https://vectr.com/) | Free vector graphics software |
 | [Visily](https://www.visily.ai) | Tool that empowers *non-designers* to design web and mobile app mockups |
 | [Visme](https://www.visme.co/) | Create presentations, infographics and more |
+| [WarpImage DTF Halftone Generator](https://warpimage.com/tools/halftone-generator) | Browser-based halftone preview with shirt-color knockout and adjustable dot settings; free proof PNG downloads, paid print-ready 300 DPI exports. |
 | [Whimsical](https://whimsical.com/) | Wireframes, diagrams and more (4 free) |
 | [Whiteboard](https://witeboard.com/) | Online drawing tool |
 | [Windframe](https://www.devwares.com/windframe/) | A tool to rapidly prototype and build stunning websites using Tailwind CSS (Free & Premium) |
