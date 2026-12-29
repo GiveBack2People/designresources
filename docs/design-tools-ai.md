@@ -83,6 +83,7 @@
 | :--- | :--- |
 | [Animoto Video Maker](https://animoto.com/apps/online-video-maker) | Make videos online |
 | [Blobmaker](https://www.blobmaker.app/) | Blobmaker is a free generative design tool, to help you quickly create random, unique, and organic-looking SVG shapes. |
+| [Bunny Sign](https://sign.bunnypdf.com/signature-generator/) | Draw a handwritten signature and export it as a transparent PNG for use in layouts. |
 | [Calc Generator](https://fpece.com/calc-generator) | Tool for easily creating precise Calc() CSS functions |
 | [Carbon](https://carbon.now.sh) | Create and share beautiful images of your source code by typing or drop a file. |
 | [Cartoon Photo](https://cartoon.pho.to/) | Turn photos into cartoons |
@@ -262,6 +263,7 @@
 | Resource | Description |
 | :--- | :--- |
 | [BulkResizePhotos](https://bulkresizephotos.com/) | Bulk image resizing, compression & converting that perform all the tasks within the browser (It works offline) |
+| [Bunny Cleaner HEIC to JPG](https://bunnycleaner.com/heic-to-jpg/) | Convert up to ten HEIC or HEIF photos to JPEG locally and save individual files or a ZIP archive. |
 | [CompressImage.io](https://compressimage.io) | Compress JPG and PNG images. No Limits. Bulk Conversion. Convert to WebP. Works Offline |
 | [CompressJPEG](https://compressjpeg.com/) | Compress JPEG images with size even greater than 5MB |
 | [CompressNow](https://compressnow.com/) | JPEG, GIF, PNG Compression |
