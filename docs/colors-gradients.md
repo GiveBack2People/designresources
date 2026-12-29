@@ -8,6 +8,7 @@
 
 | Resource | Description |
 | :--- | :--- |
+| [24 Retro Color Palettes](https://musepool.art/en/blog/retro-color-palettes) | Color palettes taken from vintage posters and prints made between 1895 and 1962, with hex codes and CSS variables to copy. |
 | [Mesh Gradient Generator](https://www.learnui.design/tools/mesh-gradient-generator.html) | Web-based tool for creating mesh gradients with noise and exporting SVGs for Figma. |
 | [Adobe Color](https://color.adobe.com/create/color-wheel) | Create color palettes, extract gradients from images, etc. |
 | [Adobe Color Stock](https://color.adobe.com/explore) | Discover current color trends in different industries from the creative communities on Behance and Adobe Stock |
