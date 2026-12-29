@@ -319,6 +319,7 @@
 | [Elementz](https://elementz.style/) | A React Component library for buliding modern applications easily & quickly. |
 | [Evergreen](https://evergreen.segment.com/) | Design system for React |
 | [Framer Motion](https://www.framer.com/motion/) | A React library to power production-ready animations. |
+| [Gelatin UI](https://gelatinui.com/) | React components and blocks with live previews and editable source through shadcn. Includes free and Pro items. |
 | [Gestalt](https://github.com/pinterest/gestalt) | A set of React UI components that supports Pinterest’s design language. |
 | [Grommet](https://v2.grommet.io/) | mobile first UI component library |
 | [HeroUI - Previously NextUI](https://www.heroui.com/) | Beautiful, fast and modern React UI library that allows you to create beatiful websites regardless of your design experience. |
