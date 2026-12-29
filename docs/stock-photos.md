@@ -9,29 +9,18 @@
 | Resource | Description |
 | :--- | :--- |
 | [Adobe Stock (Free Collection)](https://stock.adobe.com/free) | Curated collection of high-resolution royalty-free photos, vectors, and video clips (requires Adobe account). |
-| [Art Station](https://www.artstation.com/marketplace/game-dev?section=trending&q=photo%20pack&page=2) | ArtStation marketplace for game dev photo packs and texture resources |
-| [Art Station](https://www.artstation.com/marketplace/game-dev/resources/photography/abstract-fx) | ArtStation marketplace section for photography abstract effects and FX resources |
-| [ArtStation](https://www.artstation.com/marketplace/game-dev/resources/photography/hdri?section=free) | ArtStation marketplace section for free HDRI environment maps and lighting resources. |
 | [artstation.com](https://www.artstation.com/marketplace/p/5VVO1/sunflecks-shadows-brushes-for-photoshop) | Photoshop brush pack featuring window shadows and sunfleck effects. |
-| [artstation.com](https://www.artstation.com/marketplace/game-dev?section=trending&q=photo%20bashing) | ArtStation marketplace for trending photo bashing resources |
-| [artstation.com](https://www.artstation.com/marketplace/game-dev/resources/photography/cutout/sky) | ArtStation marketplace for sky cutout photography resources |
-| [artstation.com](https://www.artstation.com/marketplace/game-dev/resources/photography/reference/sky) | ArtStation marketplace for sky reference photography resources |
 | [Behance](https://www.behance.net/galleries/photography) | Behance curated gallery showcasing photography projects across landscape, portrait, and automotive genres. |
-| [Behance](https://www.behance.net/search/projects?search=free+photo+effect&tracking_source=typeahead_nav_direct&) | Adobe's creative portfolio platform for discovering free photo effect projects and designer showcases. |
 | [Braun Designs](https://www.flickr.com/photos/dasprogramm/albums/72157633204567755/with/6523571693) | Flickr photo album showcasing classic Braun household product designs by Dieter Rams' team. |
 | [Children's Book Illustration](https://www.flickr.com/photos/britishlibrary/albums/72157638906393085/) | British Library's Flickr collection of digitized public domain children's book illustrations. |
-| [Creative Cloud](https://creativecloud.adobe.com/discover/article/six-free-gradient-maps-for-photoshop?locale=en) | Collection of six free gradient map presets for Adobe Photoshop. |
+| [Creative Cloud](https://creativecloud.adobe.com/discover/article/six-free-gradient-maps-for-photoshop) | Collection of six free gradient map presets for Adobe Photoshop. |
 | [Creative Market](https://creativemarket.com/photos) | Marketplace for design assets including high-quality stock photos from independent creators |
-| [Cube Brush](https://cubebrush.co/marketplace?q=%20Photo%20Bashing) | Marketplace for 2D stock photos, textures, and reference images for digital art and design. |
-| [cubebrush.co](https://cubebrush.co/marketplace?categories=2D%20assets:stock%20photos&resource=2D%20assets) | Marketplace for 2D stock photos, textures, and reference images for digital art and design. |
-| [Death to Stock](https://www.deathtothestockphoto.com/) | Premium membership for trend-focused stock photos and video with monthly fresh content |
 | [Doodlewash](https://doodlewash.com/free-reference-photos-for-artists/) | Doodlewash collection of free reference photos for artists |
 | [Free Stock Textures](https://freestocktextures.com/) | Library of free high-resolution textures across categories like wood, metal, grunge, and stone. |
 | [graphicriver.net](https://graphicriver.net/photoshop+effect-in-graphics) | GraphicRiver marketplace for Photoshop effects, add-ons and photo editing tools |
 | [graphicriver.net](https://graphicriver.net/add-ons/photoshop/actions/photo-effects) | GraphicRiver marketplace for Photoshop actions and photo effect presets |
 | [Mixkit](https://mixkit.co/free-stock-art/) | Free stock illustration library with beautiful art for websites, marketing, and creative projects. |
 | [Mockup Photos](https://mockup.photos/) | Free high-quality device and product mockup photography with smart object templates. |
-| [Motion Elements](https://www.motionelements.com/free/stock-footage) | Free stock video footage library offering over 8,000 royalty-free clips for video production. |
 | [P.Re](https://www.photorestore.io/) | AI-powered photo tool to colorize, restore, and remove backgrounds from images. |
 | [Pexels](https://www.pexels.com/it-it/) | Free stock photo and video library with high-quality royalty-free images shared by creators worldwide. |
 | [Ph VIP](https://photoshopvip.net/115273#tip1) | Curated collection of Japanese designer resource packs and assets. |
@@ -39,19 +28,14 @@
 | [Photo Gradient](https://photogradient.com/) | Online tool for generating mesh gradients and color palettes from uploaded photographs. |
 | [Photocatch](https://www.photocatch.app/) | Photogrammetry software that creates 3D models from multiple photographs. |
 | [Photographer 5](https://sites.google.com/view/photographer-5-documentation/lights/light-gobos-and-ies) | Documentation for Photographer 5 add-on covering light gobo textures and IES profile usage. |
-| [Photoshablon](https://photoshablon.com/search?q=paper+texture&search_button=) | Photoshablon search results for paper texture resources |
+| [Photoshablon](https://photoshablon.com/) | Russian library of Photoshop resources and textures. |
 | [Photoshop Vip](https://photoshopvip.net/114278) | PhotoshopVIP article featuring Japanese brush calligraphy and design resources |
 | [PhotoshopVIP](https://photoshopvip.net/category/freebies/brush) | PhotoshopVIP blog category with free Photoshop brush downloads and design resources |
 | [Shot Kit](https://shotkit.com/photography-youtube-channels/#Best_Photography_Inspiration_YouTube_Channels) | Youtube channels |
 | [Studio AAA](https://studioaaa.com/product-category/photoshop-files/gradient-maps/) | Studio AAA collection of Photoshop gradient map presets |
 | [Supply Family](https://supply.family/product-category/graphics/photoshop-effects/) | Supply Family collection of Photoshop effects and design resources |
 | [The Noun Project](https://thenounproject.com/photos/) | The Noun Project photo collection offering royalty-free stock photography |
-| [Unsplash](https://unsplash.com/ko/s/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8/pattern) | Free stock photo library with a curated collection of pattern images for creative design use. |
-| [Unsplash](https://unsplash.com/s/photos/seamless-texture) | Free stock photos of seamless textures available for search and download on Unsplash. |
-| [Unsplash 2](https://unsplash.com/ko/s/%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8/seamless-pattern) | Free royalty-free seamless pattern stock photos available on the Unsplash photography platform. |
-| [Unsplash Texture Collection](https://unsplash.com/ko/s/%EC%82%AC%EC%A7%84/texture) | Free high-resolution texture photos available on the Unsplash stock photography platform. |
-| [Vexus](https://vexus.digital/collections/photoshop-plugins) | Premium handcrafted Photoshop plugins and UXP-based creative design add-ons |
-| [Videohive](https://videohive.net/category/stock-footage) | Videohive marketplace for stock video footage |
+| [Vexus](https://vexus.digital/collections/photoshop-plugins) | Photoshop plugins, including the free DuoTone plugin. |
 | [Vray Material Library Free Download I Origastock](https://www.origastock.com/3d-materials/vray-material-library.html) | All-in-one AI prompt builder platform for generating creative prompts for AI image generation. |
 | [You Work for Them](https://www.youworkforthem.com/photos) | Marketplace for stock photos, fonts and design assets from independent creators |
 | [YWFT Stock Designers](https://www.youworkforthem.com/stock-designers) | Directory of royalty-free graphic designers offering vectors, mockups, brushes, and templates. |
@@ -92,7 +76,6 @@
 | [PxHere](https://pxhere.com/) | Free Images & Free stock photos - PxHere |
 | [Realistic Shots](https://realisticshots.com/) | Free high-resolution stock photos |
 | [Saxifraga](https://www.freenatureimages.eu) | Free nature images |
-| [scienceimage](https://scienceimage.csiro.au/) | Image library specializing in science and nature photography |
 | [SkitterPhoto](https://skitterphoto.com/) | Free high-resolution stock photography |
 | [Stability AI](https://stability.ai) | Open-source AI image generation models, available locally or via hosted platforms |
 | [StockSnap](https://stocksnap.io/) | Free stock photos with new images added daily, free from copyright restrictions |

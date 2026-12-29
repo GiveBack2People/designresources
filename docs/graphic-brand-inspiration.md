@@ -12,17 +12,16 @@
 
 | Resource | Description |
 | :--- | :--- |
-| [Humanscale Design Toolkit](https://eu.humanscale.com/resources/designer-toolkit/design-files.cfm?&category=seating) | Ergonomic seating design files |
-| [/storyboard - sakugabooru](https://www.sakugabooru.com/post?tags=storyboard) | Storyboard animation frame database |
+| [Humanscale Design Toolkit](https://eu.humanscale.com/resources/designer-toolkit/design-files.cfm?category=seating) | Ergonomic seating design files |
+| [Sakugabooru](https://www.sakugabooru.com/) | Database of animation clips, storyboards, and production materials. |
 | [0010x0010](https://www.instagram.com/0010x0010/) | Animation and motion design works on Instagram. |
 | [2.4gb texture pack](https://www.patreon.com/posts/free-40k-pack-92583321) | 20 paper texture Photoshop files |
 | [A-nrd](https://www.a-nrd.com/) | Heavy, Materic, Textures |
-| [Ade Hanft](https://www.instagram.com/ade3/reels/?hl=en) | Animation using printed media - IG |
+| [Ade Hanft](https://www.instagram.com/ade3/reels/) | Animation using printed media - IG |
 | [Adobe Creative Cloud](https://creativecloud.adobe.com/cc/discover/free-assets?filter=illustration) | Free Adobe illustration assets |
 | [Adobe Exchange](https://exchange.adobe.com/) | Official marketplace for Adobe Creative Cloud extensions, plugins, and workflow integrations for Photoshop, Illustrator, and Premiere. |
 | [Adobe Express](https://www.adobe.com/express/create/print/flyer) | Online flyer design and print tool |
 | [Adobe Podcast](https://podcast.adobe.com/) | AI-powered audio recording enhancement tool. |
-| [AE River](https://aeriver.com/add-ons/after-effects-scripts/) | After Effects scripts and motion graphic add-ons. |
 | [Agama materials](https://agama.itch.io/agama-materials) | PBR material creation software |
 | [Alex 4D](https://alex4d.com/animationtransitions) | FCPX animation transitions resource |
 | [Alien Valley](https://alienvalley.com/freebies/) | Free design mockups and resources |
@@ -38,43 +37,32 @@
 | [Are.na Collection](https://www.are.na/ivan-kostriukov/paper-wju5457e2j4) | Curated collection of high-resolution paper textures on Are.na. |
 | [Are.na Motion design collection](https://www.are.na/justin-platnar/mo-xggjr36jh1q) | Motion design collection channel |
 | [Art of the Menu](https://www.underconsideration.com/artofthemenu/) | Showcasing creative menu designs from around the world |
-| [Art station](https://www.artstation.com/marketplace/game-dev/resources/dev-tools/plugins?section=trending&softwares=maya) | Maya plugin marketplace on ArtStation |
 | [Art Station](https://www.artstation.com/marketplace/p/3yAy/free-surface-imperfections-pack) | Free surface imperfections pack (ArtStation) |
-| [Art Station](https://www.artstation.com/marketplace/p/5zLN/huge-atlas-pack-250-foliage-spice-decals) | Foliage and spice decal atlas pack on ArtStation (Not Free). |
-| [Art Station](https://www.artstation.com/marketplace/game-dev?section=trending&q=Parallax%20OSL) | Parallax OSL shader resources |
-| [Art Station](https://www.artstation.com/search?sort_by=relevance&query=vdm%20) | VDM brush marketplace search |
-| [Art Station](https://www.artstation.com/marketplace/game-dev?section=trending&softwares=unreal-engine) | Unreal Engine marketplace on ArtStation |
-| [Art Station](https://www.artstation.com/marketplace/game-dev/resources?q=Skies+Pack&section=free) | Free sky pack resources |
 | [Art with Antonio](https://www.youtube.com/@ArtWithAntonio) | YouTube channel with art tutorials |
 | [Art - The Design Files](https://thedesignfiles.net/section/art) | Australian art news and features |
-| [artstation.com](https://www.artstation.com/marketplace/p/a5Xq/huge-6k-atlas-pack-40-types-16-bit) | Atlas pack featuring 16-bit foliage textures (Not Free). |
-| [artstation.com](https://www.artstation.com/marketplace/game-dev?section=trending&q=PNG%2FMasked%20Reference%20Pack) | PNG and masked reference packs on ArtStation |
-| [artstation.com](https://www.artstation.com/marketplace/game-dev/resources/animation-effects) | ArtStation Animation and Effects marketplace |
 | [ASCII Art Generator](https://www.asciii.com/) | Online generator for creating ASCII text animations and art. |
 | [Audo Compenhagen](https://audocph.com/) | Danish design and lifestyle brand |
 | [Bagel by Bytedance](https://huggingface.co/spaces/ByteDance-Seed/BAGEL) | Edit images using text instructions. |
 | [BaselineHQ](https://baselinehq.com/) | Introductory graphic design education and course platform. |
 | [Best Cafe Designs](https://bestcafedesigns.com/) | Cafe design inspiration directory |
 | [Best designs on x](https://bestdesignsonx.com/bylorenzodesign/status/2002001469768081510) | Curated design posts showcase |
-| [Beyond the Game](https://www.beyondthegame.tv/store) | Motion design asset store on Beyond the Game |
 | [Biodesign Challenge](https://www.biodesignchallenge.org/) | Biodesign education competition program |
 | [Blender Addons](https://addons.cgdive.com/) | Curated Blender addon directory |
 | [Blender Interplanetary System](https://bis.interplanety.org/) | Blender material library addon |
-| [BLK Market](https://blkmarket.com/product-category/gradients/-) | Gradient packs and creative graphic design assets (Not Free). |
-| [Booth](https://booth.pm/en/search/clip%20studio) | Clip Studio asset marketplace on Booth |
-| [Booth](https://booth.pm/ko/search/AfterEffects) | After Effects assets marketplace |
+| [BLKMARKET](https://blkmarket.com/shop) | Graphics, PSD, and mockup downloads, some of them free. |
+| [BOOTH](https://booth.pm/en) | Japanese marketplace for free and paid Clip Studio brushes, templates, and 3D assets. |
 | [Brands In Motion](https://www.brandsinmotion.xyz/) | Motion branding resources platform |
 | [Bulbfish Design](https://bulbfish.design/) | Mockups and graphic assets |
 | [CAD Emachine](https://cad.emachineshop.com/#/) | Free browser-based CAD for custom part design |
 | [Calligraphr](https://www.calligraphr.com/en/) | Create a font from your handwriting |
 | [Canva](https://www.canva.com/flyers/) | Online flyer design templates |
-| [Casual Archivist](https://docs.google.com/spreadsheets/d/1lyvVIqdGW78vftPu3rBUUqHfiFPltYntCLPUbkWxYew/edit?pli=1&gid=855006151#gid=855006151) | Archive Design collections  |
+| [Casual Archivist](https://docs.google.com/spreadsheets/d/1lyvVIqdGW78vftPu3rBUUqHfiFPltYntCLPUbkWxYew/edit?gid=855006151#gid=855006151) | Archive Design collections  |
 | [CGHeven](https://cgheven.com/assets/vdbs) | VDB volume asset store on CGHeven |
 | [CG自習部屋](https://cgjishu.net/) | Japanese CG production blog sharing tutorials and plugins. |
 | [Chaos Vrscans](https://download.chaos.com/vrscans) | Scanned materials for V-ray/Corona |
 | [Character Designs](https://www.characterdesigns.com/) | Free reference photo library of human poses and costumes for artists. |
-| [chittco](https://instagram.com/chittco?igshid=NzZlODBkYWE4Ng==) | Graphic design and branding process documentation on Instagram. |
-| [cinematerial.com](https://www.cinematerial.com/posters?y=1940-1970&c=1&pc=us&f=us) | Vintage movie poster database |
+| [chittco](https://instagram.com/chittco) | Graphic design and branding process documentation on Instagram. |
+| [CineMaterial](https://www.cinematerial.com/posters) | Movie poster database. |
 | [cj.cawley.design](https://www.instagram.com/cj.cawley.design/reels/) | Design reels on Instagram |
 | [color scale generator](https://hihayk.github.io/scale/#4/6/50/80/-51/67/20/14/1D9A6C/29/154/108/white) | Color scale generator tool |
 | [Commarts](https://www.commarts.com/competitions) | Communication Arts international design and advertising competitions. |
@@ -84,7 +72,7 @@
 | [David Finch](https://www.youtube.com/@DavidFinchartist) | YouTube channel with figure drawing tutorials |
 | [DeepMotion](https://deepmotion.com/) | AI motion capture animation tool |
 | [Degreeless.Design](https://www.degreeless.design/) | Product design learning resources |
-| [Derlot](https://www.derlot.com/collections) | Australia, Europe N. America |
+| [Derlot](https://www.derlot.com/collections) | Furniture and lighting for airports, civic, and education spaces. |
 | [Design & Paper](https://www.designandpaper.com/topics/paper/) | Paper and printing inspiration blog |
 | [Design Addict](https://designaddict.com/) | Design industry news and directory |
 | [Design and Paper](https://www.designandpaper.com/topics/paper-branding-packaging/) | Branding and packaging stories |
@@ -99,14 +87,10 @@
 | [Design Milk](https://design-milk.com/) | Modern design magazine and shop |
 | [Design Originals](https://designoriginals.club/resources) | Design resources club community |
 | [Design Principles](https://principles.design/) | Design principles reference library |
-| [Design Repo](https://designrepo.in/) | Curated design inspiration and news |
 | [Design Resources](https://designresourc.es/) | Design inspiration and resource collection |
 | [Design School - Learn Design with Canva](https://www.canva.com/designschool/) | Free graphic design tutorials and educational courses by Canva. |
-| [Design Seeds](https://www.design-seeds.com/?m=1) | Free design courses and tutorials |
-| [Design Spells](https://www.designspells.com/) | Color palette inspiration from nature |
-| [Design Syndrome](https://designsyndrome.com/blogs/techandbooks/creative-workstation-component-recommendations-updated-2024) | Pinterest design inspiration board |
-| [Design Syndrome](https://designsyndrome.com/collections/freebies) | Free design assets and resources |
-| [Design Syndrome](https://designsyndrome.com/collections/design-assets?filter.p.m.custom.asset_type=Gradient+Maps) | Gradient map collection on Design Syndrome |
+| [Design Spells](https://www.designspells.com/) | Collection of micro-interactions, easter eggs, and small design details. |
+| [Design Syndrome](https://designsyndrome.com/blogs/techandbooks/creative-workstation-component-recommendations-updated-2024) | Article recommending components for a creative workstation. |
 | [Design Syndrome](https://www.youtube.com/@design.syndrome) | Design asset and tutorial YouTube channel |
 | [Design Systems Repo](https://designsystemsrepo.com/) | Curated design system examples collection |
 | [Design Things](https://www.designthings.info/) | Curated design inspiration collection |
@@ -114,18 +98,13 @@
 | [Designer Mill](https://www.designermill.com/) | Free design resources and templates |
 | [Designer Pricing Sheet](https://docs.google.com/spreadsheets/d/19c5HPHap-RkOFnAsveB19HngLVowYn4IoTOgZr7D3OA/edit?gid=0#gid=0) | Designer pricing rate spreadsheet |
 | [Designercize](https://designercize.com/) | Timed design prompt generator for whiteboard exercises. |
-| [Designerfeed](https://designerfeed.me/) | Aggregated design projects feed |
-| [Designhacks](https://designhacks.online/) | Design tutorials and resource collection |
 | [Designs CAD](https://designscad.com/) | CAD design resource library |
 | [Designspiration](https://www.designspiration.com/explore/) | Visual inspiration by topic exploration |
-| [Designstripe](https://designstripe.com/search/illustrations) | Free customizable vector illustrations library |
-| [Designtex](https://shop.designtex.com/picnic/?sku=3002-802) | Upholstery fabric product shop |
+| [Designtex](https://shop.designtex.com/picnic/) | Upholstery fabric product shop |
 | [Desiree](https://www.desiree.com/it/prodotti/letti) | Designer Italian bed collections |
-| [deviantart.com](https://www.deviantart.com/search?q=y2k+png) | Y2K PNG sticker collection on DeviantArt |
-| [Diemme](https://www.diemmeoffice.com/prodotti/) | Color memory game for designers |
+| [Diemme](https://www.diemmeoffice.com/prodotti/) | Italian office chairs and furniture. |
 | [Document - Design Holy Grail](https://docs.google.com/document/d/1CGuBZOfhzFgBMTCBdJYX1tscYNXK-GXoZYewXu49Jb0/edit#heading=h.52iiyhgrqmtd) | Comprehensive design resources document |
-| [Dora Studio](https://trydorastudio.com/) | AI Animation creator |
-| [Dreadlabs](https://www.dreadlabs.net/) | Design resources shop with textures, vectors, and tutorials |
+| [Dreadlabs](https://www.dreadlabs.net/freebies/) | Free textures, vectors, and design downloads from Dreadlabs. |
 | [Drippity](https://www.drippity.ca/services) | Creative email marketing and newsletter design studio. |
 | [Dropmark](https://rescat.dropmark.com/) | Curated bookmark collection of typography and font resources. |
 | [Eco Medy](https://www.instagram.com/eco.medy/) | IG Channels on sustainability Green Designs |
@@ -135,41 +114,36 @@
 | [Ennismore](https://ennismore.com/) | Global hospitality and lifestyle brand collective creating bespoke hotels and restaurants. |
 | [Eternal Family](https://www.instagram.com/eternalfamilytv) | Archive of surrealist animations and stop-motion videos on Instagram. |
 | [Ethan Becker](https://www.youtube.com/@EthanBecker70) | YouTube channel with art tutorials |
-| [Fab](https://www.fab.com/search?q=vdm) | Marketplace search results for VDM sculpting brushes and skin textures. |
 | [FacePoke](https://huggingface.co/spaces/jbilcke-hf/FacePoke) | Interactive AI tool to adjust head orientation and facial expressions in images. |
 | [Fake Clients](https://fakeclients.com/graphicdesign) | Practice design brief generator for graphic designers. |
 | [FCPX](https://fcpxfullaccess.com/) | FCPX plugin and resource marketplace |
-| [ff.cn](https://www.ff.cn/inspiration) | Chinese visual design inspiration and project showcase platform. |
-| [Filter Grade](https://filtergrade.com/product-category/after-effects-templates/) | Marketplace for After Effects video templates and motion graphics (Not Free). |
 | [Flickr Archive Spreadsheet](https://docs.google.com/spreadsheets/d/1psWduzRxBHzi-aKD_McSM4P7eNO8wHhANCrus_uo6e8/edit?gid=770506321#gid=770506321) | Archive Design collections  |
-| [Flipped Normals](https://www.artstation.com/marketplace/game-dev/assets?q=decals&section=free) | Free game decal assets |
-| [Flyerwrk](https://www.flyerwrk.com/en-us/collections/add-ons) | Graphic design add-ons and texture overlays for designers (Not Free). |
+| [Flyerwrk](https://www.flyerwrk.com/freebies) | Free textures, brushes, and mockups from Flyerwrk. |
 | [Folio illustration agency](https://folioart.co.uk/) | London-based illustration agency representing international commercial artists. |
-| [Footer Design](https://www.footer.design/) | Food photography collection |
-| [Fora Space](https://www.foraspace.com/london-workspaces) | Interesting editorials on office space design |
+| [Footer Design](https://www.footer.design/) | Curated gallery of website footers. |
+| [Fora Space](https://www.foraspace.com/london-workspaces) | Flexible workspaces in London. |
 | [Free Design Resources](https://freedesignresources.net/tag/gradient/) | Free gradient design resources |
-| [Frezza](https://www.frezza.com/) | AI collaborative workspace |
-| [Fromupnorth](https://se.pinterest.com/fromupnorth/) | Pinterest , Zekadesign |
+| [Frezza](https://www.frezza.com/) | Italian office furniture. |
+| [Fromupnorth](https://se.pinterest.com/fromupnorth/) | Design inspiration boards on Pinterest. |
 | [Fulya Genç Design](https://www.instagram.com/fulyagencdesignstudio) | Naive, loose brushwork, Trattoria |
 | [Future Materials](https://futurematerials.co/) | Materials and surfaces inspiration |
 | [Galerie 123](https://www.galerie123.com/en/original-vintage-poster/?genres=A) | search designers, cities, topics |
 | [George Kempster](https://www.instagram.com/gk.dsn/) | Postage stamp graphic design concepts and illustrations on Instagram. |
 | [Gin -](https://www.instagram.com/ginyboi/reels/) | He is a design genius and has some great tips |
-| [GitHub - donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Curated list of design systems |
+| [System Design Primer](https://github.com/donnemartin/system-design-primer) | Guide to designing large-scale software systems. |
 | [github.com](https://github.com/MohamedYoussouf/Design-Resources) | Repository of curated design tools, assets, and learning materials. |
-| [github.com](https://github.com/selfishprimate/curated-design-resources) | Curated collection of design inspiration, icons, and development tools. |
 | [github.com](https://github.com/darelova/Awesome-Design-Resources-List) | Comprehensive awesome list of free resources for designers. |
-| [github.com](https://github.com/rohitg00/awesome-claude-design) | Claude Design system inspirations collection |
-| [github.com](https://github.com/VoltAgent/awesome-claude-design) | Claude Design system inspirations collection |
+| [Awesome Claude Design (rohitg00)](https://github.com/rohitg00/awesome-claude-design) | Claude Design prompts grouped by aesthetic, with video teardowns. |
+| [Awesome Claude Design (VoltAgent)](https://github.com/VoltAgent/awesome-claude-design) | 68 ready-to-use design systems in DESIGN.md format. |
 | [github.com](https://github.com/travisvn/awesome-claude-skills) | Curated Claude Skills resources collection |
 | [Good Brief](https://goodbrief.io/) | Random design brief generator for practicing creative projects. |
-| [Google Design](https://design.google/) | Creative design brief generator |
-| [Grado](https://www.gradodesign.com/category/categories/) | Online gradient image creator tool |
+| [Google Design](https://design.google/) | Design stories and resources from Google, including Material Design. |
+| [Grado](https://www.gradodesign.com/category/categories/) | Contemporary furniture collections. |
 | [Grads V2 - Charco Design](https://www.charco.design/grads-v2) | Gradient collection by Charco Design. |
 | [Graphic Design Keywords](https://medium.muz.li/50-rad-graphic-design-keywords-on-pinterest-savee-it-and-are-na-1d939be91e12) | 50+ graphic design keyword inspirations |
 | [Green Designs](https://www.instagram.com/greendesigns_/) | Instagram profile showcasing sustainable design |
 | [Habitat](https://www.instagram.com/habitat.wnetrza/) | Minimal warm, modern, colorful |
-| [Handwritter](https://handwrittner.com/) | Create a font from your handwriting |
+| [Handwrittner](https://handwrittner.com/) | Turns typed text into handwritten notes. |
 | [Hatria](https://www.hatria.com/elenco-prodotti/) | Nice Colored toilets |
 | [Herman Miller](https://www.hermanmiller.com/en_gb/resources/) | Ergonomic office design resources |
 | [Hotel Designs.net](https://hoteldesigns.net/reviews/) | Hotel design reviews and news |
@@ -177,14 +151,13 @@
 | [huggingface.co](https://huggingface.co/docs/lerobot/en/hope_jr) | Hugging face open source robot |
 | [Humanscale](https://www.humanscale.com/) | Ergonomic workplace products, seating, and design files. |
 | [IcoMoon](https://icomoon.io/) | Custom icon font generator and free vector icon library. |
-| [Identity Designed](https://identitydesigned.com/) | SVG icon editor and font tool |
+| [Identity Designed](https://identitydesigned.com/) | Showcase of brand identities from around the world. |
 | [Illustration X](https://www.illustrationx.com/artists) | International illustration agency representing commercial artists. |
 | [Illustration.Lol](https://www.illustration.lol/) | Global directory of illustrators agency |
 | [Ilmio Design](https://www.ilmio.design/hoteles) | Art Deco, Colorful |
 | [Imagine That](https://www.instagram.com/_____imaginethat/) | Surreal folk illustrations and imaginative artwork on Instagram. |
-| [Indieground Design](https://indieground.net/shop-category/freebies/) | Free design resources and assets |
 | [Info Designers](https://www.infodesigners.eu/graphic-design-competitions/1) | International directory of graphic design competitions, awards, and calls for entry. |
-| [Ink and Texture](https://ikedabarry.com/InkTex/inks/) | Graphic design competitions directory |
+| [Ink and Texture](https://ikedabarry.com/InkTex/inks/) | Ink and texture collection. |
 | [Inspiration Design Resource](https://www.inspirationdesignresource.com/) | Curated design inspiration resources hub |
 | [instagram.com](https://www.instagram.com/restaurantandbardesignawards) | Restaurant Bar Design Awards |
 | [instagram.com](https://www.instagram.com/megosu) | Independent Designers Database  |
@@ -197,7 +170,7 @@
 | [Interspectacula](https://www.instagram.com/interspectacula) | Designs in VR, for public spaces |
 | [Ira Design](https://iradesign.io/illustrations/characters) | Customizable open-source illustration kit by Creative Tim. |
 | [Isolspace](https://isolspace.it/it/) | Free illustration character sets |
-| [jackwatsondesigns](https://www.instagram.com/jackwatsondesigns/?hl=en) | look for Day 1-21 videos in reels |
+| [jackwatsondesigns](https://www.instagram.com/jackwatsondesigns/) | look for Day 1-21 videos in reels |
 | [Janberry Design](https://makerworld.com/en/@janberrrydesign) | YouTube motion design tutorials |
 | [Japan Design](https://japan-design.jp/design/0125/) | Japanese design blog covering calligraphy and Photoshop resources |
 | [Japan Package Design Awards](https://www.jpda.or.jp/en/award) | Biannual Japanese packaging design competition and award archive. |
@@ -205,11 +178,10 @@
 | [Julia Trotti](https://www.youtube.com/@juliatrotti) | Photography tutorials, portrait shoots, and camera reviews on YouTube. |
 | [Julie W Design](https://www.youtube.com/@juliewdesign) | YouTube channel with design tutorial videos |
 | [Kami EXP](https://www.instagram.com/kami.exp/reels/) | Y2K aesthetic surrealism and retro 2000s animation on Instagram. |
-| [Kashan Solidworks](https://www.instagram.com/kashan_solidworks/?hl=en) | SolidWorks mechanical design tutorials and CAD models on Instagram. |
+| [Kashan Solidworks](https://www.instagram.com/kashan_solidworks/) | SolidWorks mechanical design tutorials and CAD models on Instagram. |
 | [KE Outdoor Design](https://www.keoutdoordesign.com/it-it/pergole/) | Aluminum pergola outdoor solutions |
 | [Kele Zero](https://www.instagram.com/kele.zero/) | Animation using printed media - IG |
 | [Kingston Lafferty Design](https://roisinlafferty.com/projects/category/commercial) | Retro, Iconic, curves, Marble |
-| [Kurosu](https://kurosu.co/all-access) | Premium video editing assets bundle |
 | [Layers Design](https://layers.design/) | Visual agency and mockup assets |
 | [Leibal](https://leibal.com/) | Minimal design publication and store |
 | [LINE Design System](https://designsystem.line.me/) | LINE messaging design system |
@@ -221,7 +193,7 @@
 | [Magic Map Material & Maker (M⁴)](https://www.fab.com/listings/12c3745b-f70b-473c-b8c4-1a3f93674494) | Unreal Engine material creation and texture baking tool on Fab. |
 | [Manuel Lariño](https://www.instagram.com/mlarino/reels/) | Geometric animations |
 | [Martex](https://www.martex.it/it/prodotti/pannelli-divisori-freestanding-per-ufficio/) | Office partition panels |
-| [María Medem -](https://www.instagram.com/mariamedem/reels/?hl=en) | Ultra minimal colorful clean animations |
+| [María Medem -](https://www.instagram.com/mariamedem/reels/) | Ultra minimal colorful clean animations |
 | [Material ConneXion](https://www.materialconnexion.com/) | Material database and insights |
 | [Material Maker](https://www.materialmaker.org/materials?type=material) | Procedural material generator |
 | [Materialize](https://boundingboxsoftware.com/materialize/) | Free tool for generating PBR texture maps from a single source image. |
@@ -232,7 +204,7 @@
 | [Mechanism Pluss](https://www.instagram.com/mechanism_pluss/) | Instagram profile showcasing mechanism and motion designs |
 | [Media Monopoly](https://mediamonopoly.co/) | Curated media and design resource platform |
 | [Mesh Gradient](https://meshgradient.com/) | Create mesh gradients |
-| [Mesh2Motion](https://mesh2motion.org/) | Create mesh gradients |
+| [Mesh2Motion](https://mesh2motion.org/) | Browser tool for animating 3D models. |
 | [Meta Design Blog](https://design.facebook.com/blog/) | Design studio Instagram |
 | [Metademo Lab](https://sketch.metademolab.com/canvas) | AI-powered tool bringing children's drawings and sketches to life with animation. |
 | [Mews Design System](https://www.mews.design/latest/welcome-eumfLxWD) | Mews product design system |
@@ -240,62 +212,45 @@
 | [Microsoft Design Blog](https://microsoft.design/) | Microsoft design toolkits |
 | [Minted Weddings](https://www.minted.com/wedding) | Independent designer wedding invitations and stationery collections. |
 | [Mitch Lally](https://www.youtube.com/@MitchLally) | Photography, filmmaking, and camera gear tutorials on YouTube. |
-| [Mixboard](https://labs.google.com/mixboard) | Experimental visual moodboarding canvas by Google Labs. |
-| [Modern Age Designs](https://www.modernagedesigns.com/free-mood-board-creator/) | Online moodboard creation tool for designers and creatives. |
-| [Montbel](https://www.montbel.it/it/collezioni/) | Modular shelving systems |
-| [Motion Box](https://motion-box.net/popular/) | Motion graphics resources |
-| [Motion Bro](https://motionbro.com/products/?orderby=price) | Motion graphics resources |
-| [Motion Design Forum](https://www.motiondesignforum.com/) | AE and Premiere Pro presets |
-| [Motion Elements](https://www.motionelements.com/search/image) | Stock image and video marketplace |
-| [Motion Elements](https://www.motionelements.com/graphic) | Graphic design templates |
-| [Motion Elements](https://www.motionelements.com/after-effects-templates) | Motion Elements marketplace for After Effects templates |
-| [Motion Elements](https://www.motionelements.com/search/fcp?subscription=1) | Final Cut Pro templates marketplace |
+| [Montbel](https://www.montbel.it/it/collezioni/) | Italian chairs, armchairs, and seating collections. |
+| [Motion Box](https://motion-box.net/popular/) | Japanese site where motion designers share project files. |
+| [Motion Bro](https://motionbro.com/products/) | Presets and templates for After Effects and Premiere Pro. |
+| [Motion Design Forum](https://www.motiondesignforum.com/) | Community forum for motion designers. |
 | [Motion Lab](https://www.motionlab.co.kr/REFERENCE) | Korean motion design reference |
-| [Motion Lab](https://motionlab.net/) | Korean motion design reference |
+| [Motion Lab](https://motionlab.net/) | 3D asset library for VDBs and VFX elements. |
 | [Motion Tools](https://motiondesign.school/products/motion-tools-classic/) | AE animation workflow tools |
-| [Motionimo](https://www.motionimo.xyz/#Resources) | AE animation workflow tools |
+| [Motionimo](https://www.motionimo.xyz/#Resources) | Curated motion design resources. |
 | [Motionimo](https://www.motionimo.xyz/inspirations) | Motion design resources |
-| [Motionlab](https://motionlab.net/assets/) | Motion design resource hub |
-| [MotionLand](https://www.motion.land/) | VDB and VFX asset library |
-| [MotionPunk](https://motion-punk.com/Projects) | Motion graphics templates plugins |
-| [Mr Horse,](https://misterhorse.com/products/backgrounds-2/3289) | Animated background presets and graphic overlays for video editors (Not Free). |
-| [Mult Dev](https://mult.dev/) | Video and map animation creation tool (Not Free). |
+| [MotionLand](https://www.motion.land/) | Motion graphics templates and plugins. |
+| [MotionPunk](https://motion-punk.com/Projects) | Motion design studio portfolio. |
+| [Animation Composer (Mister Horse)](https://misterhorse.com/animation-composer) | Free After Effects and Premiere Pro plugin with ready-made animation presets. |
 | [My life catalog](https://emfreer.com/) | Experimental and atypical design catalog by Emily Freer. |
 | [Nash](https://www.nash.jp/nml/) | Japanese production music library |
-| [news.hada.io](https://news.hada.io/search?q=Claude) | Korean developer news discussions and resources regarding Claude. |
 | [Nina Nayko](https://www.instagram.com/nina.nayko/reels/) | Animation of static Photos , Swarnavod , Eric Melikyan , Waref Quba |
 | [Nord Design System](https://nordhealth.design/) | Nordhealth design system |
 | [Not Designed to sell](https://notdesignedtosell.tumblr.com/) | Not designed to sell Tumblr |
 | [Nuvotion Visuals](https://nuvotion.live/) | Audio-reactive visuals and real-time generative motion art. |
 | [Oculis Project](https://www.oculisproject.com/) | Bold, Contrasting, texture focused, Aesop |
-| [OIJ](https://www.oneinfinitejourney.net/shop) | Online shop for motion design and animation resources |
-| [Ollie - graphic design](https://www.instagram.com/ollies_doodles/?hl=en) | Industrial design Instagram |
-| [Ondarreta](https://www.ondarreta.com/en/products) | Graphic design doodles |
-| [Orbital Market](https://orbital-market.com/search?categories&searchText=VDB) | Marketplace search for VDB volume simulation assets (Not Free). |
-| [Oritoor](https://oritoor.com/a-selection-of-loops) | Cute gritty animation blobs |
+| [Ollie - graphic design](https://www.instagram.com/ollies_doodles/) | Industrial design Instagram |
+| [Ondarreta](https://www.ondarreta.com/en/products) | Spanish tables and chairs. |
+| [Oritoor](https://oritoor.com/) | Cute gritty animation blobs |
 | [Owl Design](https://owldesign.co.uk/projects/) | Funky, eclectic, colorful |
 | [Owl Illustration Agency](https://www.owlillustration.com/) | Illustration agency |
-| [Panzeri](https://panzeri.it/en/) | AI color palette generator |
+| [Panzeri](https://panzeri.it/en/) | Italian lighting manufacturer. |
 | [Parts and Labor Design](https://partsandlabordesign.com/) | Modern, Art Deco, warm |
 | [Pattern configurations](https://u.pcloud.link/publink/show?code=kZhixsXZDt2RTPPLy15coGvIgA0WOkoYgTaV#folder=17239233024&tpl=publicfolderlist) | pCloud repository of pattern configuration textures and design assets. |
 | [PBR Materials](https://pbrmaterials.com/) | pCloud pattern library collection |
 | [Physically Based](https://physicallybased.info/) | Database of physically based rendering values, index of refraction, and material properties. |
 | [Pixabay](https://pixabay.com/illustrations/) | Free illustration stock images |
 | [Pixabay](https://pixabay.com/vectors/) | Free illustration stock images |
-| [Pixabay](https://pixabay.com/illustrations/search/pattern/) | Free pattern vector art and seamless illustration stock images. |
-| [Pixabay 2](https://pixabay.com/vectors/search/pattern/) | Free pattern illustrations |
-| [pixabay.com](https://pixabay.com/images/search/cut%20out/) | Free cut-out images and transparent stock photos. |
-| [pixabay.com](https://pixabay.com/images/search/transparent%20png/) | Free transparent PNG images and isolated design assets. |
-| [pixabay.com](https://pixabay.com/images/search/png%20clipart/) | Free PNG clipart and graphic elements on Pixabay. |
 | [Poly.cam](https://poly.cam/material-generator) | Free visualiz., pay to downl. |
 | [Pongotodo](https://www.instagram.com/pongotodo.lab/) | Instagram lab account of Pongotodo experimental design studio |
 | [PRM](https://huggingface.co/spaces/LTT/PRM) | Open-source neural image editing and processing space on Hugging Face. |
 | [Production Designers Collective](https://www.productiondesignerscollective.org/) | Production designer organization |
-| [Production Materials](https://www.sakugabooru.com/post?tags=production_materials) | Sakugabooru tag for animation production materials and storyboards |
 | [Proko](https://www.youtube.com/@ProkoTV/playlists) | YouTube channel with figure drawing and art tutorials |
 | [Pupil Office](https://www.pupiloffice.com/our-works) | Warm, rich textures |
 | [pycheung](https://www.pycheung.com/checker/) | Seamless texture checker |
-| [pycheung.com](https://www.pycheung.com/projects/bulk-pattern-saver/) | Seamless texture checker pycheung |
+| [pycheung.com](https://www.pycheung.com/projects/bulk-pattern-saver/) | Tools by architect Eric Cheung for previewing and saving patterns. |
 | [Qeebo](https://www.qeeboo.com/en) | Extraordinary design objects |
 | [Qwen Image Edit Camera Control](https://huggingface.co/spaces/linoyts/Qwen-Image-Edit-Angles) | AI space for adjusting camera angles in image editing. |
 | [Raw](https://rawcatalog.com/library/blueprints/) | Vector blueprint database for vehicle and transport modeling. |
@@ -305,7 +260,6 @@
 | [Rizoma](https://www.rizoma.me/progetti/) | Bold, Colorful, Playful |
 | [ruben.substack.com](https://ruben.substack.com/p/claude-code) | Newsletter post exploring automated design and code generation with Claude. |
 | [ruben.substack.com](https://ruben.substack.com/) | Design technology newsletter exploring generative AI and creative tools. |
-| [Rule by Art](https://rulebyart.com/collections/vector-graphics) | Premium vector graphics and geometric texture collections (Not Free). |
 | [Safe Haven](https://www.instagram.com/safehaven_hq/) | Monochromatic Y2K aesthetic animations and visual art on Instagram. |
 | [Sanctus Library](https://sanctuslibrary.xyz/) | Procedural material and shader asset library for Blender. |
 | [Satori Graphics](https://www.instagram.com/satori_graphics/) | Graphic design fundamentals and layout tips on Instagram. |
@@ -317,23 +271,19 @@
 | [Sketchbook](https://www.sketchbook.com/extras) | Free brushes and extras |
 | [Sketching Scottie](https://www.youtube.com/sketchingscottie) | YouTube channel with drawing and sketching tutorials |
 | [Sketchup Plants](https://www.onecommunityglobal.org/sketchup-plants/) | Free SketchUp plant models |
-| [Slow Down Studio](https://slowdownstudio.com/collections/all?filter.v.price.gte=&filter.v.price.lte=&filter.p.product_type=Woven+Blankets&sort_by=manual) | Designer woven blankets featuring organic geometric art and modern illustrations. |
-| [Softarchive](https://softarchive.is/search?q=y2k&scope=title) | Downloadable Y2K stickers, graphic assets, and retro badge archives. |
+| [Slow Down Studio](https://slowdownstudio.com/collections/all) | Designer woven blankets featuring organic geometric art and modern illustrations. |
 | [Something Savage](https://www.instagram.com/somethingsavage) | Mixed media animation and motion graphics studio on Instagram. |
 | [Source](https://xcancel.com/Em_Bers/status/1503175483810357253) | Designer Pricing Sheet |
 | [Space Type Generator](https://spacetypegenerator.com/) | Interactive browser-based kinetic typography and motion type generator. |
 | [Sprout Creator Edition](https://faunarobotics.com/product) | Humanoid robotics platform |
 | [Stories](https://www.foraspace.com/community/stories) | Interesting editorials on office space design |
 | [Stral](https://www.stral.it/en/categories/bollards) | Stainless steel bollards |
-| [Studio 2am](https://studio2am.co/collections/vectors) | Premium vector illustration bundles and design assets for creatives |
 | [Studio 2AM](https://studio2am.co/collections/effects) | Marketplace for design effects, mockups, and creative assets |
 | [Studio Modijevsky](https://www.studiomodijefsky.nl/) | Eclectic, iconic details |
 | [Studio Noju](https://studionoju.com/projects/sobre-torres-blancas/) | Retro, clean play of geometries and textures |
 | [Studio Pim](https://www.studio-pim.com/) | Soft, colorful, warm |
 | [Studio Rens](https://www.studiorens.com/shop-selected) | Eindhoven-based research and design studio known for innovative color and material concepts. |
 | [studio2am.co](https://studio2am.co/collections/backgrounds) | Marketplace for design backgrounds and creative asset collections |
-| [SUNLU Filament Connector -](https://www.sunlu.com/en-it/products/filament-connector-fusion-splicer-weldable-to-pla-abs-petg-pcl-pa-and-pc) | Connect left over filament to new spool, or create multicolor spools |
-| [Superhive Market](https://superhivemarket.com/tags/vdm) | Design resource platform |
 | [Swaj Designs](https://www.instagram.com/swaj_designs) | Surrealism graphic design pins |
 | [Swarnavod](https://www.instagram.com/swarnavod/reels/) | Creative photo animations and visual art showcase on Instagram. |
 | [Tekla Evelina Severin](https://www.teklaevelinaseverin.com/) | Strong Color contrasts |
@@ -342,16 +292,13 @@
 | [The Design Blog](https://thedsgnblog.com/Resources) | Curated design resource directory |
 | [The Vector Lab](https://thevectorlab.com/collections/procreate-ipad-recommendations) | T-shirt design textures, mockups and brushes for designers |
 | [Think Make Push - How I Make overlays](https://www.youtube.com/@thinkmakepush) | YouTube tutorial explaining how to create custom graphic overlays. |
-| [Tillotson Design Associates](https://www.tillotsondesign.com/) | YouTube overlay tutorials |
-| [TOG](https://www.theofficegroup.com/) | Interesting editorials on office space design |
+| [Tillotson Design Associates](https://www.tillotsondesign.com/) | Lighting design studio portfolio. |
+| [TOG](https://www.theofficegroup.com/) | Flexible workspaces from The Office Group. |
 | [Tolix](https://www.tolix.com/eu/collections/assise) | French seating collection |
-| [Tools Dia](https://tools.dia.tv/) | Kinetic type tools and typography animation experiments by DIA Studio. |
 | [Toools.design ](https://www.toools.design/) | Curated design tools directory |
 | [Touch Designer](https://www.instagram.com/touchdesigner) | TouchDesigner visual inspiration |
 | [Touch Designer](https://derivative.ca/) | TouchDesigner visual inspiration |
 | [Trans Pixar](https://huggingface.co/spaces/wileewang/TransPixar) | Video generation model producing video assets with transparent backgrounds. |
-| [Trending Design](https://trending.design/) | Curated design product store |
-| [Tumblr](https://www.tumblr.com/search/y2k%20png?src=typed_query) | Tumblr search results for Y2K-style PNG images and stickers |
 | [Twils](https://www.twils.it/en/double-beds/) | Italian double beds |
 | [Twinmotion latest releases](https://portal.productboard.com/epicgames/3-twinmotion-public-roadmap/tabs/6-released) | Public product roadmap and release notes for Twinmotion by Epic Games. |
 | [Type Foundries](https://typefoundries.info/) | Directory of type foundries and font resources |
@@ -359,10 +306,10 @@
 | [Type Trials](https://typetrials.com/) | Font testing platform |
 | [Typographic Poster Design Inspiration -](https://www.instagram.com/typosters/) | Curated feed of typographic poster and graphic design inspiration on Instagram. |
 | [Uchronia](https://uchronia.fr/en/sections) | Contemporary, Color Block |
-| [Uncover Lab](https://uncoverlab.co/?s=09) | Custom laser engraving and personalized product design studio based in Amsterdam. |
+| [Uncover Lab](https://uncoverlab.co/) | Website templates and Figma resources. |
 | [Universal Specimen](https://universalspecimen.rosettatype.com/) | Multi-script typography tester supporting hundreds of languages. |
-| [vecteezy.com](https://www.vecteezy.com/free-png/y2k?license-free=true) | Free Y2K-style PNG vector downloads on Vecteezy |
-| [Vectogravic Design](https://vectogravic.com/free-template/) | Free mockup templates |
+| [vecteezy.com](https://www.vecteezy.com/free-png/y2k) | Free Y2K-style PNG vector downloads on Vecteezy |
+| [Vectogravic Design](https://vectogravic.com/category/free-template/mockup/) | Free mockup templates |
 | [Vector Characters](https://vectorcharacters.net/) | Free vector character illustrations and mascot graphics. |
 | [Vector Craftr](https://vectorcraftr.com/) | Library of customizable vector characters, icons, and illustrations. |
 | [Vector Halftone Maker](https://halftone.xoihazard.com/) | Generator for creating custom halftone patterns and vector raster effects. |
@@ -373,25 +320,23 @@
 | [vectormaker](https://vectormaker.co/) | PNG to SVG converter tool |
 | [Vintage Menus](https://www.flickr.com/groups/menus/pool/) | Flickr photo group preserving historical restaurant menus and menu designs. |
 | [Vintage T-Shirt Designs](https://www.defunkd.com/vintage-t-shirt-archive/) | Vintage t-shirt archive database |
-| [Vintage Voyage](https://www.vintagevoyagedesign.com/graphics) | Shop selling retro fonts, graphics, and design resources for creatives. |
+| [Vintage Voyage](https://vintagevoyagedesign.com/) | Shop selling retro fonts, graphics, and design resources for creatives. |
 | [Vola](https://en.vola.com/catalog) | Designer faucet catalog |
 | [Wabie](https://www.instagram.com/wabievee/reels/) | 1970s-inspired vintage illustration art and animated reels on Instagram. |
 | [Waqaz Qazi](https://www.youtube.com/@theqazman) | YouTube design tutorials |
 | [Waterfall](https://workshop.mass-driver.com/waterfall) | Typographic proofing tool to test font rendering and character waterfalls. |
 | [We Design Motion](https://wedesignmotion.com/) | Motion design resources |
 | [Weekly Design Challenges (@designerbriefs)](https://www.instagram.com/designerbriefs/) | Weekly design prompts and creative challenges for designers on Instagram. |
-| [Whisk](https://labs.google/fx/tools/whisk) | Experimental image generation and character mixing tool by Google Labs. |
+| [Google Flow](https://labs.google/fx/tools/whisk) | Google's AI studio for creating images and video. |
 | [Winrar/7Zip installer](https://ninite.com/) | Ninite multi-software installer and project file compression utility. |
 | [World Brand Design Society](https://worldbranddesign.com/) | International awards and showcase platform for corporate and brand design. |
 | [Yanobox](https://www.yanobox.com/) | Motion graphics plugins |
 | [You Work for them](https://www.youworkforthem.com/graphics) | Stock design marketplace with graphics, fonts, and templates for creatives. |
 | [Zekadesign](https://nz.pinterest.com/zeka_design/) | Brand identity, logo design, and typographic inspiration on Pinterest. |
-| [Zulia Assets](https://www.zuliassets.com/shop/vectors) | Marketplace for premium vector assets and design resources |
-| [Zulia Assets](https://www.zuliassets.com/shop/effects) | Marketplace for premium design effects and creative assets |
+| [Zuliassets](https://www.zuliassets.com/freebies) | Free effects and design assets from Zuliassets. |
 | [しんらしんげshinrashinge](https://www.youtube.com/@shinrashinge4480) | Paper craft animations and interactive pop-up character art on YouTube. |
 | [Abduzeedo](https://abduzeedo.com/) | A blog about design, branding, and inspiration. |
 | [Designspiration](https://www.designspiration.com/) | Provides a huge collection of design inspiration and ideas. |
-| [Gobly](https://gobly.co/) | A platform offering animated illustrations for creative projects. |
 | [Mulzli Search](https://search.muz.li) | Search engine for design inspiration |
 | [NavNav](https://navnav.co/) | Responsive navigation examples |
 | [Niice](https://niice.co) | A platform for collecting and organizing design inspiration and ideas. |
@@ -428,7 +373,6 @@
 | [DevDocs](https://devdocs.io/) | DevDocs combines multiple API documentations in a fast, organized, and searchable interface. |
 | [Devhints.io](https://devhints.io/) | This is a modest collection of cheatsheets on Internet |
 | [devices.css](https://marvelapp.github.io/devices.css/) | Pure CSS phones and tablets by Marvel App. |
-| [everysize.kibalabs.com](https://everysize.kibalabs.com/) | Check your awesome responsive webpage looks great in every size |
 | [ExtendsClass](https://extendsclass.com/) | Free online tools for developers, including image compressors/encoders, code formatters, code playgrounds, and many other handy utilities. |
 | [Figpeek](https://figpeek.vercel.app/) | Figpeek is a new Figma and GitHub thumbnail generator. |
 | [flexboxfroggy](https://flexboxfroggy.com/) | Help Froggy and friends by writing CSS code! |
@@ -465,12 +409,10 @@
 | [Tiny helpers](https://tiny-helpers.dev/) | A collection of free single-purpose online tools for web developers |
 | [tldraw](https://www.tldraw.com) | A tiny little drawing app. |
 | [Toolbox Kit](https://toolbox-kit.com/) | 150+ free browser-based developer tools: JSON formatter, diff checker, regex tester, JWT decoder, CSS generators, SVG optimizer, color tools, and hash/QR generators. Runs client-side, no signup. |
-| [Troopl](https://troopl.com) | Build and publish a free portfolio in minutes. |
 | [Vertopal](https://www.vertopal.com/) | Free online platform for converting computer files to a variety of file formats |
 | [Vue CheatSheet](https://vue-cheatsheet.themeselection.com/) | An interactive cheatsheet of Vue, Vue Router, and Pinia. The only Vue CheatSheet you will ever need. |
 | [Vue Telemetry](https://vuetelemetry.com/) | Reveal the Vue plugins and technology stack powering any website or explore a database of 5500+ websites. |
 | [WebDevTrick](https://webdevtrick.com/) | A famous blog for many amazing HTML, CSS, JQuery designs. |
-| [williamsharkey](https://williamsharkey.com/Shapes.html) | Random SVG Graphic Generator |
 | [{CSS}Portal](https://www.cssportal.com/) | CSSPortal is home to a large range of CSS generators, tools and resources. |
 | [AIGA Eye on Design](https://eyeondesign.aiga.org/) | AIGA editorial platform covering graphic design culture, trends, and critical industry perspectives. |
 | [Benjamin El Doghaïli](https://www.benjamin-eldoghaili.com/decors) | Interior architecture and decor portfolio showcasing colorful and eclectic designs. |

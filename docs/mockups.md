@@ -9,22 +9,19 @@
 | Resource | Description |
 | :--- | :--- |
 | [3D Box Mockups](https://app.packcad.com/mockup/) | Packaging CAD mockup tool for product design visualization |
-| [Akoya Mockups](https://akoyamockups.com/) | Photo-realistic premium mockups for devices, print, and apparel |
+| [Akoya Mockups](https://akoyamockups.com/pages/pages-free-mockups) | Free mockups from Akoya for devices, print, and apparel. |
 | [Anagram Designs](https://anagramdesign.graphics/free-mockups/) | Free creative mockups with unique scene concepts |
-| [Behance](https://www.behance.net/search/projects/free%20mockup?tracking_source=typeahead_search_direct) | Behance search for free mockup projects and PSD files |
 | [Bendito Mockup](https://benditomockup.com/category/freebies) | Iconic free mockups for bold brand presentations |
 | [Best mockups curation](https://mockups.digital/creators) | Curated directory of top mockup creators and designers |
-| [Blender Mockup Scenes](https://www.blenderkit.com/?query=category_subtree:mockup%20%20mockup) | 3D mockup scenes and assets for Blender |
 | [Canva](https://www.canva.com/mockups) | Browser-based mockup generator with drag-and-drop editing |
 | [Content Core](https://contentcore.xyz/) | AI-powered content creation platform with mockup export |
 | [Creative Market](https://creativemarket.com/mockups) | Marketplace for professional mockup templates, PSDs, and design assets |
 | [Design Bolts](https://www.designbolts.com/category/mockup-psd/) | Free PSD mockup downloads organized by category |
 | [Design Deck](https://www.designdeck.io/free-mockups) | Free high-quality mockups with subscription pass option |
-| [Design Syndrome](https://designsyndrome.com/collections/design-assets?filter.p.m.custom.asset_type=Mockups) | Mockup and creative asset collection for modern designers |
 | [Designers University](https://www.designers.university/) | Curated platform featuring high-impact visual design mockups, aesthetic wallpaper packs, and retro bitmap assets. |
 | [Device Mockup](https://devicemockup.com/) | Premium device mockups at zero cost with weekly updates |
 | [Dezi](https://dezi.gallery/mockup-resource) | Design inspiration hub with curated mockup resources |
-| [Format Mockups](https://www.formatmockups.com/mockups-new) | Mockup template library with graphic design resources |
+| [Arkival (formerly Format Mockups)](https://www.arkivalstudio.com/mockups) | Mockup template library with graphic design resources |
 | [FrameDesign](https://framedesign.letsconstruct.nl/) | Design frame and mockup showcase website |
 | [Framenet](https://www.framenet.ai/) | AI motion graphics mockup generator for animated design previews |
 | [Free Design Resources](https://freedesignresources.net/category/free-mockups/) | 300+ free PSD mockups for designers |
@@ -32,15 +29,14 @@
 | [Free Mockup Generator](https://www.pixeltrue.com/mockup-generator) | Free and simple device mockup generator |
 | [Good Mockups](https://goodmockups.com/) | 7,300+ free high-quality PSD mockup files |
 | [Grafic Yard](https://graficyard.com/collections/all) | Curated collection of mockups, graphics, and design templates. |
-| [Graphic Shelter](https://graphicshelter.sellfy.store/) | Mockup and design asset store on Sellfy |
+| [Graphic Shelter](https://graphicshelter.sellfy.store/) | Mockup store with some free downloads. |
 | [Hazard Mockups](https://www.hazardmockups.com/freebies) | Free urban signage and poster mockups |
 | [House of Mockups](https://houseofmockups.com/collections/freebies) | Free design mockups and creative resources |
 | [Hyper Pix](https://hyperpix.net/mockups/) | Free PSD mockups for apparel and logo presentations |
 | [IMockups](https://imockups.com/mockups) | Directory of free and premium mockup templates |
-| [Indie Ground](https://indieground.net/shop-category/mockups/) | Mockup shop featuring Dreadlabs and Design Syndrome design assets |
 | [Iphone Mockups](https://iphone-mockups.com/) | Free online iPhone mockup generator tool |
 | [Liquid Mockups](https://liquidmockups.com/) | Authentic high-quality mockups for design work |
-| [Manuscript Mockup](https://miksks.com/products/free-manuscript-mockup) | Vintage paper |
+| [Manuscript Mockup](https://miksks.com/products/free-manuscript-mockup) | Free mockup of a vintage paper manuscript. |
 | [Minimal Mockups](https://www.minimalmockups.com/mockups/) | Minimalist device and product mockup templates |
 | [Mock Magic](https://www.mockmagic.com/) | Mockup tool with a free plan for unlimited static mockups. |
 | [Mockey](https://mockey.ai) | Free online mockup generator with more than 30,000 AI templates. |
@@ -49,9 +45,7 @@
 | [Mockup Batch](https://exchange.adobe.com/apps/cc/e8f80854/mockupbatch---create-mockups-in-bulk) | Adobe Photoshop extension for creating mockups in bulk |
 | [Mockup Bee](https://mockupbee.com/) | Mockup resource collection for designers |
 | [Mockup Ceacle](https://mockup.ceacle.com/) | Powerful Photoshop mockup system with 45k+ assets |
-| [Mockup Cloud](https://www.mockupcloud.com/graphics/illustrations) | Premium illustration mockups and asset packs |
 | [Mockup Cloud](https://www.mockupcloud.com/free) | Free PSD mockups from premium mockup store |
-| [Mockup Cloud](https://www.mockupcloud.com/graphics/backgrounds-and-textures) | Backgrounds and textures for premium mockup compositions |
 | [Mockup Cloud](https://www.mockupcloud.com/graphics/effects-and-brushes) | Effects and brushes for professional mockup creation |
 | [Mockup Daddy](https://www.mockupdaddy.com/freebies) | Freebies and mockup resources for designers |
 | [Mockup Den](https://mockupden.com/) | Free and premium PSD mockup blog with categories |
@@ -59,31 +53,26 @@
 | [Mockup Explore](https://www.mockupxplore.com/) | World's largest free mockup directory platform |
 | [Mockup Free](https://mockupfree.net/) | 5,000+ free commercial-use PSD mockup downloads |
 | [Mockup Generator](https://mockupgenerator.co/) | Free online bulk mockup generator (no Photoshop needed) |
-| [Mockup Generator](https://www.mockups.buzz/) | Online mockup generation tool |
 | [Mockup Hunt](https://mockuphunt.co/) | Curated free PSD mockups from trusted sources |
 | [Mockup Maison](https://mockup.maison/collections/free-mockups) | Free high-quality PSD mockups for designers |
 | [Mockup Shelf](https://www.mockupshelf.com/) | Free PSD mockups and online design tools |
 | [Mockup World](https://www.mockupworld.co/free/tag/animated/) | Free animated PSD-to-GIF device mockups |
 | [Mockup.new](https://mockup.new/) | Free browser-based drag-and-drop mockup generator |
-| [mockupcloud.com](https://www.mockupcloud.com/graphics/assets-and-vectors) | Mockup assets and vectors from premium designers |
 | [Mockuperia](https://mockuperia.com/en/loja/) | Mockup store for design resources |
 | [Mockupful](https://mockupful.com/) | Mockup resource platform for designers |
 | [Mockupia](https://mockupia.com/mockups/free/) | Free device and branding mockups for commercial use |
-| [Mockupline](https://mockupline.com/) | Premium high-end mockup collections for professionals |
+| [Mockupline](https://mockupline.com/free-canva-templates-2/) | Free Canva templates from Mockupline. |
 | [MockupNest](https://mockupnest.com/) | Free PSD mockups with online editor available |
 | [Mockups Digital](https://mockups.digital/) | Expertly curated directory of high-quality mockups |
 | [Mockups Directory](https://mockups.directory/collections/free) | Curated directory of free mockup collections |
 | [Mockups-Design.com](https://mockups-design.com/) | Free and premium studio, packaging, and urban mockups |
 | [MockupsJar](https://mockupsjar.com/) | Free online mockup generator for apps and devices |
-| [Motion Elements](https://www.motionelements.com/search/ae?s=mockup&sort=match&subscription=1) | Motion graphics and After Effects mockup templates |
 | [Mr Mockup](https://mrmockup.com/graphics/) | Graphics and design resource downloads for mockups |
 | [Mr.Mockup](https://mrmockup.com/free-mockups/) | Large collection of free PSD mockup downloads |
-| [Njord Mockups](https://njordmockups.com/) | Photorealistic Nordic-style mockups for designers |
 | [Original Mockups](https://originalmockups.com/mockups/free-mockups) | Free PSD mockups for various design categories |
 | [Packlane](https://packlane.com/) | Packaging mockups for custom boxes and product packaging prototypes |
 | [Parallel Mockup](https://parallelmockup.com/) | Designer mockup collection with unique product scenes |
 | [Peculiar](https://peculiar.si/mockups) | Peculiar mockup collection by Sam Olevsky |
-| [PSD Mockup](https://psd-mockup.com/) | Free PSD mockups in various design categories |
 | [Renderforest](https://www.renderforest.com/mockup-generator) | Online mockup generator with many customizable templates |
 | [Sam Olevsky](https://www.samolevsky.com/collections/mockups) | Mockup collections and design assets from Sam Olevsky |
 | [Scene Number Mockups](https://scenenumbermockup.com/freebies) | Free coffee shop and food scene mockup templates |
@@ -92,11 +81,9 @@
 | [Sport Mockups](https://sportstemplates.net/free-templates/) | Free sports-themed PSD mockups and templates |
 | [The Mockup Club](https://themockup.club/) | Curated directory of free premium design mockups |
 | [Titanui](https://www.titanui.com/free-mockups/) | Free mockups organized by category for product and packaging design |
-| [Trumockup](https://trumockup.com/) | Mockup resource website for design projects |
 | [UI Print](https://uiprint.co/all-printable) | Printable OS and web mockups for wireframes and presentations |
-| [Urban Poster Mockup](https://urbanpostermockup.com/) | Premium urban poster and billboard mockup store |
+| [Urban Poster Mockup](https://urbanpostermockup.com/collections/freebies) | Free urban poster and billboard mockups. |
 | [Vibes Mockup](https://vibesmockup.com/) | Photography-based high-quality design mockups |
-| [Video Hive](https://videohive.net/category/after-effects-project-files?term=mockup) | After Effects mockup and video asset marketplace |
 | [Framery](https://framery.com/en/) | 3D Phone Booths Finland |
 | [Hannah Luen](https://hannahluen.com/collections/big-canvas-without-frame) | High-resolution wall art and large canvas mockups for interior presentation. |
 | [Animockup](https://github.com/alyssaxuu/animockup) | Create animated mockups in the browser . |
@@ -116,7 +103,6 @@
 | [Mockup Mark](https://mockupmark.com) | Create custom device mockups for your website or app. |
 | [MockupBro](https://mockupbro.com/) | Create product mockups with an online mockup generator! Just choose a mockup, upload your design, and download your image without a watermark. |
 | [Mockuphone](https://mockuphone.com/) | 100% free mockups for all devices, including iOS, Android, Windows Phone, laptop, desktop, and TV. |
-| [MockupLove](https://mockuplove.com) | Free and premium mockup templates for various design projects. |
 | [MockupTree](https://mockuptree.com) | A curated collection of free mockups for designers. |
 | [Mockuuups Studio](https://mockuuups.studio) | An easy-to-use mockup generator with over 500+ mockups. |
 | [Mrmockup](https://mrmockup.com) | Free and premium mockups for various design needs. |
@@ -126,7 +112,6 @@
 | [Podifai Mockup Generator](https://podifai.com/tools/mockup-generator) | Free online 3D mockup generator for product photos, branding, and e-commerce. No signup required |
 | [Previewed](https://previewed.app) | Free mockup generator for app designs and screenshots. |
 | [PSD Repo](https://psdrepo.com) | Curated collection of free PSD mockups and templates. |
-| [Screely](https://www.screely.com/) | Instantly turn your screenshot into a mockup |
 | [Screen Peak](https://screenpeek.io/) | Create a mockup from a URL |
 | [Screenshot.rocks](https://screenshot.rocks/) | Create beautiful browser & mobile mockups in seconds |
 | [Shot Snap](https://shotsnapp.com/) | Create beautiful device mockup images for your app or website design |

@@ -29,8 +29,8 @@
 | [Acerbis](https://www.acerbisdesign.com/it/prodotti/) | Italian furniture collection |
 | [Actiu](https://www.actiu.com/en/) | Office furniture manufacturer |
 | [Actiu](https://www.actiu.com/en/booths/qyos/) | Acoustic office booth product |
-| [Adam](https://www.makewithadam.com/) | AI tool generating 3D models from text with parametric sliders (not free). |
-| [Adrenalina](https://adrenalina.it/en/families/) | Italian furniture brand |
+| [Adam](https://www.makewithadam.com/) | AI CAD tool that generates 3D models from text, with a free plan. |
+| [Adrenalina](https://adrenalina.it/en/) | Italian furniture brand |
 | [Agape](https://www.agapedesign.it/en-GB) | Italian bathroom design brand |
 | [Ahmed Allam](https://www.behance.net/Ahmed_Allam) | Architecture and design portfolio |
 | [Aldex](https://aldex.com.pl/en/home-page/) | Polish decorative lighting manufacturer |
@@ -54,13 +54,10 @@
 | [Arper](https://www.arper.com/) | Designer furniture brand |
 | [Art Station](https://www.artstation.com/marketplace/p/bvKl6/30-studio-gobos-easy-studio-lighting) | Studio gobo lighting pack |
 | [Art Station](https://www.artstation.com/marketplace/p/7BwBN/gobos-lighting-library) | Gobo lighting library by David Johnson |
-| [Art Station](https://www.artstation.com/search?sort_by=relevance&query=breakdown) | Breakdown gallery showing how 3D models were created. |
 | [Artemide](https://www.artemide.com/it/) | Italian lighting design brand |
 | [Artera](https://artera.pl/en/products) | Modern lighting products store |
 | [Artifort](https://www.artifort.com/Collection) | Iconic Dutch furniture brand known for classic armchairs and tables. |
 | [Artistic surfaces](https://artisticsurfaces.alexturco.com/abstract/) | Abstract decorative art surfaces and textures by Alex Turco. |
-| [artstation.com](https://www.artstation.com/marketplace/p/xk9Oz/50-unique-gobos-easy-natural-lighting-caustics-shadows) | 50 gobo textures for dynamic natural lighting (Not Free) |
-| [artstation.com](https://www.artstation.com/marketplace/p/w2pAn/20-sci-fi-gobos-easy-artificial-and-experimental-lighting) | 20 sci-fi gobo textures for artificial and experimental lighting (Not Free) |
 | [Artu](https://artu.works/item-rubric) | Designer furniture product catalog |
 | [Astep](https://astep.design/shop/#suspension) | Designer lighting collection shop |
 | [Astro Lighting](https://www.astrolighting.com/it/) | British lighting design products |
@@ -86,7 +83,7 @@
 | [Brunner](https://www.brunner-group.com/en-DE/) | Office furniture solutions |
 | [Built Valencia](https://buitvalencia.com/colecciones/) | Ceramic tile design collections |
 | [BumpMesh](https://bumpmesh.com/) | 3D model texture mapping tool |
-| [Butter Boi](https://www.instagram.com/butterboi.world/?hl=en) | Playful vinyl toys and cute 3D character art on Instagram. |
+| [Butter Boi](https://www.instagram.com/butterboi.world/) | Playful vinyl toys and cute 3D character art on Instagram. |
 | [Caesar](https://www.caesar.it/en/) | Italian porcelain stoneware tile collections for architecture and interiors. |
 | [Calligaris](https://www.calligaris.com/IT/it) | Italian designer home furniture |
 | [Campeggi Design](https://www.campeggidesign.it/prodotti/) | Transformable sofa bed furniture |
@@ -97,9 +94,7 @@
 | [Ceramica Flamina](https://www.ceramicaflaminia.it/) | Italian designer bathroom ceramics |
 | [CG Bytes](https://www.cgbytes.com/) | Digital art marketplace for 3D poser and rendering assets. |
 | [CG Kit Pro](https://cgkit.pro/) | 3D model search engine by image |
-| [CG Mood](https://cgmood.com/materials?category=materials) | Material collections and 3D textures marketplace (Not Free). |
 | [Circdal](https://www.circdal.com/) | 3D-printed modular space dividers designed in the USA. |
-| [Clay Slicer](https://readymag.website/u3556992767/GcodeTools/clayslicer/) | Web-based tool for slicing and generating 3D vase forms (Not Free). |
 | [Clever Poly](https://www.youtube.com/@cleverpoly) | YouTube channel featuring Blender 3D tutorials and animations. |
 | [Connect](https://connect.clo-set.com/store) | 3D clothing model store |
 | [Crate & Barrel](https://www.crateandbarrel.com/) | Furniture and home decor store |
@@ -110,8 +105,7 @@
 | [Daz Studio](https://sharecg.com/b/21/DAZStudio) | 3D digital art assets and models for Daz Studio. |
 | [Decor Hardcore](https://www.instagram.com/decorhardcore/) | Interior decor Instagram inspiration |
 | [Dedar](https://it.dedar.com/products/) | some Tileable texture |
-| [Dedon](https://www.dedon.de/en/collection-overview) | Outdoor furniture collection overview |
-| [Dedon](https://www.dedon.de/en/Product-Finder?filter-types=%7BD6C37A9F-0B32-43E1-8A69-13A435BF1081%7D) | Outdoor furniture product finder |
+| [Dedon](https://www.dedon.de/pages/collection-overview) | Outdoor furniture collection overview |
 | [Defora](https://www.deforahome.com/es) | Outdoor design furniture store |
 | [Dema](https://www.dema.it/it/divani-divani-componibili.html) | Italian modular sofa manufacturer |
 | [Design Anthology](https://www.youtube.com/@Design-Anthology) | YouTube channel for design and architecture content |
@@ -129,7 +123,7 @@
 | [Devorm](https://www.devorm.nl/products/category/acoustics) | Acoustic workplace furniture and PET felt sound-dampening panels. |
 | [Dia Buga Design](https://www.diabugadesign.ro/collections/all) | Contemporary handcrafted porcelain jewelry and ceramic design collection. |
 | [Diablo](https://www.diablaoutdoor.com/en/products/) | Handmade decorative object shop |
-| [Dialed](https://dialed.gg/) | Outdoor furniture product catalog |
+| [Dialed](https://dialed.gg/) | Free memory games that test color, sound, and time perception. |
 | [Dikart](https://dikart.ru/catalog/smooth-rods/) | 3D moulding models on Dikart |
 | [Dion](https://dion.eu/en-sofas) | Modular sofa collection showcase |
 | [Diza](https://www.diza.co/carpets/) | Handcrafted luxury carpet and rug collection with downloadable 3D assets. |
@@ -138,20 +132,17 @@
 | [Driade](https://www.driade.com/it_it/) | Designer furniture brand showcase |
 | [Durves](https://www.durves.com/) | Generator for creating 3D SVG cloth and mesh patterns. |
 | [Earthscape Studio](https://earthscapestudio.com/) | Architectural practice exploring natural materials and organic forms. |
-| [EasyEdit - Motion Design Studio](https://www.instagram.com/easyeditpro/?hl=en) | Sustainable architecture studio |
-| [Ecocero](https://ecocero.com/it/productos/) | Acoustic panel products |
+| [EasyEdit - Motion Design Studio](https://www.instagram.com/easyeditpro/) | Sustainable architecture studio |
+| [Ecocero](https://ecocero.com/) | Acoustic panel products |
 | [Editable Avatars](https://www.figma.com/community/file/1363068598093339895) | Customizable 3D avatar design asset file for Figma. |
 | [Estiluz](https://www.estiluz.com/en/collections) | 3D after registering |
 | [Et Al](https://www.et-al.it/en/collections) | Furniture brand collections |
 | [Ethimo](https://www.ethimo.com/en) | Outdoor garden furniture |
-| [Evermotion](https://evermotion.org/shop/show_product/archmaterials-vol-4/19008#) | 3D archmaterials shop |
 | [Evermotion](https://evermotion.org/) | 3D models marketplace |
-| [Evermotion](https://evermotion.org/shop/show_product/archmodels-vol-152/11779) | 3D models marketplace |
-| [Evernote.Design ](https://www.evernote.design/) | Archmodels 3D product |
-| [Expormim](https://www.expormim.com/en/outdoor-furniture/families/) | Designer bookmark collection |
-| [Expression Editor](https://huggingface.co/spaces/fffiloni/expression-editor) | Handcrafted garden furniture |
+| [Evernote.Design ](https://www.evernote.design/) | Bookmark collection of design resources. |
+| [Expormim](https://www.expormim.com/en/outdoor-furniture/families/) | Handcrafted garden and outdoor furniture. |
+| [Expression Editor](https://huggingface.co/spaces/fffiloni/expression-editor) | AI tool for changing head pose and facial expression in a portrait. |
 | [Fab](https://www.fab.com/sellers/KOREA%20HERITAGE%20SERVICE) | Korean heritage 3D models on Fab |
-| [Fab](https://www.fab.com/channels/unity) | Unity-compatible 3D models and game development assets on Fab (Not Free). |
 | [Fabra](https://www.fabra.com/) | Browser-based 3D digital fashion design platform. |
 | [Fantin](https://www.fantin.com/prodotti-tipologia/?selector=typology-tavoli) | Table product category |
 | [Faro](https://faro.es/en/collection/indoor/all/) | Indoor lighting collection |
@@ -185,10 +176,10 @@
 | [Hay](https://www.hay.com/) | Contemporary furniture and home accessories |
 | [Heatherwick Studio](https://heatherwick.com/projects/buildings/) | Thomas Heatherwick's architecture studio portfolio featuring innovative buildings and biophilic urban design. |
 | [Hem](https://hem.com/en-eu/best-sellers-by-category) | Modern furniture and decor store |
-| [Henry Gao](https://www.henrygao.com/ipad-for-architects-) | Procreate palette and iPad drawing resources for architects. |
+| [Henry Gao](https://www.henrygao.com/ipad-for-architects) | Procreate palette and iPad drawing resources for architects. |
 | [Hightower](https://hightower.design/) | Award-winning commercial furniture brand |
 | [Hiro Design](https://hiro.design/) | Italian home design and decor |
-| [Home by me](https://home.by.me/en/) | Online 3D interior design and home planning software (Not Free). |
+| [Home by me](https://home.by.me/en/) | 3D home and floor plan design software with a free plan. |
 | [Honoka Lab](https://honoka-lab.jp/#works) | Japanese design studio creating 3D-printed furniture using recycled tatami. |
 | [Hui Designs](https://huidesigns.squarespace.com/fb-projects) | Hospitality interior design portfolio |
 | [Human Alloy](https://humanalloy.com/) | Scanned 3D human models for architectural visualization |
@@ -196,7 +187,7 @@
 | [Human Scan Repository](https://humanscanrepository.com/) | High-quality 3D human scans for creatives and researchers |
 | [Hunyuan World Generator](https://huggingface.co/tencent/HunyuanWorld-Voyager) | Tencent Hunyuan 3D world generator on Hugging Face. |
 | [Ibebi](https://en.ibebi.com/) | Italian flexible and modular educational furniture collection. |
-| [IGGT: Instance-Grounded Geometry Transformer for Semantic 3D Reconstruction](https://lifuguan.github.io/IGGT_official/) | Visual brand identity inspiration worldwide |
+| [IGGT: Instance-Grounded Geometry Transformer for Semantic 3D Reconstruction](https://lifuguan.github.io/IGGT_official/) | Research model for reconstructing 3D scenes from images. |
 | [Il Loft](https://illoft.com/prodotti.php) | Italian furniture and sofa collections |
 | [Ilti Luce](https://iltiluce.com/products/) | Architectural and design lighting |
 | [Impact Acoustic](https://impactacoustic.com/en/archisonic-felt) | Swiss sustainable acoustic felt panels and sound dampening solutions. |
@@ -224,7 +215,7 @@
 | [Koyori](https://www.koyori-jp.com/) | Japanese crafted wooden furniture and lighting collection. |
 | [La Cividina](https://lacividina.com/famiglie/) | Italian furniture family collections |
 | [La Granja Design](https://lagranjadesign.com/interior-design/) | Interior design project portfolio |
-| [Lambert & Fils](https://lambertetfils.com/products/?orderby=types&v=cd32106bcb6d) | Contemporary lighting design collections |
+| [Lambert & Fils](https://lambertetfils.com/products/) | Contemporary lighting design collections |
 | [Lammhults](https://www.lammhults.se/products) | Scandinavian furniture product range |
 | [Lamtsova Design](https://www.instagram.com/lamtsova_design) | Instagram interior design portfolio |
 | [Lautaro ID](https://www.instagram.com/lautaro.id) | Instagram industrial and furniture design portfolio |
@@ -247,10 +238,9 @@
 | [Made by hand](https://madebyhand.dk/collections/all) | Paper Lamps (Denmark) |
 | [Made in Design](https://www.madeindesign.it/) | Designer furniture and decor marketplace |
 | [Make With Myles](https://www.instagram.com/makewithmiles) | Custom woodworking and organic sculptural furniture design on Instagram. |
-| [Mambo Unlimited](https://www.mambounlimitedideas.com/collections/) | Furniture and decor Instagram |
+| [Mambo Unlimited](https://www.mambounlimitedideas.com/collections/) | Portuguese furniture, lighting, and decor. |
 | [Manerba](https://manerbaspa.com/en/) | Office furniture manufacturer |
 | [Manutti](https://www.manutti.com/en) | Outdoor luxury furniture |
-| [Map2Model](https://map2model.com/) | 3D map conversion tool |
 | [Maps Model Importer](https://github.com/eliemichel/MapsModelsImporter) | Import Google Maps 3D data |
 | [Mara](https://www.marasrl.it/en/) | Italian ergonomic office tables and space-saving folding furniture. |
 | [Marset](https://www.marset.com/en/indoor-lighting/wall-lamps/) | Designer wall lighting |
@@ -263,14 +253,14 @@
 | [mdd](https://mdd.eu/en/) | Modern office furniture |
 | [MDD](https://mdd.eu/en/acoustics/) | Modern office furniture |
 | [Me Rror](https://me-rror.com/ko/) | Korean 3D human scan store and character asset marketplace. |
-| [Megosu](https://www.megosu.com/?product=Lighting) | Independent Designers Database  |
+| [Megosu](https://www.megosu.com/?product=Lighting) | Product design platform. |
 | [Met Design Studio](https://www.instagram.com/metdesignstudio) | 3D auto-rigging animation tool |
 | [Meta Horizon Hyperspace](https://www.meta.com/experiences/meta-horizon-hyperscape-capture-beta/8798130056953686/) | Virtual reality app capturing and creating 3D environments on Meta Quest. |
 | [Miabi Hatakana (Dis. Japones)](https://www.instagram.com/miabi.design/reels/) | Instagram profile showcasing Japanese-inspired interior design |
 | [Midj](https://www.midj.com/) | Italian designer seating, tables, and contemporary contract furniture manufacturer. |
 | [Miniforms](https://www.miniforms.com/en/products/9_lights/) | Italian contemporary lighting fixtures and eccentric designer furniture. |
 | [Minotti](https://www.minotti.com/it/indoor) | Italian luxury contemporary indoor furniture collections. |
-| [Missana](https://www.missana.es/products/?product-page=1) | Spanish furniture brand |
+| [Missana](https://www.missana.es/products/) | Spanish furniture brand |
 | [Mixamo](https://www.mixamo.com/#/) | Online platform for 3D character animation and rigging |
 | [Mobel Design Museum](https://www.mobeldesignmuseum.se/furniture-archive) | Digital archive of modern and contemporary furniture design in Sweden. |
 | [Moboli](https://mobboli.com/en/collections/) | Contract hospitality furniture |
@@ -279,23 +269,23 @@
 | [Mogu](https://mogu.bio/project/arup-frankfurt/) | 3D Italy Micellium panels |
 | [Molo](https://molodesign.com/) | Modular paper and textile space partitions and expandable furniture from Canada. |
 | [Molteni](https://molteni.it/it/) | Italian design furniture |
-| [Montana](https://www.montanafurniture.com/en-it/products/bookcases-and-shelves?p=4) | Browser motion graphics tool |
+| [Montana](https://www.montanafurniture.com/en-it/products/bookcases-and-shelves) | Danish shelving and storage systems. |
 | [Mooi](https://www.moooi.com/eu/collection?category=lighting) | Contemporary luxury decorative lighting collection by Moooi. |
 | [Moooi](https://www.moooi.com/eu) | Dutch luxury furniture, interior accessories, and lighting brand. |
 | [Morphosource](https://www.morphosource.org/) | Open-access 3D digital repository for museum biological and anthropological specimens. |
 | [Mosa](https://www.mosa.com/en/products/search-product) | Dutch architectural ceramic tile and surface manufacturer. |
-| [Motion Plus Design](https://motion-plus-design.com/watch/talks) | 3D VDB VFX asset library |
+| [Motion Plus Design](https://motion-plus-design.com/watch/talks) | Paris-based organization dedicated to motion design. |
 | [Muuto](https://www.muuto.com/) | Scandinavian design furniture |
 | [Muuto](https://www.muuto.com/products/lighting/) | Contemporary Scandinavian designer lighting and lamp collection. |
 | [My Face](https://myface.eu/products/) | Luxury outdoor and poolside designer furniture collection. |
 | [MYT + GLVDK](https://www.mytglvdk.com/work-architecture) | Raw, industrial. iconic structures |
 | [Nardi Outdoor](https://www.nardioutdoor.com/) | Outdoor furniture brand |
-| [Nature Design](https://naturedesign.com/en/home?cat=26) | Italian handcrafted luxury solid wood furniture collections. |
+| [Nature Design](https://naturedesign.com/) | Italian handcrafted luxury solid wood furniture collections. |
 | [Nemo Lighting](https://www.nemolighting.com/) | Contemporary Italian architectural and decorative lighting manufacturer. |
-| [New Works (3D) (Denmark)](https://newworks.dk/en/shop/furniture/all) | Design and programming studio |
+| [New Works (3D) (Denmark)](https://newworks.dk/en/shop/furniture/all) | Danish furniture brand. |
 | [Newberry Projects](https://www.instagram.com/newberryprojects/) | Instagram portfolio showcasing interior design projects |
 | [Nexia](https://nexia.es/products/architectural) | Architectural LED lighting solutions and technical luminaires from Spain. |
-| [Nicoline](https://www.nicoline.it/divani) | Architectural lighting |
+| [Nicoline](https://nicoline.it/) | Italian sofa and upholstered furniture brand. |
 | [Noken](https://www.noken.com/en/products) | Bathroom product design |
 | [noom](https://www.noom-home.com/seating) | Modern seating furniture |
 | [Normann C](https://www.normann-copenhagen.com/) | Danish design furniture |
@@ -306,8 +296,8 @@
 | [Oblure Sweden](https://oblure.com/) | Scandinavian sculptural lighting |
 | [Ocee & Four Design](https://oceefour.com/) | Office furniture design |
 | [Ohrd Design](https://www.instagram.com/ohrdesignofficial) | 3D architectural rendering and digital interior visualization on Instagram. |
-| [Online 3D Model Converter](https://www.greentoken.de/onlineconv/) | Spanish designer furniture |
-| [Open Desk](https://www.opendesk.cc/furniture/) | Open-source furniture designs |
+| [Online 3D Model Converter](https://www.greentoken.de/onlineconv/) | Free online converter for OBJ, STL, 3DS, DXF, and other 3D formats. |
+| [Open Desk](https://opendesk.cc/) | Open-source furniture designs |
 | [Open Drone Map](https://github.com/OpenDroneMap/ODM) | Open-source command-line toolkit for processing aerial drone imagery into 3D models. |
 | [Open Plan](https://www.youtube.com/@Open_Plan) | YouTube channel featuring design and architecture content |
 | [Orac Decor](https://www.oracdecor.com/it_it/) | Decorative architectural moldings |
@@ -315,15 +305,15 @@
 | [outil.li](https://www.outil.li/) | Rotterdam-based design and fabrication partner for project lighting |
 | [oVert](https://www.floridamuseum.ufl.edu/overt/) | Free 3D digital anatomy repository of vertebrate museum specimens. |
 | [Pablo Designs](https://www.pablodesigns.com/) | San Francisco-based contemporary lighting design studio. |
-| [Packaging Design Directory](https://hyper-studios.notion.site/12ce5e9384ee800b8562f4cfb458c48f?v=2bffbad20d5b4537b8baa222c1f8a6af) | Modern lighting design |
-| [Parachilna](https://www.parachilna.eu/collections/all-products?page=2) | Luxury decorative lighting and designer luminaires from Spain. |
+| [Packaging Design Directory](https://hyper-studios.notion.site/12ce5e9384ee800b8562f4cfb458c48f?v=2bffbad20d5b4537b8baa222c1f8a6af) | Directory of packaging design resources. |
+| [Parachilna](https://www.parachilna.eu/collections/all-products) | Luxury decorative lighting and designer luminaires from Spain. |
 | [Paste Bin](https://pastebin.com/rQmxvAJF) | Find free 3D assets tool |
 | [Pedestal](https://www.it.pedestal.com/) | Danish designer TV stands and interior technology accessories. |
 | [Peeps](https://peeps.ui8.net/) | 3D customizable characters |
 | [Petite Friture](https://petitefriture.presscloud.com/digitalshowroom/#/gallery/Outdoor) | Contemporary French outdoor furniture and design collection. |
 | [Pettersen & Hein](https://www.pettersenhein.com/) | Sculptural furniture and design studio working with colored concrete and industrial metals. |
 | [Pholc](https://pholc.com/collections/all) | Swedish contemporary lighting studio creating architectural luminaires. |
-| [Phototiler](https://halfmaps.io/) | 3D map generation tool for designers and visualizers (Not Free). |
+| [Halfmaps](https://halfmaps.io/) | Free generator that exports real locations to Rhino, Blender, and SketchUp. |
 | [Pikimov](https://pikimov.com/) | Free in-browser motion design tool and video editor for 2D and 3D. |
 | [Pilar Simon](https://www.instagram.com/thepiltzihome/reels/) | Interior design and home styling reels on Instagram. |
 | [Pinterest](https://fr.pinterest.com/dh197755/vehicle-blueprints_models/) | Pinterest collection of vehicle blueprints and 3D modeling orthographic views. |
@@ -346,7 +336,7 @@
 | [Redpah](https://www.redpah.com/) | 3D print file marketplace for STL models and figurines |
 | [Refelt](https://www.refelt.com/products/) | Acoustic PET felt panels and sound-absorbing architectural products from the Netherlands. |
 | [Reggiani](https://www.reggiani.net/products/indoor) | Italian architectural indoor and outdoor luminaire manufacturer. |
-| [Remember](https://www.remember.de/Produkte/Wohnen/Leuchten/) | German lighting products |
+| [Remember](https://www.remember.de/Produkte/Wohnen/) | German home accessories and design products. |
 | [Ricardo Blanco](https://issuu.com/fnaargentina/docs/ricardo_blanco_issuu__1_) | Monograph documenting the iconic work of Argentine furniture designer Ricardo Blanco. |
 | [Riccardo Gasperoni](https://www.riccardogasperoni.com/interiors/) | Milan-based photographer specializing in modern, colorful interior and architecture photography. |
 | [Robin Lamps](https://robinlamps.com/en-int) | Decorative lighting brand |
@@ -362,7 +352,7 @@
 | [ruben.substack.com](https://ruben.substack.com/p/claude) | Case study on using Claude AI models for interior design workflows. |
 | [Safiya](https://www.instagram.com/safiyayahaya.studio/) | Instagram profile showcasing interior design projects |
 | [Salgar](https://www.salgar.net/muebles-bano-es) | Bathroom furniture |
-| [Salvador Padilla](https://www.instagram.com/cheivito/reels/?hl=en) | Character animation, 3D modeling, and playful motion design on Instagram. |
+| [Salvador Padilla](https://www.instagram.com/cheivito/reels/) | Character animation, 3D modeling, and playful motion design on Instagram. |
 | [Sancal](https://sancal.com/en/) | Spanish furniture design brand |
 | [Santa & Cole](https://www.santacole.com/en/lighting/) | Designer lighting collection |
 | [Scab](https://www.scabdesign.com/) | Italian indoor outdoor furniture |
@@ -373,17 +363,15 @@
 | [Segregation by Design](https://www.segregationbydesign.com/) | Research project analyzing the historic impact of urban planning on racial segregation. |
 | [Selina Designz](https://www.instagram.com/selinadesignz/) | Instagram profile showcasing interior design projects |
 | [Shader Gradient](https://www.shadergradient.co/customize) | React and Three.js tool for generating moving 3D gradient backgrounds. |
-| [Shadowcore](https://shadowcore.ru/) | Creepy 2 , TopGFX , Daz 3D , 3D Cu , Daz 3D Poser |
-| [Shaw Contract](https://www.shawcontract.com/en-gb/collection/search?) | Commercial flooring collections including carpet tiles, rugs, and resilient surfaces. |
+| [Shaw Contract](https://www.shawcontract.com/en-gb/collection/search) | Commercial flooring collections including carpet tiles, rugs, and resilient surfaces. |
 | [Shishka Project](https://shishkaproject.com/en/collection/) | Avant-garde furniture collection |
 | [Shishka Project](https://shishkaproject.com/en/rugs/) | Avant-garde furniture collection |
-| [Simple Ideas](https://www.instagram.com/simple.ideasss/?hl=en) | Creative product concepts, mechanical sketches, and 3D modeling on Instagram. |
+| [Simple Ideas](https://www.instagram.com/simple.ideasss/) | Creative product concepts, mechanical sketches, and 3D modeling on Instagram. |
 | [Sing Chan](https://www.singchandesign.com/products/lighting) | Designer lighting collection |
 | [Sketch Shaper](https://www.sketchshaper.com/) | SketchUp architectural model library and 3D visualization scenes. |
 | [Sketchup Bitmap to Mesh](https://extensions.sketchup.com/extension/7b8322ae-f6d1-4727-b5b3-39df098e0c6b/bitmap-mesh) | Create 3d texture from image |
 | [SketchUp Extension Warehouse](https://extensions.sketchup.com/) | SketchUp extension marketplace |
 | [Sketchup Free](https://www.facebook.com/groups/sketchupfree/) | Facebook community sharing free 3D models and SketchUp resources. |
-| [SketchUp PlaceMaker](https://www.suplacemaker.com/sketchup-placemaker/) | 3D city generator plugin for SketchUp creating urban context models (Not Free). |
 | [Sketchup Scene](https://sketchupscene.com/?filter_model-type=free) | Free architectural scenes and 3D models for SketchUp rendering. |
 | [SketchupBox](https://www.sketchupbox.com/) | Library of free 3D SketchUp models for architecture, interior and landscape design |
 | [Skimp](https://extensions.sketchup.com/extension/d8505963-7ac6-4b60-9341-1395b15a4876/skimp) | Convert various 3D formats to SketchUp files |
@@ -399,9 +387,8 @@
 | [Studio Gram](https://studio-gram.com.au/projects/) | Australian architecture and interior design studio with bold hospitality projects. |
 | [Studio RAP](https://studiorap.nl/) | Architecture and robotics studio specializing in 3D-printed ceramic facades. |
 | [Studio Sambuckley](https://www.studiosambuckley.com/projects) | Edinburgh interior design practice celebrated for bold, colorful, and funky interiors. |
-| [Stylecraft](https://stylecraft.com.au/product/category/furniture?page=7&sort=date&order=DESC) | Australian furniture collection |
+| [Stylecraft](https://stylecraft.com.au/product/category/furniture) | Australian furniture collection |
 | [Su 84 Sketchup](https://su84sketchup.com/map-vat-lieu/map-san-go/) | Vietnamese resource hub offering wood flooring texture maps for SketchUp. |
-| [Suerhive](https://superhivemarket.com/search?utf8=%E2%9C%93&button=&search%5Bq%5D=human) | Marketplace for high-resolution 3D human scans and digital double assets. |
 | [Super Assembly](https://super-assembly.com/) | Design studio focused on contemporary furniture, object design, and tactile materials. |
 | [Tacchini](https://www.tacchini.it/it/collezioni/) | Italian timeless furniture collections |
 | [tamga](https://tamga.galata.ink/) | 3D sculpting web application |
@@ -416,7 +403,6 @@
 | [Theo](https://theofurniture.com/seating/) | Commercial seating furniture |
 | [Time Plast](https://www.timeplast.com/store) | Water-soluble and eco-friendly bioplastic materials for 3D printing. |
 | [Tooy](https://www.tooy.it/products) | Contemporary decorative lighting and handcrafted lamps made in Italy. |
-| [TopGFX](https://topgfx.com/) | Digital graphics forum sharing 3D models, textures, and Poser content. |
 | [Transmutr](https://help.transmutr.com/getting-started) | Convert various 3D formats to SketchUp files |
 | [Trellis](https://huggingface.co/spaces/JeffreyXiang/TRELLIS) | Structured 3D asset generation model from multiple input images on Hugging Face. |
 | [Trone](https://trone.paris/it#) | Modern bathroom design brand |
@@ -429,7 +415,7 @@
 | [Unifor](https://www.unifor.it/it/arredamento-ufficio) | Italian contemporary office furniture and modular workplace systems. |
 | [Unopiu](https://www.unopiu.com/en/products/garden-furniture.html) | Outdoor garden furniture |
 | [Unopiu](https://www.unopiu.com/en/products/garden-buildings/pergolas.html) | Outdoor garden furniture |
-| [Urban Design Lab](https://www.instagram.com/urbandesignlab.in/?hl=en) | Garden pergola structures |
+| [Urban Design Lab](https://www.instagram.com/urbandesignlab.in/) | Garden pergola structures |
 | [Utu Lamps](https://www.utulamps.com/) | Portuguese contemporary lighting brand creating handcrafted designer lamps. |
 | [Vaarnii](https://vaarnii.com/collections/all) | Finnish brutalist furniture handcrafted from natural Scots pine wood. |
 | [Vank](https://vank.design/en/start) | Sustainable office furniture |
@@ -444,7 +430,6 @@
 | [Vibia](https://vibia.com/en/int/collections) | Contemporary architectural lighting collections designed in Barcelona. |
 | [Vistosi](https://vistosi.it/collezioni/) | Italian glass lighting collections |
 | [Vitra](https://www.vitra.com/en-it/home) | Swiss designer furniture and home accessories company. |
-| [VRIN 3D](https://vrin.co.kr/) | AI photogrammetry app converting photos into editable 3D models. |
 | [VSK](https://supply.family/creator/vsk-world/) | 3D models by VSK World |
 | [Wentz](https://www.wentz.design/moveis) | Brazilian contemporary furniture collection designed by Guilherme Wentz. |
 | [Wever & Ducre](https://www.weverducre.com/it/prodotti/p/tapis-soft-3.1~92965) | Belgian architectural lighting and decorative luminaire manufacturer. |
@@ -453,13 +438,11 @@
 | [Wooj Design](https://wooj.design/) | Brooklyn-based design studio producing 3D-printed lamps and home goods. |
 | [Xal](https://www.xal.com/en) | Innovative architectural LED luminaires and lighting systems. |
 | [Yabu Pushelberg](https://yabupushelberg.com/) | Global design studio specializing in luxury hospitality, interior, and product design. |
-| [Yellow Images](https://yellowimages.com/graphic-design) | Premium marketplace for high-resolution 3D graphic assets and packaging mockups. |
 | [YSG Studio](https://ysg.studio/projects/?type=interiors) | Australian interior design studio creating imaginative and tactile spaces. |
 | [Zanotta](https://www.zanotta.com/) | Historic Italian industrial and modern furniture design brand. |
 | [Zeel](https://zeelproject.com/) | 3D model library and interior design platform for architectural visualization. |
 | [Zero Lighting](https://www.zerolighting.com/products) | Commercial indoor outdoor lighting |
 | [Zhitov](https://www.zhitov.com/en/) | Online construction calculators and architectural material estimation tools. |
-| [Zone GFX](https://zonegfx.com/) | CG resource site for 3D models, textures, and digital art assets |
 | [プラグイン](https://modelinghappy.com/archives/category/maya/%E3%83%97%E3%83%A9%E3%82%B0%E3%82%A4%E3%83%B3) | Maya plugins and 3D modeling resources by Modeling Happy. |
 | [Bento Grids](https://bentogrids.com/) | Bento Grids is a curated collection of tiles-based layouts that were popularized by Apple with their summary slides. |
 | [Landing Gallery](https://www.landing.gallery/) | Home of the best landing page design inspiration. |

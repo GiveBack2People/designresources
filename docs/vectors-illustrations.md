@@ -20,14 +20,13 @@
 | [Eunho Lee](https://www.instagram.com/en_ho/) | Soft gradient illustrations |
 | [Flowers](https://c82.net/redoute/) | Botanical illustrations of lilies and roses by Pierre-Joseph Redouté |
 | [Free illustrations](https://freeillustrations.xyz/) | Curated directory of free vector illustrations in PNG, SVG, AI, and Figma formats |
-| [Get illustrations packs](https://www.getillustrations.com/illustration-packs) | Premium vector illustration marketplace with hundreds of packs, icons, and custom design services |
+| [Get illustrations packs](https://getillustrations.com/free-illustrations) | Free illustrations from the Getillustrations library. |
 | [Hummingbirds](https://c82.net/hummingbirds/illustrations) | 19th-century illustrations |
 | [Illustrations Archives](https://freeuiresources.com/graphics/illustrations/) | Handpicked collection of free illustration design resources for various projects |
 | [Loose Drawing](https://loosedrawing.com) | Simple illustrations that are free for commercial use. |
 | [Lummi](https://www.lummi.ai/illustration) | Free-to-use AI-generated illustrations |
 | [Minerals](https://c82.net/mineralogy/) | 19th-century illustrations |
 | [Nice Illustrations](https://niceillustrations.com/free-illustrations/) | Free vector illustrations in multiple styles (Mint, Poppy, Cartoon) for commercial use |
-| [Old Book Art](https://www.oldbookart.com/galleries/) | Old book illustrations |
 | [Old Book Illustrations](https://www.oldbookillustrations.com/) | Archive of high-resolution scanned vintage book illustrations from the 18th-20th centuries |
 | [Patricia M Fl.](https://www.flickr.com/photos/taffeta/albums/with/72157718768027388) | Flickr album of vintage and historical illustrations |
 | [Recraft](https://app.recraft.ai/) | AI-powered design tool for creating and editing vector illustrations |
@@ -52,7 +51,7 @@
 | [BEAUBUS Patterns](https://patterns.beaubus.com/) | A set of 150+ free SVG patterns (backgrounds) |
 | [Blush](https://blush.design/) | Free customizable illustrations with Figma Plugin |
 | [Boring Avatars](https://boringavatars.com/) | SVG random, cute avatar collections |
-| [Control](https://control.rocks) | Illustrations for busy designers and startups. |
+| [Patterns.page](https://control.rocks) | Free CSS generators for gradients, patterns, and shadows. |
 | [Cool Text](https://cooltext.com/) | Cool Text is a FREE graphics generator for web pages and anywhere else you need an impressive logo without a lot of design work |
 | [Creatica](https://creatica.app/backgrounds) | Generate beautiful, unique backgrounds and patterns. |
 | [CSS Shadow Gradients](https://alvarotrigo.com/shadow-gradients/) | Generate CSS gradients for shadows. |
@@ -81,7 +80,6 @@
 | [Mesher](https://csshero.org/mesher) | A free tool to create beautiful mesh gradients using only CSS code. Use your own colors or randomly generated ones to build the trendiest CSS gradients |
 | [Open Doodles](https://www.opendoodles.com/) | A free set of sketchy illustrations |
 | [Open Peeps](https://www.openpeeps.com/) | Hand-drawn illustration library |
-| [openby.design](https://openby.design/) | Custom-crafted free UI design resources for personal and commercial projects; no attribution required. |
 | [Ouch!](https://icons8.com/ouch) | A collection of free illustrations by Icons8, available in various styles and categories. |
 | [Paaatterns](https://products.ls.graphics/paaatterns/) | Free collection of beautiful patterns for all vector formats |
 | [Pattern Monster](https://pattern.monster/) | A simple online pattern generator to create repeatable SVG patterns |
@@ -107,7 +105,7 @@
 
 | Resource | Description |
 | :--- | :--- |
-| [3axis](https://3axis.co/) | - Vectors for Laser Cutting |
+| [3axis](https://3axis.co/) | Free vector files for laser cutting. |
 | [DOTOWN](https://dotown.maeda-design-room.net) | Free site of cute dot-art materials for commercial use. |
 | [Free Stock Vectors - Stockio.com](https://www.stockio.com/free-vectors/) | Large collection of free vector graphics, icons, and clip art for personal and commercial use |
 | [Town Illust](https://town-illust.com) | Free vector illustrations of buildings, streets, and city views. |
@@ -126,16 +124,13 @@
 | [Free Vectors Daily](https://www.freevectorsdaily.com/) | Features a daily updated collection of free vector graphics and illustrations. |
 | [Freeble](https://freebbble.com/) | Vectors, patterns, mockups and more |
 | [FreeVectors](https://www.freevectors.net/) | Provides free vector art and graphics for personal and commercial use. |
-| [Growwwkit illustrations](https://growwwkit.com/illustrations/phonies) | A set of 8 simple, black & white, stylish illustrations |
 | [Haikei](https://app.haikei.app/) | An awesome multishape web app. |
-| [Heazy](https://app.heazy.studio/) | Unique vector assets within seconds. |
 | [Heritage Library](https://www.heritagetype.com/collections/free-vintage-illustrations) | Vintage Illustrations (vector and png) |
 | [HiClipart](https://www.hiclipart.com/) | A community for designers to share & download transparent background PNG cliparts |
 | [Illlustrations](https://illlustrations.co/) | Beautiful 100 Illustrations - png, svg |
 | [Lukaszadam](https://lukaszadam.com/) | Free Vector artworks |
 | [Mossaik](https://mossaik.app/) | Free SVG generator with different tools, waves, tiles, blobs, and more. |
 | [Openclipart](https://openclipart.org/) | A collection of free, high-quality clipart and vector graphics contributed by a community of artists. |
-| [PNGFree.ai](https://pngfree.ai/) | PNGFree.ai offers millions of high-quality Free PNG images |
 | [PNGTree](https://pngtree.com/free-vectors) | png, backgrounds, templates, text effects |
 | [Public Domain Vectors](https://publicdomainvectors.org) | A collection of free vector images in the public domain. |
 | [ROBOHASH](https://robohash.org/) | Generate unique images from any text |
@@ -162,20 +157,17 @@
 | Resource | Description |
 | :--- | :--- |
 | [1 Envira](https://enviragallery.com/guide-to-gradient-maps-in-photoshop/) | Tutorial on creating gradient maps in Photoshop. |
-| [3 Gradients / 3 Shapes – Bolderaja](https://bolderaja1.com/products/gradient-color-grainy-textures-2/) | Premium gradient color grainy texture packs for design projects |
+| [3 Gradients / 3 Shapes – Bolderaja](https://bolderaja1.com/products/gradient-color-grainy-textures-2/) | Free pack of grainy gradient textures. |
 | [AI Textured](https://aitextured.com/textures/) | Free AI seamless patterns |
-| [Milsks](https://miksks.com/collections/textures) | Texture and overlay shop with premium background resources |
-| [Motion Elements](https://www.motionelements.com/search/image?s=texture&sort=match) | Stock marketplace for texture and background graphics |
+| [Miksks](https://miksks.com/collections/free-stuff) | Free textures, mockups, and overlays from Miksks. |
 | [Neat](https://neat.firecms.co/) | Free open-source animated 3D gradient generator for website backgrounds (WebGL) |
-| [S Backgrounds](https://www.samolevsky.com/collections/backgrounds) | Premium background and pattern collections from Samolevsky |
-| [Samolevsky](https://www.samolevsky.com/collections/textures) | Premium texture and overlay collections from Samolevsky |
+| [Samolevsky](https://www.samolevsky.com/collections/freebies) | Free backgrounds, patterns, and textures from Samolevsky. |
 | [DinPattern](https://www.dinpattern.com) | Free seamless pattern designs for download. |
 | [Geopattern](https://github.com/btmills/geopattern) | Create beautiful, customizable geometric patterns automatically. |
 | [Haikei](https://haikei.app) | Generate unique SVG shapes, backgrounds, and patterns with customizable generators for blobs, waves, and more. |
 | [Magic Pattern](https://www.magicpattern.design) | AI-powered design tools for creating backgrounds, patterns, gradients, and CSS effects. |
 | [Pattern Library](https://thepatternlibrary.com) | A collection of beautiful and unique patterns. |
 | [Patterninja](https://patterninja.com) | Create patterns using a rich collection of graphics and shapes. |
-| [Patterns](https://www.patterns.design) | A platform offering a variety of free patterns for use in design projects. |
 | [SPACE TYPE GENERATOR](https://spacetypegenerator.com/index.html) | Kinetic type generator that allows to create animated text. |
 | [Subtle Patterns](https://www.toptal.com/designers/subtlepatterns) | A collection of subtle background patterns for web projects. |
 | [SVG Backgrounds](https://www.svgbackgrounds.com) | A collection of customizable SVG-based backgrounds. |

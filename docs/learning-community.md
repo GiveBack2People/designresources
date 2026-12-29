@@ -17,13 +17,13 @@
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) | Industry-standard WCAG color contrast checker for conforming to Level AA and AAA standards. |
 | [100 Days of CSS Challenge](https://100dayscss.com) | Free CSS challenge to create, submit results, and check out what others have created without registration. |
 | [Adobe](https://www.adobe.com/learn/indesign) | Official Adobe InDesign learning portal with project-based tutorials for layout, publishing, and print design. |
-| [Adobe Learn](https://www.adobe.com/learn/illustrator?locale=en&learnIn=1) | Official Adobe Illustrator tutorials covering vector illustration, logo design, and creative workflows. |
+| [Adobe Learn](https://www.adobe.com/learn/illustrator) | Official Adobe Illustrator tutorials covering vector illustration, logo design, and creative workflows. |
 | [Art Station](https://www.artstation.com/learning) | ArtStation Learning offers video courses in 3D art, concept art, animation, and visual storytelling. |
 | [CSSBattle](https://cssbattle.dev) | Free challenges where you recreate a target image using CSS. |
 | [GitHub - A guide for learning how to write scripts for use in Adobe Illustrator](https://github.com/rjduran/adobe-scripting) | GitHub repo with scripting tutorials for automating Adobe Illustrator workflows. |
 | [Lapa](https://www.lapa.ninja/learn/figma/) | Curated Figma tutorials, plugin recommendations, and UI design inspiration for product designers. |
 | [Motion Lab](https://www.motionlab.co.kr/TUTORIAL) | Motion design tutorials and animation resources for kinetic typography, effects, and video storytelling. |
-| [The Vault - Learning Design](https://newincreative.notion.site/The-Vault-Nguyen-s-Design-Resource-stash-dd710673638a4c16a571574ff72d05f9?s=09) | Notion-based collection of design guides, templates, and inspiration for creative projects. |
+| [The Vault - Learning Design](https://newincreative.notion.site/The-Vault-Nguyen-s-Design-Resource-stash-dd710673638a4c16a571574ff72d05f9) | Notion-based collection of design guides, templates, and inspiration for creative projects. |
 | [Vagon](https://vagon.io/blog/best-sketchup-tutorials) | Blog post recommending SketchUp tutorials and rendering tips for fast 3D scene creation. |
 | [Hugging Face - AI Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Free hands-on educational course covering autonomous AI agents, tools, and architectures. |
 | [ChatGPT](https://chatgpt.com) | Use the free ChatGPT tier to generate code explanations, design walkthroughs, and idea brainstorming. |
@@ -61,7 +61,7 @@
 | [beta.ish.chat](https://beta.ish.chat/) | Experimental chat platform and community for AI chat interface experiments. |
 | [Blender list](https://www.reddit.com/r/blender/comments/1iipe0p/i_made_a_list_of_blender_assets_and_addons/) | Reddit compilation of Blender assets, add-ons, and community tools. |
 | [Concept Art Empire](https://conceptartempire.com/photobashing/) | Guide and examples for photobashing, concept art, and digital painting techniques. |
-| [Figma](https://www.figma.com/community/design-tutorials?resource_type=mixed&editor_type=all&price=all&sort_by=all_time&creators=all) | Figma Community tutorials and editable design resources for UI/UX workflows. |
+| [Figma](https://www.figma.com/community/design-tutorials) | Figma Community tutorials and editable design resources for UI/UX workflows. |
 | [Github](https://github.com/ad-si/awesome-3d-printing) | Curated GitHub list of 3D printing projects, tools, and community resources. |
 | [github.com](https://github.com/ComposioHQ/awesome-claude-skills) | GitHub collection of Claude AI skills, examples, and integration ideas. |
 | [github.com](https://github.com/BehiSecc/awesome-claude-skills) | Another GitHub collection of Claude AI skills, tools, and prompt engineering tips. |
@@ -83,8 +83,6 @@
 | [Substance Community Assets](https://substance3d.adobe.com/community-assets) | Adobe Substance 3D community asset library for materials, textures, and HDRI resources. |
 | [Webfont](https://www.webfont.com/) | Browser-based font preview platform for testing webfonts and typography. |
 | [Behance Community](https://www.behance.net/galleries) | Showcase platform for creative portfolios, galleries, and designer networking. |
-| [Designer Hangout (Slack)](https://www.designerhangout.co/) | Exclusive Slack community for designers to network and collaborate. |
-| [Dribbble Community](https://dribbble.com/community) | Community of designers sharing their work and getting feedback. |
 | [Graphic Design Forum](https://www.graphicdesignforum.com/) | Community for graphic designers to discuss design techniques, software, and career advice. |
 | [Reddit Graphic Design](https://www.reddit.com/r/graphic_design/) | Subreddit for graphic designers to share their work, ask for advice, and discuss the industry. |
 
@@ -94,8 +92,7 @@
 | :--- | :--- |
 | [Graphic Design Salary transparency spreadsheet](https://docs.google.com/spreadsheets/d/1aFoSJr1qWBH3nWMeoEdFP4her8NvI7RZf6skyQmOAsU/edit?gid=257041397#gid=257041397) | Public salary spreadsheet compiling transparent compensation data for graphic designers and creative roles. |
 | [99designs](https://99designs.com) | Run design contests where multiple designers submit work, then pick your favorite. Popular for logos, branding, and web design. |
-| [99Designs Studio](https://studio.99designs.com) | Work directly with hand-picked designers on custom projects, an alternative to the contest model. |
-| [AngelList](https://angel.co/jobs) | Startup job platform with equity-based compensation options and direct founder connections. |
+| [Wellfound (formerly AngelList)](https://wellfound.com/jobs) | Startup job platform with equity-based compensation options and direct founder connections. |
 | [Authentic Jobs](https://authenticjobs.com) | Long-running job board focused on web, design, and creative positions at quality companies. |
 | [Behance Jobs](https://www.behance.net/joblist) | Adobe's creative job board featuring full-time and freelance positions at top agencies and brands. |
 | [Coroflot](https://www.coroflot.com) | Design job board and portfolio platform with salary benchmarking tools for the design industry. |
@@ -105,8 +102,7 @@
 | [DesignCrowd](https://www.designcrowd.com) | Crowdsourced design marketplace with over 1 million designers competing in logo, web, and graphic design contests. |
 | [Designhill](https://www.designhill.com) | AI-powered logo maker alongside traditional design contests for logos, packaging, and merchandise. |
 | [DesignJobsBoard](https://www.designjobsboard.com) | Curated job listings for UI/UX, graphic, and product design roles at startups and enterprises. |
-| [DesignQuote](https://www.designquote.net) | Get quotes from pre-vetted design agencies and freelancers for branding and web projects. |
-| [Dribbble Freelance Projects](https://dribbble.com/freelance-projects) | Job board from the Dribbble community, featuring freelance opportunities from design-focused companies. |
+| [Dribbble Jobs](https://dribbble.com/jobs) | Design job board from the Dribbble community. |
 | [Fiverr](https://www.fiverr.com) | Marketplace for creative services starting at $5, with designers offering packaged services at set prices. |
 | [Freelancer](https://www.freelancer.com) | Global freelance marketplace with design contests and hourly/fixed-price projects across all creative fields. |
 | [Guru](https://www.guru.com) | Freelance platform with workroom collaboration tools, escrow payments, and design job postings. |
@@ -149,7 +145,7 @@
 | [Slack](https://slack.com) | Channel-based messaging with 2,400+ app integrations. Huddles for quick audio chats. |
 | [Toggl Plan](https://toggl.com/plan) | Visual timeline planning with team workload views. From the makers of Toggl Track. |
 | [Trello](https://trello.com) | Visual kanban boards with drag-and-drop cards. Simple and free for small teams. |
-| [Workfront](https://www.workfront.com) | Adobe's enterprise work management for marketing and creative operations at scale. |
+| [Workfront](https://business.adobe.com/products/workfront) | Adobe's enterprise work management for marketing and creative operations at scale. |
 | [Workplace by Facebook](https://www.facebook.com/workplace) | Facebook's interface for enterprise communication with groups, video, and live streaming. |
 | [Wrike](https://www.wrike.com) | Enterprise work management with proofing, time tracking, and resource management. |
 
@@ -159,9 +155,9 @@
 | :--- | :--- |
 | [Sketchup plugins and extensions](https://mastersketchup.com/resources/#anc_extensions) | MasterSketchUp resource library listing useful SketchUp plugins, extensions, and workflow tools. |
 | [Angular Developer Tool](https://chrome.google.com/webstore/detail/angular-devtools/ienfalfjdbdpebioblfackkekamfmbnh) | Angular DevTools allows you to understand the structure of your application and preview the state of the directive and the component instances. |
-| [Awesome Screenshot & Screen Recorder](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj?hl=en) | Full page screen capture and screen recorder - 2 in 1. Share screencast video instantly |
+| [Awesome Screenshot & Screen Recorder](https://chrome.google.com/webstore/detail/awesome-screenshot-screen/nlipoenfbbikpbjkfpfillcgkoblgpmj) | Full page screen capture and screen recorder - 2 in 1. Share screencast video instantly |
 | [Awesome Screenshot & Screen Recorder](https://addons.mozilla.org/en-US/firefox/addon/screenshot-capture-annotate/) | Capture and annotate screenshots |
-| [BrowserStack](https://chrome.google.com/webstore/detail/browserstack/nkihdmlheodkdfojglpcjjmioefjahjb?hl=en) | Instantly test your webpage on any desktop or mobile browser. |
+| [BrowserStack](https://chrome.google.com/webstore/detail/browserstack/nkihdmlheodkdfojglpcjjmioefjahjb) | Instantly test your webpage on any desktop or mobile browser. |
 | [BrowserStack](https://addons.mozilla.org/en-US/firefox/addon/browserstack-toolbar-toggle/) | Instantly preview websites on different devices |
 | [ColorPick Eyedropper](https://chrome.google.com/webstore/detail/colorpick-eyedropper/ohcpnigalekghcmgcdcenkpelffpdolg) | A zoomed eyedropper & color chooser tool that allows you to select color values from webpages and more. |
 | [ColorPick Eyedropper](https://addons.mozilla.org/en-US/firefox/addon/colorpick-eyedropper/) | Simple color picker and eyedropper |
@@ -179,13 +175,13 @@
 | [Hackertab.dev](https://chrome.google.com/webstore/detail/hackertabdev-developer-ne/ocoipcahhaedjhnpoanfflhbdcpmalmp) | Hackertab helps developers stay up-to-date with the latest dev news and resources in one tab. |
 | [Imageye - Image downloader](https://chrome.google.com/webstore/detail/imageye-image-downloader/agionbommeaifngbhincahgmoflcikhm) | Find and download all images on a web page. With Imageye you can find, browse and download all the images present in a web page. |
 | [Imageye - Image downloader](https://addons.mozilla.org/en-US/firefox/addon/imageye_image_downloader/) | Download images from web pages |
-| [JavaScript and CSS Code Beautifier](https://chrome.google.com/webstore/detail/javascript-and-css-code-b/iiglodndmmefofehaibmaignglbpdald?hl=en) | Beautify CSS, JavaScript and JSON code when you open a .css/.js/.json file |
+| [JavaScript and CSS Code Beautifier](https://chrome.google.com/webstore/detail/javascript-and-css-code-b/iiglodndmmefofehaibmaignglbpdald) | Beautify CSS, JavaScript and JSON code when you open a .css/.js/.json file |
 | [JavaScript and CSS Code Beautifier](https://addons.mozilla.org/en-US/firefox/addon/beautifer-minify/) | Beautify and minify JavaScript and CSS code |
-| [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa?hl=en) | Formats and colors JSON content for better readability. It can also collapse and expand nested structures. |
+| [JSON Formatter](https://chrome.google.com/webstore/detail/json-formatter/bcjindcccaagfpapjjmafapmmgkkhgoa) | Formats and colors JSON content for better readability. It can also collapse and expand nested structures. |
 | [JSON Lite](https://github.com/lauriro/json-lite) | Browser extension for viewing JSON files. |
-| [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc?hl=en) | Validate and view JSON documents. |
+| [JSONView](https://chrome.google.com/webstore/detail/jsonview/chklaanhfefbnpoihckbnefhakgolnmc) | Validate and view JSON documents. |
 | [JSONView](https://addons.mozilla.org/en-US/firefox/addon/jsonview/) | Format and syntax highlight JSON |
-| [Kontrast - WCAG Contrast Checker](https://chrome.google.com/webstore/detail/kontrast-wcag-contrast-ch/haphaaenepedkjngghandlmhfillnhjk?hl=en) | Quickly check and adjust contrast in real-time in your browser to meet WCAG 2.1 requirements |
+| [Kontrast - WCAG Contrast Checker](https://chrome.google.com/webstore/detail/kontrast-wcag-contrast-ch/haphaaenepedkjngghandlmhfillnhjk) | Quickly check and adjust contrast in real-time in your browser to meet WCAG 2.1 requirements |
 | [Kontrast - WCAG Contrast Checker](https://addons.mozilla.org/en-US/firefox/addon/wcag-contrast-checker/) | Check contrast levels for accessibility |
 | [Lighthouse](https://chrome.google.com/webstore/detail/lighthouse/blipmdconlkpinefehnmjammfjpmpbjk) | An open-source, automated tool for improving the performance, quality, and correctness of your web apps. |
 | [Lorem Ipsum Generator (Default Text)](https://addons.mozilla.org/en-US/firefox/addon/openlorem/) | Generate lorem ipsum text |
@@ -196,16 +192,16 @@
 | [Pesticide](https://addons.mozilla.org/en-US/firefox/addon/pesticide-for-firefox/) | Outline elements on web page for easy visualization |
 | [React Developer Tool](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) | React debugging tools to the Chrome Developer Tools. It allows you to inspect the React component hierarchies in the Chrome Developer Tools. |
 | [React Developer Tool](https://addons.mozilla.org/en-US/firefox/addon/react-devtools/) | Inspect React component hierarchy |
-| [Redux Developer Tool](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd?hl=en) | Redux DevTools provides power-ups for your Redux development workflow. Apart from Redux, it can be used with any other architectures which handle the state. |
-| [Responsive Viewer](https://chrome.google.com/webstore/detail/responsive-viewer/inmopeiepgfljkpkidclfgbgbmfcennb?hl=en) | Show multiple screens once, Responsive design tester |
+| [Redux Developer Tool](https://chrome.google.com/webstore/detail/redux-devtools/lmhkpmbekcpmknklioeibfkpmmfibljd) | Redux DevTools provides power-ups for your Redux development workflow. Apart from Redux, it can be used with any other architectures which handle the state. |
+| [Responsive Viewer](https://chrome.google.com/webstore/detail/responsive-viewer/inmopeiepgfljkpkidclfgbgbmfcennb) | Show multiple screens once, Responsive design tester |
 | [Responsive Viewer](https://addons.mozilla.org/en-US/firefox/addon/responsify-viewer/) | Test responsive design of websites |
-| [SEO Minion](https://chrome.google.com/webstore/detail/seo-minion/giihipjfimkajhlcilipnjeohabimjhi?hl=en) | A SEO tool that includes features like on-page SEO analysis, broken link checking, and SERP preview and more. |
+| [SEO Minion](https://chrome.google.com/webstore/detail/seo-minion/giihipjfimkajhlcilipnjeohabimjhi) | A SEO tool that includes features like on-page SEO analysis, broken link checking, and SERP preview and more. |
 | [Site Palette](https://chrome.google.com/webstore/detail/site-palette/pekhihjiehdafocefoimckjpbkegknoh) | A must-have tool for designers and frontend developers to grab colors for any website. |
 | [Site Palette](https://addons.mozilla.org/en-US/firefox/addon/website-color-palette/) | Extract color palette from website |
 | [Stylebot](https://chrome.google.com/webstore/detail/stylebot/oiaejidbmkiecgbjeifoejpgmdaleoha) | Change the appearance of the web instantly. |
 | [Stylebot](https://addons.mozilla.org/en-US/firefox/addon/stylebot-web/) | Customize the appearance of web pages |
 | [UX Check](https://chrome.google.com/webstore/detail/ux-check/giekhiebdpmljgchjojblnekkcgpdobp) | Identify usability issues through a heuristic evaluation. |
-| [VisBug](https://chrome.google.com/webstore/detail/visbug/cdockenadnadldjbbgcallicgledbeoc?hl=en) | Open source web design debug tool built with JavaScript |
+| [VisBug](https://chrome.google.com/webstore/detail/visbug/cdockenadnadldjbbgcallicgledbeoc) | Open source web design debug tool built with JavaScript |
 | [VisBug](https://addons.mozilla.org/en-US/firefox/addon/visbug/) | Web design debugging tool |
 | [Wappalyzer](https://chrome.google.com/webstore/detail/wappalyzer/gppongmhjkpfnbhagpmjfkannfbllamg) | Wappalyzer is a technology profiler that shows you what websites are built with. |
 | [Wappalyzer](https://addons.mozilla.org/en-US/firefox/addon/wappalyzer/) | Identify technologies used on websites |
@@ -214,9 +210,9 @@
 | [Web Editor](https://chrome.google.com/webstore/detail/web-editor/pdmlhckofhkhebmcplblcijijgjiakcm) | The web editor is the tool that provides you with an enhanced way to inspect any website elements, alter their properties, insert contents, design, and visualize the way you want to see them. |
 | [WhatFont](https://chrome.google.com/webstore/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm) | The easiest way to identify fonts on web pages. |
 | [WhatFont](https://addons.mozilla.org/en-US/firefox/addon/zjm-whatfont/) | Identify fonts on web pages |
-| [WhatRuns](https://chrome.google.com/webstore/detail/whatruns/cmkdbmfndkfgebldhnkbfhlneefdaaip?hl=en) | Discover what runs a website. Frameworks, analytics tools, WordPress plugins, fonts - you name it. |
+| [WhatRuns](https://chrome.google.com/webstore/detail/whatruns/cmkdbmfndkfgebldhnkbfhlneefdaaip) | Discover what runs a website. Frameworks, analytics tools, WordPress plugins, fonts - you name it. |
 | [WhatRuns](https://addons.mozilla.org/en-US/firefox/addon/whatruns/) | Discover technologies used on websites |
-| [Window Resizer](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh?hl=en) | Resize the browser window to emulate various screen resolutions. |
+| [Window Resizer](https://chrome.google.com/webstore/detail/window-resizer/kkelicaakdanhinjdeammmilcgefonfh) | Resize the browser window to emulate various screen resolutions. |
 | [Window Resizer](https://addons.mozilla.org/en-US/firefox/addon/window-resizer-webextension/) | Resize browser window to predefined dimensions |
 
 ## Tutorial Channels — Graphic Design
@@ -224,8 +220,7 @@
 | Resource | Description |
 | :--- | :--- |
 | [affinity.serif.com](https://affinity.serif.com/en-us/learn/) | Official Affinity learning center with tutorials for Photo, Designer, and Publisher. |
-| [All3DP Pro](https://all3dp.com/pro/) | Premium 3D printing and manufacturing tutorials with practical project guides. |
-| [Classic Architect](https://www.instagram.com/classic_architect/?hl=en) | Instagram page with architecture and animation tutorial highlights. |
+| [Classic Architect](https://www.instagram.com/classic_architect/) | Instagram page with architecture and animation tutorial highlights. |
 | [design.tutsplus.com](https://design.tutsplus.com/tutorials/how-do-i-open-and-edit-a-template-in-indesign--cms-32251) | Tuts+ tutorial on opening and editing InDesign templates. |
 | [Edwin George Lutz -](https://openlibrary.org/authors/OL403381A/Edwin_George_Lutz) | Open Library author page for classic drawing and animation books. |
 | [helpx.adobe.com](https://helpx.adobe.com/indesign/using/files-templates.html) | Adobe guide to using InDesign templates and managing document files. |
@@ -234,7 +229,6 @@
 | [rubenstomdesign.com](https://rubenstomdesign.com/blogs/news/mastering-indesign-templates-everything-you-need-to-know-to-start-designing) | Blog post with practical guidance for mastering InDesign templates. |
 | [storyblocks.com](https://www.storyblocks.com/resources/tutorials/create-video-mockup-designs) | Tutorial for creating video mockups using Storyblocks footage and templates. |
 | [UX/UI design tutorials - Uxcel](https://app.uxcel.com/tutorials) | Interactive UX/UI tutorials covering design fundamentals, typography, and workflow. |
-| [youtube.com](https://www.youtube.com/results?search_query=Blueprint+Effect+in+Adobe+Photoshop) | YouTube search for Photoshop blueprint effect tutorials and design workflow videos. |
 | [Dave Clark](https://www.youtube.com/@Afraid2Sleep) | YouTube channel featuring long-form design and creative discussions. |
 | [Paint Coach](https://www.youtube.com/@paintcoach) | YouTube channel with digital art tutorials and painting instruction. |
 | [Sketch Daily](https://www.sketchdaily.net/) | Daily sketch practice website with timed figure drawing sessions. |
