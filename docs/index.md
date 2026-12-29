@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Design Resources"
   text: "A curated collection for creatives."
-  tagline: "3,900+ hand-picked tools, assets, and references for designers and developers — all in one place."
+  tagline: "3,500+ tools, assets, and references for designers and developers, collected and shared by the community."
   image:
     src: /logo.png
     alt: Design Resources
@@ -14,7 +14,7 @@ hero:
       link: /top-hubs
     - theme: alt
       text: Browse All Categories
-      link: /design-inspiration
+      link: "#categories"
 
 features:
   - icon: '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>'

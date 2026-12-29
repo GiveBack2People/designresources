@@ -2,23 +2,24 @@
   <div v-if="hasTables" class="resource-filter-container">
     <div class="filter-header">
       <div class="search-box">
-        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
         <input
           v-model="searchQuery"
           type="text"
-          placeholder="Filter resources on this page by name, keyword, or tag..."
+          placeholder="Filter this page..."
+          aria-label="Filter resources on this page"
           class="filter-input"
           @input="applyFilter"
         />
-        <button v-if="searchQuery" class="clear-btn" @click="clearSearch" title="Clear search">
+        <button v-if="searchQuery" class="clear-btn" @click="clearText" aria-label="Clear text" title="Clear text">
           ✕
         </button>
       </div>
 
-      <div class="filter-stats">
+      <div class="filter-stats" role="status">
         <span class="count-badge">
           Showing <strong>{{ visibleRows }}</strong> of {{ totalRows }} resources
         </span>
@@ -26,11 +27,12 @@
     </div>
 
     <!-- Page-Aware Quick Filter Pills -->
-    <div class="filter-pills">
+    <div v-if="currentTags.length > 1" class="filter-pills" role="group" aria-label="Quick filters">
       <button
         v-for="tag in currentTags"
         :key="tag"
         :class="['tag-pill', { active: activeTag === tag }]"
+        :aria-pressed="activeTag === tag"
         @click="selectTag(tag)"
       >
         {{ tag }}
@@ -39,23 +41,27 @@
 
     <!-- Empty State Feedback -->
     <div v-if="visibleRows === 0 && totalRows > 0" class="no-results-box">
-      <p>No resources found matching "<strong>{{ searchQuery }}</strong>"</p>
-      <button class="reset-filter-btn" @click="clearSearch">Reset Filter</button>
+      <p>
+        No resources found<template v-if="searchQuery"> matching "<strong>{{ searchQuery }}</strong>"</template><template v-if="activeTag !== 'All'"> in <strong>{{ activeTag }}</strong></template>
+      </p>
+      <button class="reset-filter-btn" @click="resetFilter">Reset Filter</button>
     </div>
   </div>
 </template>
 
 <script setup>
-import { ref, computed, onMounted, watch, nextTick } from 'vue'
+import { ref, onMounted, watch, nextTick } from 'vue'
 import { useRoute } from 'vitepress'
 
 const route = useRoute()
 const searchQuery = ref('')
 const activeTag = ref('All')
+const currentTags = ref([])
 const totalRows = ref(0)
 const visibleRows = ref(0)
 const hasTables = ref(false)
 
+// The filter only appears on the pages listed here.
 const pageTagMap = {
   'typography': ['All', 'Foundry', 'Bangla', 'Open Source', 'Variable', 'Pairing'],
   'colors-gradients': ['All', 'Palette', 'Gradient', 'Contrast', 'Generator', 'HEX'],
@@ -71,95 +77,108 @@ const pageTagMap = {
   'design-inspiration': ['All', 'Web', 'UI', 'Portfolios', 'Showcase', 'SaaS'],
   'graphic-brand-inspiration': ['All', 'Branding', 'Identity', 'Posters', 'Typography', 'Studio'],
   'spatial-product-inspiration': ['All', 'Architecture', 'Furniture', 'Lighting', 'Interior'],
-  'top-hubs': ['All', 'Free', 'Freemium', 'Ecosystem', 'Foundry']
+  'top-hubs': ['All', 'Free', 'Freemium', 'Ecosystem', 'Foundry'],
+  'design-addons': ['All', 'Brushes', 'Textures', 'Photoshop', 'Procreate', 'Affinity', 'Free'],
+  'vectors-illustrations': ['All', 'SVG', 'Illustrations', 'Patterns', 'Backgrounds', 'Open Source', 'Free']
 }
 
-const currentTags = computed(() => {
-  const currentKey = route.path.replace(/^\/|\.html$|\/$/g, '').split('/').pop() || ''
-  return pageTagMap[currentKey] || ['All', 'Free', 'Open Source', 'Figma', 'AI']
-})
+// Tags whose wording in the tables differs from the button label.
+const tagPatterns = {
+  'Free': /(?<!not )\bfree\b/i,
+  'Animated': /\banimat/i,
+  'Prototyping': /\bprototyp/i,
+  'Generative': /\bgenerat(ive|e|es|ed|ion)\b|\bAI\b/i,
+  'Accessibility': /\baccessib|\ba11y\b/i,
+  'Architecture': /\barchitect/i,
+  'Lighting': /\b(light|lights|lighting|lamps?|luminaires?)\b/i,
+  'Interior': /\binteriors?\b/i,
+  'High-Res': /\bhigh[\s-]*(res|resolution|quality)\b/i,
+  'Branding': /\bbrand(s|ing)?\b/i,
+  'Typography': /\b(typograph|typefaces?\b|fonts?\b)/i
+}
 
-function countAndInitTables() {
-  if (typeof window === 'undefined') return
+// Whole words only, so "AI" does not match "detail". Also accepts
+// singular/plural forms and "open-source" for "Open Source".
+function patternFor(tag) {
+  if (tagPatterns[tag]) return tagPatterns[tag]
+  const singular = tag.replace(/(?<=sh)es$|(?<=[a-z])s$/, '')
+  return new RegExp(`\\b${singular.replace(/[\s-]+/g, '[\\s-]*')}(e?s)?\\b`, 'i')
+}
+
+const getRows = () => [...document.querySelectorAll('.vp-doc table tbody tr')]
+
+// textContent runs cells together ("FigmaFreemium"), which breaks whole-word matching.
+const textOf = (row) => [...row.cells].map((cell) => cell.textContent).join(' ')
+
+function initPage() {
   nextTick(() => {
-    // Exclude home page and about pages without data tables
-    if (route.path === '/' || route.path.endsWith('/index.html')) {
-      hasTables.value = false
-      return
-    }
+    const pageKey = route.path.replace(/\.html$|\/$/g, '').split('/').pop()
+    const rows = pageKey in pageTagMap ? getRows() : []
+    hasTables.value = rows.length > 0
+    if (!rows.length) return
 
-    const rows = document.querySelectorAll('.vp-doc table tbody tr')
-    if (rows && rows.length > 0) {
-      hasTables.value = true
-      totalRows.value = rows.length
-      applyFilter()
-    } else {
-      hasTables.value = false
-    }
+    // Leave out any tag that has no results on this page.
+    currentTags.value = pageTagMap[pageKey].filter(
+      (tag) => tag === 'All' || rows.some((row) => patternFor(tag).test(textOf(row)))
+    )
+    totalRows.value = rows.length
+    applyFilter()
   })
 }
 
 function selectTag(tag) {
-  if (activeTag.value === tag) {
-    activeTag.value = 'All'
-    searchQuery.value = ''
-  } else {
-    activeTag.value = tag
-    searchQuery.value = tag === 'All' ? '' : tag
-  }
+  activeTag.value = activeTag.value === tag ? 'All' : tag
   applyFilter()
 }
 
-function clearSearch() {
+function clearText() {
   searchQuery.value = ''
-  activeTag.value = 'All'
   applyFilter()
+}
+
+function resetFilter() {
+  activeTag.value = 'All'
+  clearText()
 }
 
 function applyFilter() {
-  if (typeof window === 'undefined') return
-  const q = searchQuery.value.trim().toLowerCase()
-  const rows = document.querySelectorAll('.vp-doc table tbody tr')
+  const query = searchQuery.value.trim().toLowerCase()
+  const pattern = activeTag.value === 'All' ? null : patternFor(activeTag.value)
   let count = 0
 
-  rows.forEach((row) => {
-    const text = row.textContent.toLowerCase()
-    const matches = !q || text.includes(q)
-    if (matches) {
-      row.style.display = ''
-      count++
-    } else {
-      row.style.display = 'none'
-    }
-  })
+  for (const row of getRows()) {
+    const text = textOf(row)
+    const matches = text.toLowerCase().includes(query) && (!pattern || pattern.test(text))
+    row.style.display = matches ? '' : 'none'
+    if (matches) count++
+  }
 
-  // Hide empty tables if all their rows are hidden
-  const tables = document.querySelectorAll('.vp-doc table')
-  tables.forEach((table) => {
-    const tableVisibleRows = table.querySelectorAll('tbody tr:not([style*="display: none"])')
-    if (tableVisibleRows.length === 0 && q) {
-      table.style.display = 'none'
-    } else {
-      table.style.display = ''
-    }
-  })
+  // Hide tables whose rows are all hidden
+  for (const table of document.querySelectorAll('.vp-doc table')) {
+    const hasVisibleRow = table.querySelector('tbody tr:not([style*="display: none"])')
+    table.style.display = hasVisibleRow ? '' : 'none'
+  }
 
   visibleRows.value = count
 }
 
-onMounted(() => {
-  countAndInitTables()
-})
+onMounted(initPage)
 
 watch(() => route.path, () => {
   searchQuery.value = ''
   activeTag.value = 'All'
-  countAndInitTables()
+  initPage()
 })
 </script>
 
 <style scoped>
+/* Both shades keep white text above the 4.5:1 contrast minimum */
+.dark .resource-filter-container {
+  --filter-active-bg: var(--vp-c-brand-3);
+}
+
 .resource-filter-container {
+  --filter-active-bg: var(--vp-c-brand-1);
   margin: 1.5rem 0 2rem;
   padding: 1rem 1.25rem;
   background: var(--vp-c-bg-soft);
@@ -269,9 +288,9 @@ watch(() => route.path, () => {
 }
 
 .tag-pill.active {
-  background: var(--vp-c-brand-1);
-  border-color: var(--vp-c-brand-1);
-  color: #ffffff;
+  background: var(--filter-active-bg);
+  border-color: var(--filter-active-bg);
+  color: var(--vp-button-brand-text);
 }
 
 .no-results-box {
@@ -293,8 +312,8 @@ watch(() => route.path, () => {
   padding: 0.35rem 0.85rem;
   font-size: 0.85rem;
   font-weight: 500;
-  background: var(--vp-c-brand-1);
-  color: #ffffff;
+  background: var(--filter-active-bg);
+  color: var(--vp-button-brand-text);
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -309,6 +328,11 @@ watch(() => route.path, () => {
   .filter-header {
     flex-direction: column;
     align-items: stretch;
+  }
+
+  /* The 300px flex-basis would become a height in a column layout */
+  .search-box {
+    flex: none;
   }
 }
 </style>

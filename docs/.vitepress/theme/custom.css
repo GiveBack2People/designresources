@@ -411,3 +411,7 @@
   }
 }
 
+/* Homepage category grid, target of the "Browse All Categories" button */
+#categories {
+  scroll-margin-top: calc(var(--vp-nav-height) + 24px);
+}
