@@ -327,6 +327,7 @@
 | [Slant 3D](https://www.youtube.com/@slant3d) | YouTube channel focused on 3D printing, design tips, and additive manufacturing tutorials. |
 | [Smart Solid Nester](https://www.food4rhino.com/en/app/smartsolidnester-easy-3d-brep-flattening-nesting-cnc-and-laser-cutting-rhino-7-8?lang=en) | Rhino plugin for 3D BREP flattening and nesting for CNC and laser cutting. |
 | [Stability Spar 3D](https://huggingface.co/stabilityai/stable-point-aware-3d) | AI model by Stability AI that reconstructs textured 3D meshes from a single image in under a second. |
+| [STEP to STL](https://steptostl.online/) | Free online STEP/STP to STL converter with 3 mesh quality presets, interactive 3D preview, 30 MB file limit, and automatic temporary file cleanup (no login required). |
 | [STL Finder](https://www.stlfinder.com/) | Search engine for 3D printable STL files and digital models. |
 | [STL3D Pro](https://stl3d.pro/) | Website offering STL 3D model resources |
 | [Substance](https://www.adobe.com/products/substance3d/apps/sampler.html) | Adobe tool for capturing and converting real-world materials into 3D textures and smart materials. |
