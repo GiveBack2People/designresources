@@ -1,7 +1,7 @@
 name: 💡 Suggest a New Design Resource
 description: Recommend a high-quality free or open-source tool, asset, or reference.
 title: "Resource: [Resource Name]"
-labels: ["enhancement", "resource-submission"]
+labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
@@ -35,7 +35,9 @@ body:
       options:
         - "Top Global Hubs (docs/top-hubs.md)"
         - "Creative Marketplaces (docs/marketplaces.md)"
-        - "Design Inspiration (docs/design-inspiration.md)"
+        - "Web & UI Inspiration (docs/design-inspiration.md)"
+        - "Graphic & Brand Inspiration (docs/graphic-brand-inspiration.md)"
+        - "Spatial & Product Inspiration (docs/spatial-product-inspiration.md)"
         - "Stock Photos (docs/stock-photos.md)"
         - "Stock Video & Music (docs/stock-video-music.md)"
         - "Vectors & Illustrations (docs/vectors-illustrations.md)"
@@ -83,6 +85,6 @@ body:
           required: true
         - label: I searched existing docs to ensure this is not a duplicate.
           required: true
-        - label: This resource is not paid-only and does not distribute copyrighted/warez material.
+        - label: This resource has a free tier (or is an established marketplace) and does not distribute pirated material.
           required: true
 

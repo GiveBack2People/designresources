@@ -13,7 +13,7 @@ This hub is built on the shoulders of generous people who shared their knowledge
 
 ## 🤖 Curation & Ingestion Pipeline
 
-Compiling over **4000+ design resources** across various disparate sources is a monumental task. To handle this efficiently and keep the dataset clean, structured, and searchable:
+Compiling **thousands of design resources** across various disparate sources is a monumental task. To handle this efficiently and keep the dataset clean, structured, and searchable:
 
 * **Automated Python Scripts:** Custom Python automation was used to parse external markdown repositories, scrape crowd-sourced Google Sheets spreadsheets, and extract link metadata.
 * **AI Agent Structuring (Antigravity):** Agentic workflows cleaned, categorized, and deduplicated the raw links, converting them into uniform Markdown tables compatible with VitePress.

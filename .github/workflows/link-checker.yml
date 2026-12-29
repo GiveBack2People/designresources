@@ -10,41 +10,45 @@ permissions:
   contents: read
   issues: write
 
+concurrency:
+  group: link-checker
+
 jobs:
   link-checker:
     name: Check Markdown Links
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
 
-      - name: Run Lychee Link Checker
-        id: lychee
-        uses: lycheeverse/lychee-action@v2
+      - name: Setup Node
+        uses: actions/setup-node@v4
         with:
-          args: >-
-            --verbose
-            --no-progress
-            --accept 200,204,301,302,307,308
-            --exclude-mail
-            --exclude-all-private
-            --max-concurrency 8
-            --timeout 20
-            --retry-wait-time 5
-            docs/**/*.md
-          output: ./lychee/out.md
-          fail: false
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          node-version: 22
 
-      - name: Create Issue for Broken Links
-        if: steps.lychee.outputs.exit_code != 0 && steps.lychee.outputs.exit_code != '0'
-        run: |
-          if [ -s "./lychee/out.md" ]; then
-            gh issue create \
-              --title "🔗 Automated Link Health Report: Broken Links Detected" \
-              --body-file ./lychee/out.md \
-              --label "broken-link" || true
-          fi
+      - name: Check links
+        id: check
+        run: node scripts/check-links.mjs docs link-report.md
+
+      - name: Add report to run summary
+        run: cat link-report.md >> "$GITHUB_STEP_SUMMARY"
+
+      # Keeps one open issue up to date instead of opening a new one every week.
+      - name: Update the link report issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROBLEMS: ${{ steps.check.outputs.problems }}
+        run: |
+          gh label create broken-link --color d73a4a --description "Dead or hijacked link" --force
+          issue=$(gh issue list --state open --label broken-link --app github-actions --limit 1 --json number --jq '.[0].number // empty')
+
+          if [ "$PROBLEMS" -eq 0 ]; then
+            if [ -n "$issue" ]; then
+              gh issue close "$issue" --comment "The latest check found no dead or hijacked links."
+            fi
+          elif [ -n "$issue" ]; then
+            gh issue edit "$issue" --body-file link-report.issue.md
+          else
+            gh issue create --title "Link health report" --label broken-link --body-file link-report.issue.md
+          fi

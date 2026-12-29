@@ -9,18 +9,18 @@
 [![GitHub Issues](https://img.shields.io/github/issues/GiveBack2People/designresources?style=flat-square&color=FF5722)](https://github.com/GiveBack2People/designresources/issues)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
-Explore a curated collection of **4,000+ hand-picked design tools, assets, references, and frameworks** for graphic designers, UI/UX designers, developers, and creatives.
+Explore a community-built collection of **3,500+ design tools, assets, references, and frameworks** for graphic designers, UI/UX designers, developers, and creatives.
 
-**[Browse the Gorgeous Live Website](https://giveback2people.github.io/designresources/)**
+**[Browse the live website](https://giveback2people.github.io/designresources/)**
 
 ---
 
-## Features & Curation Categories
+## What's Inside
 
-We have transitioned from simple markdown lists to a high-speed, search-driven, production-grade **VitePress web app**! You can search or navigate across our curated sections:
+Browse by category, filter any page by keyword, or search the whole collection:
 
-* **[Top Global Hubs](https://giveback2people.github.io/designresources/top-hubs)** — The world's top 25 creative platforms (Figma, Canva, Magnific, Unsplash, Google Fonts).
-* **[Creative Marketplaces](https://giveback2people.github.io/designresources/marketplaces)** — Freemium powerhouses & elite subscription hubs (Envato Elements, Motion Array, Artlist).
+* **[Top Global Hubs](https://giveback2people.github.io/designresources/top-hubs)** — The world's leading creative platforms (Figma, Canva, Magnific, Unsplash, Google Fonts).
+* **[Creative Marketplaces](https://giveback2people.github.io/designresources/marketplaces)** — Freemium and subscription platforms (Envato Elements, Motion Array, Artlist).
 
 ### All Categories:
 1. **[Web & UI Inspiration](https://giveback2people.github.io/designresources/design-inspiration)** — Curated digital galleries, UI showcases, landing pages, and web awards.
@@ -60,40 +60,47 @@ Want to host or preview the website locally?
    ```bash
    npm run docs:dev
    ```
-   Open `http://localhost:5173` in your browser to view the interactive design resource platform!
+   Open `http://localhost:5173` in your browser.
+
+**Other commands:**
+
+| Command | What it does |
+| :--- | :--- |
+| `npm run docs:build` | Builds the site and catches broken pages. Run this before opening a pull request. |
+| `npm run docs:preview` | Serves the built site locally. |
+| `npm run check:entries` | Checks the resources you added for duplicates, tracking codes, search links, and paid-only wording. |
+| `npm run check:links` | Checks every link for dead pages and hijacked domains, and writes `link-report.md`. |
 
 ---
 
 ## How to Contribute
 
-This is a community-driven database! If you want to add high-quality links, update descriptions, or fix broken resources, please follow our **[Contribution Guidelines](docs/contributing.md)**. 
+Know a great resource, or found a broken link? Read the **[Contribution Guidelines](CONTRIBUTING.md)** or [open an issue](https://github.com/GiveBack2People/designresources/issues/new/choose).
+
+### Link Health
+
+A [weekly check](.github/workflows/link-checker.yml) looks for dead links and for domains that have been taken over by spam, and reports them in a GitHub issue. If you spot a bad link first, please report it.
 
 ---
 
 ## Credits & Methodology
 
-This database is built for the community. The visual composition and interactive elements are powered by:
-* **Canva** — Visual UI planning and floating 3D glassmorphism graphics design.
-* **Antigravity (by Google DeepMind)** — Intelligent agentic compilation, spreadsheet ingestion pipeline, and custom layouts.
+The collection started as a personal list of hand-picked resources. It grew through community pull requests and by importing other open lists, which are credited on the [Sources & Attribution](https://giveback2people.github.io/designresources/sources) page. Scripts and AI tools helped import, sort and deduplicate those entries, so not every one has been reviewed by hand.
 
-### Automated Curation Pipeline
-
-To compile and categorize over **4,000+ design resources** from external lists, crowd-sourced spreadsheets, and community submissions, we utilized automated Python ingestion scripts and AI agentic workflows. 
-* **Data Extraction & Ingestion:** Python scripts parsed large, unstructured markdown files and Google Sheets datasets.
-* **Categorization & Cleaning:** Links were automatically sorted, deduplicated, and formatted into clean Markdown tables for VitePress.
-* **Hybrid Maintenance:** This automated foundation allows our community contributors to focus on quality curation rather than formatting syntax.
+* **Canva**: visual design of the homepage graphic.
+* **Antigravity (by Google DeepMind)**: data import and site development.
 
 ### Our Contributors
 
-Many thanks to the incredible contributors who helped curate these links!
+Thank you to everyone who has helped build this collection.
 
 <a href="https://github.com/GiveBack2People/designresources/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=GiveBack2People/designresources" />
+  <img src="https://contrib.rocks/image?repo=GiveBack2People/designresources" alt="Contributors to Design Resources Hub" />
 </a>
 
 ---
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details. The license covers this repository only. Each linked resource has its own license, so check it before you use the resource.
 

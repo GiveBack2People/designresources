@@ -16,29 +16,21 @@
 | [Motion One](https://motion.dev/) | The smallest, fastest modern animation library for the web built on the Web Animations API. |
 | [Animation Methods](https://www.youtube.com/user/AnimationMethods/videos) | YouTube channel with game development and animation tutorials and resources |
 | [Chris Jones](https://www.youtube.com/@chrisjonestube/videos) | YouTube channel showcasing advanced Blender animation and realistic character modeling. |
-| [Collage Kit Constructor](https://videohive.net/item/collage-kit-constructor/35640397) | Collage Constructor |
-| [Envato](https://videohive.net/search/luts) | VideoHive marketplace search for LUT color grading presets for video editing software. |
 | [Firefly](https://firefly.adobe.com/generate/video) | Adobe's generative AI tool for creating videos from images and text prompts. |
 | [Jesus FC14](https://www.youtube.com/user/JesusFC14/videos) | YouTube channel featuring game development tutorials and animation content |
-| [Jitter](https://jitter.video/?noredir=1) | UI animations |
 | [Mix Kit](https://mixkit.co/free-sound-effects/) | Free sound effects library with categories including animals, nature, game sounds, and transitions. |
 | [Mixkit](https://mixkit.co/free-after-effects-templates/) | Free After Effects template library with titles, transitions, and motion graphics elements. |
 | [Mixkit](https://mixkit.co/free-davinci-resolve-templates/) | Free DaVinci Resolve templates including titles, transitions, and lower thirds |
 | [Mixkit](https://mixkit.co/free-premiere-pro-templates/transitions/) | Free Premiere Pro transition templates for video editing available on Mixkit. |
-| [Motion Elements](https://www.motionelements.com/search/video?price_range=-1) | Free stock video and motion graphics library with searchable content for video production. |
-| [Motion Pack](https://videohive.net/item/mopack/29918969?s_rank=6) | Premium motion graphics pack for After Effects with versatile animation elements and templates. |
-| [Moyo Studio](https://www.moyo-studio.com/products/?category=video) | Premium video mockup bundles for showcasing digital designs on devices with realistic motion. |
+| [Motion Elements](https://www.motionelements.com/free/stock-footage) | Free stock video footage from MotionElements. |
+| [Moyo Studio](https://www.moyo-studio.com/free-mockups/) | Free mockups from Moyo Studio. |
 | [Nitrozome](https://videohive.net/user/nitrozme) | VideoHive Power Elite author offering LUT color grading presets and video templates. |
 | [Render Ram](https://m.youtube.com/@RenderRam/videos) | YouTube channel featuring 3D rendering tutorials, CGI breakdowns, and motion design content for creators. |
 | [SAM 3D Meta AI](https://aidemos.meta.com/segment-anything/editor/segment-video) | Interactive demo of Meta's Segment Anything Model for AI-powered video object segmentation and tracking. |
 | [Step Fun](https://huggingface.co/stepfun-ai/stepvideo-ti2v) | Open-source text-driven image-to-video generation model with realistic motion and physics simulation. |
-| [Video Editors Studio](https://videoeditorstudio.com/) | Premium motion graphics template packs for DaVinci Resolve with titles, transitions, and effects |
-| [Video Hive](https://videohive.net/search/texture%20pack) | Marketplace for texture pack video effects, overlays, and motion graphics templates |
-| [Video Hive](https://videohive.net/category/after-effects-project-files) | Marketplace for premium After Effects templates, including openers, titles, logos, and broadcast packages. |
+| [Video Editors Studio](https://videoeditorstudio.com/#free-starter-pack) | Free starter pack of DaVinci Resolve templates. |
 | [Video Hive](https://videohive.net/category/premiere-pro-templates) | Marketplace for Premiere Pro templates including titles, transitions, and openers. |
 | [Video Hive](https://videohive.net/category/apple-motion-templates) | VideoHive category for Apple Motion templates and motion graphics projects |
-| [Video Motion](https://videomotion.store/store/) | Online store offering video templates, motion assets, and editing packs. |
-| [videohive.net](https://videohive.net/category/motion-graphics?term=vfx) | Marketplace for VFX motion graphics including transitions, overlays, and particle effects |
 | [videohive.net](https://videohive.net/category/davinci-resolve-templates) | Marketplace for DaVinci Resolve templates including Fusion compositions, titles, and effects |
 | [YWFT](https://www.youworkforthem.com/videos) | Marketplace for stock video clips and motion graphics with one-time license pricing |
 | [Beachfront B-Roll](https://www.beachfrontbroll.com) | Free stock video footage for any project. |
@@ -50,7 +42,6 @@
 | [HeyGen](https://www.heygen.com) | AI video creation platform with realistic AI avatars for presentations, marketing, and training content. |
 | [Kling AI](https://klingai.com) | Advanced AI video generation with realistic motion and physics, from Kuaishou Technology. |
 | [Life Of Vids](https://www.lifeofvids.com/) | Free video clips and loops |
-| [Loopvidz](https://stock.loopvidz.com/) | Free To Use Cinema graphs Created With VIMAGE App |
 | [Luma Dream Machine](https://lumalabs.ai/dream-machine) | Fast AI video generation from text and images with impressive quality and motion coherence. |
 | [Mazwai](https://mazwai.com) | Curated high-quality stock video footage for free use. |
 | [Motion Places](https://www.motionplaces.com) | Beautiful free stock video footage shot in various locations around the world. |
@@ -72,9 +63,7 @@
 | :--- | :--- |
 | [Adobe Animate](https://new.express.adobe.com/tools/animate-from-audio) | Free Adobe tool to generate animated characters from recorded audio. |
 | [Audio Jungle](https://audiojungle.net/) | Royalty-free music and sound effects marketplace on the Envato platform |
-| [Mr Horse](https://misterhorse.com/products/essential-sound-effects/3263) | Premium essential sound effects library for motion designers and video editors |
-| [Pixa Bay](https://pixabay.com/sound-effects/search/) | Large library of free, royalty-free sound effects for use in videos, games, and other projects. |
-| [r10's Audio Tools](https://www.r10.audio/#wave-designer) | Wave designer tool for creating and visualizing oscillator audio waveforms. |
+| [Pixa Bay](https://pixabay.com/sound-effects/) | Large library of free, royalty-free sound effects for use in videos, games, and other projects. |
 | [Tuto](https://beginnersapproach.com/davinci-resolve-free-sound-library/) | Tutorial and guide for accessing the free Fairlight sound library in DaVinci Resolve. |
 | [셀바이뮤직](https://www.sellbuymusic.com/) | Royalty-free background music and sound effects platform for video creators. |
 | [Artlist](https://artlist.io) | A music licensing platform offering high-quality, royalty-free music for creative projects. |
@@ -99,11 +88,9 @@
 | [Suno](https://suno.com) | AI music generation that creates full songs with vocals, lyrics, and instrumentation from text prompts. |
 | [TuneTank](https://www.tunetank.com/) | Offers free, high-quality royalty-free music for various creative projects. |
 | [Udio](https://www.udio.com) | Advanced AI music generator producing high-quality, genre-diverse tracks from text descriptions. |
-| [UI Sounds](https://uisounds.co/) | Hand-picked library of sound effects, chimes, and micro-interaction audio for user interfaces and mobile apps. |
 | [Unminus](https://www.unminus.com/) | Royalty-free music library cleared for YouTube and creative projects. |
 | [Upbeat](https://www.upbeat.io/) | Free music for creators, with an option to upgrade for no credit requirement. |
-| [YouTube Audio Library](https://www.youtube.com/audiolibrary/music) | Free music and sound effects for YouTube videos. |
-| [YouTube Creator Music](https://www.youtube.com/creators/music) | A vast library of free and paid music tracks and sound effects for YouTube videos. |
+| [YouTube Audio Library](https://support.google.com/youtube/answer/3376882) | Official guide to the free music and sound effects available to YouTube creators. |
 | [YouTube Studio Audio Library](https://www.youtube.com/audiolibrary) | Royalty-free audio library for downloadable music and sound effects. Cleared for YouTube monetization. |
 | [Cine Grain](https://www.cinegrain.com/) | Film grain overlays and cinematic video editing assets. |
 | [DaVinci Resolve - Fairlight](https://www.blackmagicdesign.com/products/davinciresolve/fairlight) | Professional digital audio workstation built into DaVinci Resolve for mixing, mastering, and sound design. |

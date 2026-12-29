@@ -45,7 +45,6 @@
 | :--- | :--- |
 | [Airship](https://github.com/0xnyn/airship) | Open-source visual editor built for Claude Code, Codex, and OpenCode. |
 | [Awesome Design Tools](https://github.com/goabstract/Awesome-Design-Tools) | Curated directory of professional UX/UI software, micro-interaction tools, and design system resources by GoAbstract. |
-| [Best Web Design Tools](https://bestwebdesigntools.com/web-design-tools) | Curated repository of modern web utilities, landing page templates, and design extensions. |
 | [Adobe Creative Cloud](https://www.adobe.com/creativecloud.html) | A collection of software for graphic design, video editing, web development, and photography. Key tools within the suite include Photoshop, Illustrator, InDesign, After Effects, and Premiere Pro. |
 | [Adobe Illustrator](https://www.adobe.com/products/illustrator.html) | The industry-standard vector graphics editor for logos, icons, typography, and complex illustrations. |
 | [Affinity Designer](https://affinity.serif.com/en-us/designer/) | A vector graphic design software alternative to Adobe Illustrator. It offers professional-grade features for illustration, UI design, and typography. |
@@ -74,7 +73,7 @@
 | [Polotno Studio](https://studio.polotno.com) | Free browser-based graphic design editor for social media posts, banners, and print materials. |
 | [Procreate](https://procreate.art/) | A digital painting app for iPad that's popular among illustrators and digital artists for its natural drawing experience and extensive brush library. |
 | [Sketch](https://www.sketch.com/) | A vector graphics editor specifically designed for user interface and user experience (UI/UX) design. It's known for its ease of use and robust features for designing digital interfaces. |
-| [Sketchable](https://www.sketchable.app) | Windows-optimized drawing app with excellent pen pressure support and customizable workspace. |
+| [Sketchable](https://apps.microsoft.com/detail/9nblggh5gvfz) | Windows-optimized drawing app with excellent pen pressure support and customizable workspace. |
 | [Tayasui Sketches](https://tayasui.com/sketches) | Realistic drawing app with watercolor, oil paint, and pencil tools that mimic real media. |
 | [Zeplin](https://zeplin.io/) | A collaboration tool for UI/UX designers and developers that streamlines the handoff process by providing design specs, assets, and code snippets directly from design files. |
 
@@ -100,8 +99,7 @@
 | [Draw.io](https://www.draw.io/) | Free online diagram editor tool |
 | [Excalidraw](https://excalidraw.com/) | Virtual whiteboard for sketching hand-drawn like diagrams |
 | [Fancy Border Radius](https://9elements.github.io/fancy-border-radius/full-control.html) | Eight values specifying border-radius in CSS ( border-radius generator ) |
-| [Faux](https://knutsynstad.com/fauxcode/) | Turn real code into faux code |
-| [Figen](https://figen.cc/) | Post Cover & Background Generator Tool |
+| [Faux](https://github.com/knutsynstad/faux-code-generator) | Turn real code into faux code |
 | [Figma](https://www.figma.com/graphic-design-tool/) | Online graphic design tool (Free & paid options) |
 | [Flex Malven](https://flexbox.malven.co/) | A flexbox grid cheatsheet to reference when working with flexbox |
 | [Fotor](https://www.fotor.com/) | Photo editor and design maker |
@@ -116,7 +114,6 @@
 | [Infogram](https://infogram.com/) | Create infograms |
 | [Jitter](https://jitter.video/) | Online tool to create motion graphics/design |
 | [JSONT](https://www.jsont.run/) | A simple and powerful online JSON formatting tool |
-| [Kodeshot](https://www.kodeshot.net/) | Convert your source code into nice pictures for your articles, tweets, messages, posts... |
 | [Lucidchart](https://www.lucidchart.com/pages/) | Diagramming and visualization tools that allows creating databases, flowcharts, boards, floor-maps, and much more. 3 multi-page documents on the free tier |
 | [MapInSeconds](https://mapinseconds.com/) | Simple way to visualize your data with a map |
 | [Mermaid](https://github.com/mermaid-js/mermaid) | renders Markdown-inspired text definitions to create and modify diagrams (like flowchart, sequence diagram, gantt, or user journey) dynamically. (FOSS) |
@@ -139,7 +136,6 @@
 | [RemoveBG](https://www.remove.bg/) | Remove image backgrounds |
 | [Scrollbar.app](https://scrollbar.app) | Simple online editor for creating custom CSS scrollbars |
 | [Shadow Palette Generator](https://www.joshwcomeau.com/shadow-palette/) | Create a set of lush, realistic CSS shadows. |
-| [Slickr](https://slickr.vercel.app/) | A tool for designing cover image for your blog. |
 | [Smart Upscaler](https://icons8.com/upscaler) | Upscale images by 2-4x resolution (4 free) |
 | [SpriteSheet.dev](https://spritesheet.dev) | Free browser tools for packing images into sprite sheets, cutting sheets into frames, and converting GIFs to sheets and back. Runs locally with no sign-up. |
 | [TableConvert](https://tableconvert.com/) | Table Convert Online is a web-based tool to converts Excel, URL, HTML, Markdown table and CSV to Markdown table, CSV/TSV, JSON, XML, YAML, insert SQL, HTML, Excel and LaTeX table. |
@@ -177,7 +173,7 @@
 | [Colorpicker](https://colorpicker.fr) | Open Source colors software: Retrieve, manipulate and store your colors easily! |
 | [Darktable](https://www.darktable.org/) | Free & Open source photography workflow application and raw developer |
 | [Google Web Designer](https://webdesigner.withgoogle.com/) | Create engaging, interactive HTML5-based designs and motion graphics that can run on any device. |
-| [Inpixio photo Editor](https://www.inpixio.com/free-photo-editor) | Free Photo Editor: For windows only |
+| [Inpixio photo Editor](https://www.inpixio.com/) | AI-powered photo editor for quick, simple edits. |
 | [Origami Studio](https://origami.design) | Interactive interface design tool created by Facebook: For mac only |
 | [Pencil Project](https://pencil.evolus.vn/) | GUI prototyping software |
 | [Raw Therapee](https://rawtherapee.com/) | Cross-platform raw image processing program |
@@ -199,7 +195,6 @@
 | [MockFlow](https://www.mockflow.com) | Wireframing with built-in UI libraries, sitemaps, and style guide generation. |
 | [Mockplus](https://www.mockplus.com) | Rapid prototyping with 3000+ components and one-click export. Team collaboration features included. |
 | [Moqups](https://moqups.com) | All-in-one visual collaboration with wireframes, diagrams, and prototypes in one canvas. |
-| [Play](https://www.createwithplay.com/) | Native iOS design and interactive prototyping platform that uses SwiftUI to create genuine app interactions. |
 | [Principle](https://principleformac.com) | Timeline-based animation for macOS. Exports to video for Dribbble-ready presentations. |
 | [Proto.io](https://proto.io) | High-fidelity prototypes with device sensors, audio/video, and native-like interactions. |
 | [ProtoPie](https://www.protopie.io) | Sensor-based interactions without code — accelerometer, sound, and multi-device prototypes. |

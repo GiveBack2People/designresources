@@ -14,7 +14,7 @@ function getRoundedResourceCount(step = 50) {
       const lines = fs.readFileSync(path.join(docsDir, f), 'utf8').split('\n')
       for (const l of lines) {
         const trimmed = l.trim()
-        if (trimmed.startsWith('|') && trimmed.endsWith('|') && !trimmed.includes(':---') && !trimmed.toLowerCase().includes('| resource |') && !trimmed.toLowerCase().includes('| name |')) {
+        if (trimmed.startsWith('|') && trimmed.endsWith('|') && !trimmed.includes(':---') && !trimmed.toLowerCase().includes('| resource |') && !/^\| (name|platform|marketplace) \|/i.test(trimmed)) {
           total++
         }
       }
@@ -22,7 +22,7 @@ function getRoundedResourceCount(step = 50) {
     const rounded = Math.floor(total / step) * step
     return `${rounded.toLocaleString()}+`
   } catch {
-    return '3,900+'
+    return '3,500+'
   }
 }
 
@@ -31,7 +31,7 @@ const dynamicCount = getRoundedResourceCount(50)
 export default defineConfig({
   title: "Design Resources",
   base: '/designresources/',
-  description: `A curated collection of ${dynamicCount} hand-picked design resources, assets, and frameworks for graphic designers, UI/UX designers, developers, and creatives.`,
+  description: `A community-built collection of ${dynamicCount} design resources, assets, and frameworks for graphic designers, UI/UX designers, developers, and creatives.`,
   lang: 'en-US',
   cleanUrls: true,
   appearance: 'dark',
@@ -48,15 +48,15 @@ export default defineConfig({
     ['meta', { property: 'og:site_name', content: 'Design Resources Hub' }],
     ['meta', { property: 'og:image', content: 'https://giveback2people.github.io/designresources/og-image.png' }],
     ['meta', { property: 'og:url', content: 'https://giveback2people.github.io/designresources/' }],
-    ['meta', { property: 'og:description', content: `Curated collection of ${dynamicCount} hand-picked design tools, assets, and frameworks for creatives.` }],
+    ['meta', { property: 'og:description', content: `Community-built collection of ${dynamicCount} design tools, assets, and frameworks for creatives.` }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:title', content: 'Design Resources Hub | GiveBack2People' }],
-    ['meta', { name: 'twitter:description', content: `Curated collection of ${dynamicCount} hand-picked design tools, assets, and frameworks for creatives.` }],
+    ['meta', { name: 'twitter:description', content: `Community-built collection of ${dynamicCount} design tools, assets, and frameworks for creatives.` }],
     ['meta', { name: 'twitter:image', content: 'https://giveback2people.github.io/designresources/og-image.png' }]
   ],
   transformPageData(pageData) {
     if (pageData.relativePath === 'index.md' && pageData.frontmatter?.hero) {
-      pageData.frontmatter.hero.tagline = `${dynamicCount} hand-picked tools, assets, and references for designers and developers — all in one place.`
+      pageData.frontmatter.hero.tagline = `${dynamicCount} tools, assets, and references for designers and developers, collected and shared by the community.`
     }
   },
   themeConfig: {

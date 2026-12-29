@@ -14,7 +14,7 @@
 | :--- | :--- |
 | [Velvetyne Type Foundry](https://velvetyne.fr/) | French open-source foundry distributing experimental, quirky, and contemporary libre fonts. |
 | [Collletttivo](https://www.collletttivo.it/) | Open-source type foundry and collective designing high-character contemporary free typefaces. |
-| [Badass Libre Fonts](https://badasslibrefronts.com/) | Curated directory of libre and open-source fonts designed exclusively by women. |
+| [Badass Libre Fonts](https://www.design-research.be/by-womxn/) | Curated directory of libre and open-source fonts designed exclusively by women. |
 | [Open Foundry](https://open-foundry.com/) | Curated platform showcasing open-source typography with interactive variable font controls. |
 | [Dinamo Font Gauntlet](https://fontgauntlet.com/) | Browser-based variable font testing playground with animation, axes controls, and OpenType feature inspection. |
 | [Wakamai Fondue](https://wakamaifondue.com/) | "What can my font do?" tool to inspect OpenType features, glyph coverage, and font layout capabilities. |
@@ -26,18 +26,16 @@
 | [Alif Type](https://aliftype.com) | Type foundry that publishes downloadable open font files. |
 | [All Best Fonts](https://allbestfonts.com/) | Curated collection of high-quality free fonts for creative professionals. |
 | [All Free Fonts](https://www.allfreefonts.co/) | Browse over 15,000 free downloadable fonts sorted by style and category. |
-| [Alphabet Type](https://www.alphabet-type.com/tools/charset-checker/) | Check font character coverage, language support, and Unicode block compatibility. |
 | [Arabeyes Khotot](https://arabeyes.org/Khotot) | Project aimed at increasing the number of available Arabic free and open source fonts. |
 | [ATOM](https://atomtypelab.com) | Free browser app for experimental typography with particle effects and kinetic animations. |
 | [Awwwards](https://www.awwwards.com/awwwards/collections/free-fonts/) | Handpicked free fonts curated by the Awwwards web design community. |
 | [Az Fonts](https://ru.azfonts.net/) | Russian font archive for Cyrillic typefaces and Russian-language fonts. |
-| [Befonts](https://befonts.com/?filter=commercial) | Discover high-quality free fonts for personal and commercial design projects. |
 | [Behance](https://www.behance.net/galleries/graphic-design/typography) | Explore typography and lettering projects curated by Behance's creative community. |
 | [Birdfont](https://birdfont.org/) | A free, open-source font editor for creating TTF, OTF, and SVG fonts. |
 | [Booth](https://booth.pm/ja/browse/%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%83%BB%E6%9B%B8%E4%BD%93) | Japanese marketplace with fonts, typeface goods, and font design resources. |
 | [Briian](https://briian.com/290/free-fonts-download-2.html) | Guide to free Chinese font downloads and font resources. |
 | [Butterick's Practical Typography](https://practicaltypography.com/) | A comprehensive web-based guide to typography best practices by Matthew Butterick. |
-| [Byulmoa](https://byulmoa.com/article/%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9B%B9-%ED%8C%81/3/8826/?page=1) | Korean web font article with popular font resources and tips. |
+| [Byulmoa](https://byulmoa.com/article/%EC%9C%A0%EC%9A%A9%ED%95%9C-%EC%9B%B9-%ED%8C%81/3/8826/) | Korean web font article with popular font resources and tips. |
 | [Callifont](https://callifont.com/) | Korean font marketplace with previews and downloads. |
 | [Ch. Font Design](https://chinesefontdesign.com/) | Chinese font design resources and free font downloads. |
 | [Chinese Calligrapher](https://www.chinesecalligrapher.com/) | Chinese calligraphy font showcase with downloadable typefaces. |
@@ -50,8 +48,7 @@
 | [Deefont](https://www.deefont.com/) | Curated library of free and commercial fonts with category browsing and previews. |
 | [Design College](https://design-college.jp/freefont-mouhitsu/) | Japanese brush font roundup and calligraphy font resources. |
 | [Devanagari Font Testing Page](https://www.motaitalic.com/tools/devanagari-font-tester/) | Test and preview Devanagari fonts with full character set and language samples. |
-| [Diyiziti](https://www.diyiziti.com/?t=1) | Chinese font portal with free artistic and display fonts. |
-| [Dr Fonts](https://drfonts.com/) | Font portal offering a mix of free and premium downloads. |
+| [Diyiziti](https://www.diyiziti.com/) | Chinese font portal with free artistic and display fonts. |
 | [Ek Type](https://ektype.in) | Free and open-source font families available for download. |
 | [Ekushey](https://ekushey.org) | Free Bangla fonts available for download from Ekushey. |
 | [Emfont](https://font.emtech.cc) | Open-source project for using Chinese fonts on the web. |
@@ -60,23 +57,20 @@
 | [FontAlternatives](https://fontalternatives.com) | Directory of free open-source alternatives to premium fonts. |
 | [FontGoggles](https://fontgoggles.org) | Free desktop app for inspecting OpenType and variable fonts. |
 | [Fonts in use](https://fontsinuse.com/) | Real-world usage examples of the LL Akkurat typeface. |
-| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625434351701/) | Vintage typography image collection on Flickr. |
-| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625356311721) | Vintage typography image collection on Flickr. |
-| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625552848034/) | Vintage typography image collection on Flickr. |
+| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625434351701/) | French sign painter's lettering album from 1882. |
+| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625356311721) | Vintage French alphabet game. |
+| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157625552848034/) | French lettering guide for sign painters, around 1900. |
 | [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157622554064131) | Vintage typography image collection on Flickr. |
-| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157622721418036/) | Vintage typography image collection on Flickr. |
+| [flickr.com](https://www.flickr.com/photos/taffeta/albums/72157622721418036/) | French book of alphabets to draw, from 1951. |
 | [flickr.com](https://www.flickr.com/photos/stewf/albums/72157672536589760/) | Vintage typography image collection on Flickr. |
-| [Font Awesome](https://fontawesome.com/search?o=r&m=free) | The world's most popular icon library and toolkit, with free and pro icon sets. |
 | [Font Brief](https://www.fontbrief.com/fontbrief) | Generate font pairing suggestions by describing the personality or mood you need. |
 | [Font Bros](https://www.fontbros.com/) | Fast font downloads and easy licensing for designers. |
 | [Font Bundles](https://fontbundles.net/free-fonts) | Free and premium font bundles with commercial licenses for designers. |
 | [Font Catalogue](https://fontcatalog.ru/) | Russian font catalog with Cyrillic and display fonts. |
-| [Font Chinaz](https://font.chi/) | Chinese font directory with free download links and previews. |
 | [Font Collector](https://www.font-collector.com/) | Collect, organize, and preview your favorite fonts in one place. |
-| [Font Finder](https://chromewebstore.google.com/detail/font-finder/bhiichidigehdgphoambhjbekalahgha) | Chrome Extensions |
+| [Font Finder](https://chromewebstore.google.com/detail/font-finder/bhiichidigehdgphoambhjbekalahgha) | Chrome extension that identifies fonts on a web page. |
 | [Font Finder](https://fontfinder.online/) | Identify fonts used on any website by hovering over text. |
 | [Font Freak](https://www.fontfreak.com/) | Archive of free fonts covering various styles and categories for download. |
-| [Font interceptor](https://fontinterceptor.mschfmag.com/) | You can use to download any used font in a website. It will download it in WOFF, and then you use Cloud Converter to convert to OTF |
 | [Font Island](https://fontsisland.com/) | Font download portal with Cyrillic and international typefaces. |
 | [Font Labo](https://font-labo.com/hitsumou-font-matome/) | Japanese font roundup featuring brush and calligraphy fonts. |
 | [Font Library](https://fontlibrary.org/en) | A community-driven archive of open-source fonts for designers. |
@@ -89,7 +83,6 @@
 | [Font Storage](https://fontstorage.com/ru/) | Russian font hosting site with Cyrillic font downloads. |
 | [Font.Download](https://font.download/) | Download thousands of free fonts in a single, clean interface. |
 | [Font2s](https://font2s.com/) | Large collection of free fonts for personal and commercial use with preview tools. |
-| [FontDrop](https://fontdrop.info/?darkmode=true) | Upload a font and Get info, language support |
 | [Fontesk](https://fontesk.com/) | Curated directory of high-quality free fonts for professional designers. |
 | [Fontfont](https://fontfont.app/) | Font search and discovery platform for designers and brands. |
 | [Fontke](https://eng.fontke.com/) | Chinese font directory with free downloads and typeface previews. |
@@ -99,12 +92,12 @@
 | [Fonts in Movies](https://fontsinmovies.com/) | Discover what fonts are used in popular movies and film posters. |
 | [Fonts inspiration, combinations & similar fonts](https://maxibestof.one/typefaces) | Find font inspiration, explore combinations, and discover similar typefaces. |
 | [Fonts Knowledge - Google Fonts](https://fonts.google.com/knowledge) | Learn typography fundamentals with Google Fonts free educational resource. |
-| [Fonts Loader](https://fontsloader.com/types?sort=rait) | Russian font directory with popular Cyrillic typefaces. |
+| [Fonts Loader](https://fontsloader.com/) | Russian font directory with popular Cyrillic typefaces. |
 | [Fonts Mega 8](https://fonts.mega8.ru/) | Russian font archive with downloadable Cyrillic fonts. |
-| [Fonts Ninja](https://chromewebstore.google.com/detail/fonts-ninja/eljapbgkmlngdpckoiiibecpemleclhh?pli=1) | Chrome Extensions |
+| [Fonts Ninja](https://chromewebstore.google.com/detail/fonts-ninja/eljapbgkmlngdpckoiiibecpemleclhh) | Chrome extension for identifying and bookmarking web fonts. |
 | [Fonts Online](https://fonts-online.ru/) | Russian font marketplace with Cyrillic typefaces. |
 | [Fonts.net](https://www.fonts.net.cn/fonts-zh/tag-shouxie2-1.html) | Chinese font portal specializing in handwriting and display fonts. |
-| [Fontself Maker Plugin](https://www.fontself.com/store?source=alarkina) | Create fonts from images and vector artwork using a plugin. |
+| [Fontself Maker Plugin](https://www.fontself.com/store) | Create fonts from images and vector artwork using a plugin. |
 | [Fontshare](https://www.fontshare.com/pairs) | Free fonts service from the Indian Type Foundry (ITF), making quality fonts accessible to all. |
 | [Fontsniper](https://www.raycast.com/riomadeit/font-sniper) | Raycast extension for identifying fonts in Safari. |
 | [Fontstand](https://fontstand.com/) | Rent high-quality fonts by the month or buy them with a subscription model. |
@@ -120,7 +113,7 @@
 | [Good Free F](https://goodfreefonts.com/1492/) | Japanese brush and calligraphy font collection. |
 | [Google](https://fonts.google.com/noto/specimen/Noto+Sans+TC?subset=chinese-traditional) | Noto Sans Traditional Chinese specimen page on Google Fonts. |
 | [Google Font Pairing Inspiration for 2023](https://www.fontpair.co/all) | Explore curated Google Font pairings with visual examples and previews. |
-| [Google,](https://fonts.google.com/?subset=cyrillic&lang=orv_Cyrl) | Browse Google Fonts with Cyrillic language support. |
+| [Google,](https://fonts.google.com/?subset=cyrillic) | Browse Google Fonts with Cyrillic language support. |
 | [I Love Typography](https://ilovetypography.com/font-inspiration/) | A blog covering typography news, font inspiration, and design articles. |
 | [Identifont](https://www.identifont.com/index.html) | Identify unknown fonts by answering questions about their visual characteristics. |
 | [John Tool](https://www.johntool.com/free-chinese-font/) | Chinese font resource with free download tools and links. |
@@ -129,7 +122,7 @@
 | [Local Fonts](https://localfonts.eu/) | Local font marketplace and type foundry directory for designers. |
 | [Maniackers](https://mksd.jp/designfont.html) | Japanese font and lettering showcase from Maniackers. |
 | [Maoken](https://www.maoken.com/freefonts) | Chinese free font directory and typeface resources. |
-| [Mix Font](https://www.mixfont.com/Junge+Secular-One) | Experimentally mix and combine Google Fonts to discover unique pairings. |
+| [Mix Font](https://www.mixfont.com/) | AI font generator for creating custom typefaces. |
 | [Mockup Font Preview Editor - TyFont](https://tyfont.com/mockup-font) | Preview and test fonts on realistic mockups before downloading. |
 | [Mrmad](https://mrmad.com.tw/free-chinese-font) | Chinese font resource site offering free type downloads. |
 | [My Font Lib](https://myfontlib.com/) | Community-driven platform for discovering and downloading free fonts. |
@@ -154,7 +147,7 @@
 | [Sankou](https://sankoufont.com/category/calligraphy/) | Japanese brush and calligraphy font collection. |
 | [Sankou!](https://sankoufont.com/) | Japanese font search site focusing on commercial and free fonts. |
 | [Sentyfont](https://www.sentyfont.com/sentywennew.htm) | Chinese font foundry offering traditional and display typefaces. |
-| [Shriftovik](https://shriftovik.com/catalog) | Russian font catalog specializing in Cyrillic typefaces. |
+| [Shriftovik](https://shriftovik.com/) | Russian font catalog specializing in Cyrillic typefaces. |
 | [Tetris Font](https://erikdemaine.org/fonts/tetris/) | A playful font based on Tetris block shapes and geometric forms. |
 | [Text Fonts](https://textfonts.net/text-effects) | Create stylish text effects and fancy typography for social media and designs. |
 | [The Font Squirrel Matcherator](https://www.fontsquirrel.com/matcherator) | Upload an image to identify fonts using Font Squirrel font recognition tool. |
@@ -168,7 +161,7 @@
 | [Variable Fonts](https://v-fonts.com/) | Showcase and directory of variable font technology and available typefaces. |
 | [Web Fonts](https://www.onlinewebfonts.com/fonts) | Browse and download thousands of web fonts for online and print use. |
 | [Wenyue](https://wenyue.cn/) | Chinese font foundry offering traditional and modern typefaces. |
-| [What Font](https://chromewebstore.google.com/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm?pli=1) | Chrome Extensions |
+| [What Font](https://chromewebstore.google.com/detail/whatfont/jabopobgcpjmedljpbcaablpmlmfcogm) | Chrome extension that shows a page's fonts when you hover. |
 | [What Font is](https://www.whatfontis.com/) | Upload an image to identify fonts with a large database of typefaces. |
 | [What The Google Font?](https://www.serbyte.net/what-the-google-font) | Find Google Fonts similar to your favorite typeface. |
 | [Wonder Font](https://wonderfont.ru/) | Russian Cyrillic font archive and typeface downloads. |
@@ -176,7 +169,7 @@
 | [Wumanzoo](https://wumanzoo.com/chinese-calligraphy-font-2/) | Chinese calligraphy font collection with free downloads. |
 | [X Cicero](https://xcicero.esad-gv.net/) | 20 fonts made by french design students |
 | [Yellow Images](https://yellowimages.com/graphic-design/category/fonts) | Font resource category for graphic design and typography. |
-| [ZCool](https://www.zcool.com.cn/search/content?word=%E5%85%8D%E8%B4%B9%E5%AD%97%E4%BD%93) | Chinese design community search for free fonts and typography work. |
+| [ZCool](https://www.zcool.com.cn/) | Chinese creative community with design work, articles, and font resources. |
 | [Zitijia](https://www.zitijia.com/) | Chinese font portal with free and commercial typeface offerings. |
 | [الخطوط العربية](https://www.arfonts.net/) | Arabic font archive with free downloads. |
 | [ฟอนต์.คอม](https://www.f0nt.com/) | Free Thai fonts download for personal and commercial use. |
@@ -219,14 +212,13 @@
 | [Golden Ratio](https://grtcalculator.com/) | Golden Ratio Typography Calculator |
 | [Google Fonts](https://fonts.google.com/) | Library of open-source fonts for use in your websites, apps, and documents. |
 | [Google Web Fonts Typographic Project](https://femmebot.github.io/google-type/) | A showcase of Google Fonts and their typographic features in use. |
-| [Google Webfonts Helper](https://google-webfonts-helper.herokuapp.com/fonts) | A Hassle-Free Way to Self-Host Google Fonts |
+| [Google Webfonts Helper](https://gwfh.mranftl.com/fonts) | A Hassle-Free Way to Self-Host Google Fonts |
 | [Just Free Fonts](https://justfreefonts.com/) | A hand-curated collection of freeware, open-source, and public domain fonts intended for commercial use |
 | [Leon Sans](https://github.com/cmiscm/leonsans/) | A geometric sans-serif typeface made with code |
 | [Lexend](https://www.lexend.com/) | A variable font empirically shown to significantly improve reading-proficiency |
 | [Lost Type Co-op](https://losttype.com) | Collaborative digital type foundry, distributing typefaces from designers around the world. |
 | [Malayalam Fonts](https://smc.org.in/fonts/) | Malayalam fonts for free which are maintained by Swathanthra Malayalam Computing(SMC) |
 | [Modern fluid typography editor](https://modern-fluid-typography.vercel.app/) | Fluid typography is a modern way of approaching responsive typography. |
-| [Pinspiry Fonts](https://pinspiry.com/fonts/) | Curates free and premium fonts for designers and creatives. |
 | [Rough Font Awesome](https://djamshed.github.io/rough-awesome-font/dist/) | When RoughJS meets Font Awesome |
 | [SFWin](https://github.com/blaisck/sfwin/) | San Francisco Fonts for Windows 10 and non-Apple Platform |
 | [The League of Moveable Type](https://www.theleagueofmoveabletype.com/) | An open-source font foundry focused on high-quality, free fonts for designers. |
@@ -240,8 +232,6 @@
 | [W Fonts](https://www.wfonts.com/) | Download Free fonts |
 
 ## Bangla Fonts
-
-<BanglaFontShowcase />
 
 | Resource | Description |
 | :--- | :--- |

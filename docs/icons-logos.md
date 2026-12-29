@@ -23,18 +23,14 @@
 | [Akar Icons](https://akaricons.com/) | Minimal open source SVG icon library with clean, rounded strokes. |
 | [Animated Icons](https://animatedicons.co/) | 4,000+ free high-quality animated icons available as Lottie, SVG & PNG. Customizable colors. |
 | [Basicons](https://basicons.xyz/) | Basic yet versatile SVG icon set for UI design. |
-| [Behance](https://www.behance.net/search/projects/?sort=appreciations&time=week&search=free%20icons) | Curated search results for free icon projects on Behance. |
 | [Bioicons](https://bioicons.com/) | Health Medical icons |
 | [Circum Icons](https://circumicons.com/icons) | 1,600+ consistent open source SVG icons with multiple formats. |
 | [CoolIcons](https://coolicons.cool/) | 1,320+ carefully designed line, duotone, and duocolor icons with customizable stroke. |
 | [Coreui](https://coreui.io/icons/) | Free SVG, JavaScript & Webfont icons with components for Angular, React, and Vue.js. |
 | [Creative Market](https://creativemarket.com/icons) | Marketplace for vector icons, illustrations, fonts, and design assets |
 | [Davooda](https://davooda.com/) | Digital Nomad Icons |
-| [Design Family Market](https://www.designfamilymarket.com/l/BDFM-tool-pixelated-SVG?layout=profile) | Online tool for creating pixelated SVG icons. |
-| [Digital Nomad Icons](https://digitalnomadicons.com/) | Lifestyle icon & emoji pack for digital nomads featuring travel-themed illustrations. |
-| [Doodlicons](https://doodlicons.com/) | Hand-drawn doodle-style icon set for creative projects. |
-| [Draw Kit](https://www.drawkit.com/search-results) | Library of 2D, 3D illustrations, icons and animations for designers |
-| [Dribbble](https://dribbble.com/search/free-icons) | Search results for free icon designs on Dribbble. |
+| [Design Family Market](https://www.designfamilymarket.com/l/BDFM-tool-pixelated-SVG) | Online tool for creating pixelated SVG icons. |
+| [Draw Kit](https://www.drawkit.com/) | Library of 2D, 3D illustrations, icons and animations for designers |
 | [Energy Icons](https://energyicons.com) | Open-source icon library for renewable energy and the energy transition. |
 | [Figma](https://www.figma.com/community/icons) | 6,900+ free icon sets & packs from the Figma community. |
 | [Flagpack](https://flagpack.xyz) | Open-source set of country flag icons for design tools and code. |
@@ -66,15 +62,13 @@
 | [Logo Designer](https://www.logo-designer.co/) | Logo design inspiration blog showcasing brand identity work. |
 | [Lordicon](https://lordicon.com/) | 43,900+ animated icons library with static and animated styles. |
 | [Lucide Animated](https://lucide-animated.com) | Free open-source library of animated React icons, licensed under MIT. |
-| [Majesticons](https://www.majesticons.com/) | 11,000+ premium hand-crafted icons in line, duotone, and solid styles. |
+| [Majesticons](https://majesticons.com/free-icons) | Free icons in line and solid styles from Majesticons. |
 | [Material Icons](https://petershaggynoble.github.io/MDI-Sandbox/extended/) | Extended preview of Material Design Icons from the MDI sandbox. |
 | [Material UI](https://materialui.co/icons) | Material Design icons browser with filled, outlined, rounded, sharp, and two-tone. |
-| [Mono Icons](https://icons.mono.company/) | Simple monochrome SVG icon set for UI design. |
-| [Iconfinder](https://www.iconfinder.com/search/3d-illustrations?price=free) | Millions of icons, illustrations, 3D, or stickers for your design projects. Created by independent designers. |
-| [Iconic World](https://www.iconic-world.com/directory) | Directory and archive celebrating iconic architecture, product silhouettes, and interior design. |
+| [Mono Icons](https://github.com/mono-company/mono-icons) | Simple monochrome SVG icon set for UI design. |
 | [Icons 8](https://icons8.com/l/3d-textures/) | Curated library of free 3D models, textures, and clay UI illustrations from Icons8. |
 | [Icons 8](https://icons8.com/music/) | Royalty-free background music and audio tracks for video creators and design prototypes. |
-| [My Crate](https://my.crate.as/?tag=Icon) | Curated marketplace for design assets including vector icons, fonts, and graphics |
+| [My Crate](https://crate.design/) | Curated marketplace for design assets including vector icons, fonts, and graphics |
 | [Obra Icons](https://icons.obra.studio/) | Clean, consistent UI icon set with 1047 MIT-licensed icons |
 | [Octicons](https://primer.style/octicons/) | GitHub's handcrafted, scalable icon set by Primer design system |
 | [OpenBridge Icon Pack - Figma](https://www.figma.com/community/file/1090382877028308801/openbridge-icon-pack) | Free icon pack available on Figma Community. |
@@ -88,15 +82,14 @@
 | [Shapefest](https://www.shapefest.com/#new) | Massive library of premium 3D illustrations and clay renders |
 | [Smashicons](https://smashicons.com/) | Professional icon packs for UI/UX design projects. |
 | [Svg Doodle icon](https://svgicon.net/) | Free hand-drawn SVG doodle icons in brush, arrow, circle, and abstract styles. |
-| [SVG Grabber](https://chromewebstore.google.com/detail/svg-grabber-get-all-the-s/eafjmnaiohflfhelegodfedimibnjpgp?hl=en) | Download SVG vector files from any website. |
+| [SVG Grabber](https://chromewebstore.google.com/detail/svg-grabber-get-all-the-s/eafjmnaiohflfhelegodfedimibnjpgp) | Download SVG vector files from any website. |
 | [Tech Icons](https://techicons.dev/) | 426+ SVG and PNG tech icons for programming languages, frameworks, and tools. |
-| [The Icon of](https://www.theiconof.com/search) | 1,100+ pixel perfect icons available for Figma, Sketch, XD, and more. |
+| [The Icon of](https://www.theiconof.com/) | 1,100+ pixel perfect icons available for Figma, Sketch, XD, and more. |
 | [The Noun Project](https://thenounproject.com/icons/) | Library of over 3 million icons and photos created by a global community |
 | [Vector Icons](https://vectoricons.net/designers) | Directory of vector icon designers and resources for finding icon sets |
 | [Vector Lab](https://thevectorlab.com/pages/graphics-and-logos) | Marketplace for vector graphics, logos and design resources |
 | [Vzy Icons](https://icons.vzy.co/) | Simple, clean SVG icon set for modern web design. |
 | [Warp SVG Online](https://pavellaptev.github.io/warp-svg/) | Online tool to warp and distort SVG files with mesh deformation. |
-| [Yellow Images](https://yellowimages.com/graphic-design/category/icons) | Marketplace for vector icons, mockups, fonts, and premium design resources |
 | [YWFT](https://www.youworkforthem.com/graphics/icons) | Marketplace for fonts, vector icons, graphics, and design assets from independent creators |
 | [Zwicon](https://www.zwicon.com/) | Handcrafted icon set with clean, consistent strokes. |
 | [3DICONS](https://3dicons.co) | Beautifully crafted open source 3D icons |
@@ -107,12 +100,11 @@
 | [Captain Icon](https://mariodelvalle.github.io/CaptainIconWeb/) | 350+ icons to empower mobile & web design. Available in EPS, PSD, PNG, SVG and Web Font. |
 | [Circum Icons](https://circumicons.com/) | Consistent open source icons as SVG for React, Vue and Svelte |
 | [Convertio](https://convertio.co/png-svg/) | Convert PNG files to SVG online & free. (One of the services provided by it.) |
-| [Cryptoicons](https://cryptoicons.co/) | A set of 430 crypto and fiat currency icons. Completely free. |
 | [CSS ICON](https://cssicon.space/) | Icon set made with pure css code, no dependencies, "grab and go" icons |
 | [css.gg](https://css.gg/) | 700+ Open-source CSS, SVG and Figma UI Icons Available in SVG Sprite, styled-components, NPM & API |
 | [Emoji Guide](https://emojiguide.org/) | The collection of 3300 emojis with their HTML codes for easy use. |
 | [Endless Icons](https://endlessicons.com/) | A website offering a number of free icons. Icons are tagged and also compressed into kits. |
-| [EOS Icons](https://icons.eosdesignsystem.com/) | A pixel-perfect, open source iconic font available as ligature and SVG. |
+| [EOS Icons](https://github.com/EOS-uiux-Solutions/eos-icons) | A pixel-perfect, open source iconic font available as ligature and SVG. |
 | [Eva Icons](https://akveo.github.io/eva-icons/#/) | Eva Icons is a pack of more than 480 beautifully crafted Open Source icons for common actions and items. |
 | [Evericons](https://www.figma.com/resources/assets/evericons-for-figma/) | Evericons is a big pack of over 460 free icons designed by Aleksey Popov. |
 | [Feather Icons](https://feathericons.com/) | Beautiful, customizable open source icons |
@@ -159,7 +151,6 @@
 | [SVG Repo](https://www.svgrepo.com/) | Download free SVG Vectors for commercial use. |
 | [System UIcons](https://systemuicons.com/) | 220+ icons in a growing collection. |
 | [Tabler Icons](https://tabler-icons.io/) | 3500+ highly customizable open source SVG icons with React, Preact, Vue, Svelte and SolidJS support |
-| [Teeny Icons](https://teenyicons.com/) | TeenyIcons is a set of icons in SVG format easy to use in HTML |
 | [Unicorn Icons](https://unicornicons.com) | 100+ customizable playful animated icons. Available in JSON and SVG format. |
 | [Unified icons](https://iconify.design/) | Thousands of icons, one unified framework. One library, over 40,000 vector icons. |
 | [UseAnimations](https://useanimations.com/) | Free Animated Icons in SVG and Json Format(for lottie) |
@@ -188,12 +179,9 @@
 | Resource | Description |
 | :--- | :--- |
 | [Favicomatic](https://favicomatic.com/) | Generate favicons of all the sizes and formats as well as the HTML code needed to support every possible browser or device |
-| [Favicon Generator](https://tools.dynamicdrive.com/favicon/) | Generate favicon ico files for your website |
 | [Favicon Generator](https://favicon.inbrowser.app/) | Generate website's favicon assets. SVG, maskable, image minified supported. Pure frontend. No privacy risk. Fast. |
 | [Favicon.cc](https://www.favicon.cc) | Draw a favicon online and browse through a library of favicons made by other users |
 | [Favicon.io](https://favicon.io/) | Generate a favicon from text, from an image, or from an emoji. Download in .ico and .png formats |
-| [FaviconForge](https://faviconforge.io/) | Very simple favicon generator. Download in .ico and .png formats |
-| [FaviFiles](https://favifiles.com/) | Generate pixel-perfect favicons for free in seconds |
 | [FontIcon](https://gauger.io/fonticon/) | Generate favicons and images from Font Awesome icons |
 | [Maskable.app Editor](https://maskable.app/editor/) | Generate maskable PWA icons based on your existing icon |
 | [RealFaviconGenerator](https://realfavicongenerator.net/) | Generate icons for all platforms (Windows, iOS, Android) |
@@ -212,7 +200,6 @@
 | [Line Awesome](https://icons8.com/line-awesome) | Swap in replacement of Font Awesome with modern line icons |
 | [Linea](https://linea.io/) | Linea: Featuring 750+ Free Icons |
 | [Material Design Iconic Font](https://zavoloklom.github.io/material-design-iconic-font/index.html) | Material design icon font |
-| [Material Icons](https://material.io/resources/icons/) | Material design icon library |
 | [Material Palette](https://www.materialpalette.com/icons) | Free to pick palettes, icons and colors for Material Design |
 | [Mobirise Icons](https://mobiriseicons.com/) | A free, open source set of 150 elegant, pixel-perfect linear icons, available as web icon font and SVG icons. |
 | [PaymentFont](https://github.com/AlexanderPoellmann/PaymentFont) | A sleek web font for payment operators and methods. Featuring 116 icons |
@@ -230,10 +217,8 @@
 | [Airbnb Lottie](https://airbnb.design/lottie) | A library that parses Adobe After Effects animations exported as JSON with Bodymovin and renders them natively on mobile and the web. |
 | [Animaticons](https://animaticons.co) | A set of high-resolution, animated GIF icons that you can customize. |
 | [Iconscout](https://iconscout.com/lotties) | A collection of free and premium Lottie animations for various design needs. |
-| [Lordicon](https://lordicon.com/free-icons) | Powerful animated icon library with 1000+ free and premium animated Lottie animations. |
 | [Lottie Animation Library](https://designmodo.com/animated-icons-lottie/) | A library of animated icons available in Lottie format, ideal for enhancing user interfaces. |
 | [LottieFiles](https://lottiefiles.com/featured) | Lottie's marketplace. |
 | [LottieFiles Community](https://lottiefiles.com/community) | A community-driven collection of free animations for various design projects. |
 | [MotionBox](https://motionbox.io) | Create, edit, and customize Lottie animations online for free. |
-| [MotionElements](https://www.motionelements.com) | Royalty-free Lottie animations for commercial use. |
 | [Rive](https://rive.app) | Create interactive animations that run anywhere — real-time state machines, events, and vector graphics for web, mobile, and games. |

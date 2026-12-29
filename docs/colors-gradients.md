@@ -11,24 +11,22 @@
 | [Mesh Gradient Generator](https://www.learnui.design/tools/mesh-gradient-generator.html) | Web-based tool for creating mesh gradients with noise and exporting SVGs for Figma. |
 | [Adobe Color](https://color.adobe.com/create/color-wheel) | Create color palettes, extract gradients from images, etc. |
 | [Adobe Color Stock](https://color.adobe.com/explore) | Discover current color trends in different industries from the creative communities on Behance and Adobe Stock |
-| [AI Palette](https://aipalette.online/) | AI-powered color palette generator based on visual themes, keywords, and images. |
 | [AnyGradient](https://anygradient.com) | Free generator for building gradients and exporting code with no sign-up. |
-| [Astra Vision](https://astra-vision.github.io/MaterialPalette/) | - Extract Textures from image |
-| [Blackout FX](https://www.blackout-fx.com/) | / Cinecolors / Creatopia |
+| [Material Palette (Astra Vision)](https://astra-vision.github.io/MaterialPalette/) | Research project that extracts PBR materials from a single image. |
+| [Blackout FX](https://www.blackout-fx.com/) | Video effects and assets for filmmakers. |
 | [Camilla Falsini](https://www.behance.net/camillafalsini) | Geometric, bold colors |
 | [Canva Color Wheel](https://www.canva.com/colors/color-wheel/) | Color wheel tool and palette generator for finding complementary, analogous, and triadic color schemes. |
-| [Chroma HEX/RGB Color Picker](https://chromewebstore.google.com/detail/chroma-eyedropper-color-p/pkgejkfioihnchalojepdkefnpejomgn?hl=en) | Chrome extension eyedropper and color picker for selecting colors from web pages. |
+| [Chroma HEX/RGB Color Picker](https://chromewebstore.google.com/detail/chroma-eyedropper-color-p/pkgejkfioihnchalojepdkefnpejomgn) | Chrome extension eyedropper and color picker for selecting colors from web pages. |
 | [CineColor](https://cinecolor.io/) | Professional LUT packs, film emulations, and color grading tools for filmmakers and video editors. |
 | [Color and Contrast](https://colorandcontrast.com/#/) | Accessibility-focused tool for checking color contrast ratios against WCAG standards. |
 | [Color Designer](https://colordesigner.io/) | Comprehensive color tools platform featuring a palette builder, gradient generator, color mixer, and converter. |
 | [Color Experts](https://www.colorexpertsbd.com/blog/best-youtube-channels-for-learning-photography-photo-editing/) | Youtube channels |
-| [Color Finale](https://colorfinale.com/) | Paid color grading plugin and toolset for Final Cut Pro. |
 | [Color Fizz](https://colorfizz.space/) | Interactive color palette exploration and harmony generator tool. |
 | [Color Game](https://color.method.ac/) | Interactive color matching game that trains your eye for hue, saturation, and color harmony perception. |
 | [Color Geo Guesser](https://color-geo-guesser.mohit.rocks/) | Color matching quiz game that tests your ability to identify and reproduce target colors. |
-| [Color Magic](https://colormagic.app/) | AI powered |
+| [Color Magic](https://colormagic.app/) | AI color palette generator. |
 | [Color Name](https://www.color-name.com/) | Get Color name of a HEX |
-| [Color Palette Pro](https://colorpalette.pro/?color=oklch%2842%25+0.32+186%29&paletteType=tri&paletteStyle=square&colorFormat=oklch&effects=0%2C0%2C0%2C0) | Interactive color palette synthesizer and color harmony generator. |
+| [Color Palette Pro](https://colorpalette.pro/) | Interactive color palette synthesizer and color harmony generator. |
 | [Color Palettes](https://colorpalettes.net/) | Curated photography-based color palettes with ready-to-use HEX and RGB codes. |
 | [Color Supply](https://colorsupplyyy.com/palettes) | Interactive color palette generator with a color wheel and visual previews on vector illustrations. |
 | [color-blend](https://meyerweb.com/eric/tools/color-blend) | intermediate colors between 2 or 3 colors |
@@ -36,16 +34,16 @@
 | [Colorfle](https://colorfle.com/) | Daily color guessing game inspired by Wordle where players identify mixed color compositions. |
 | [colorslurp.com](https://colorslurp.com/) | Color picker and palette manager for Mac and iOS with magnifier, contrast checker, and palette sync. |
 | [Colorsuite](https://colorsuite.app/) | Lightroom Preset Extractor |
-| [Colortime Lab](https://colortime.shop/) | Online store offering color palettes, design assets, and creative kits. |
+| [Colortime Lab](https://colortime.shop/product-category/all/freebies/) | Free mockups and design assets from Colortime. |
 | [Creatopia](https://creatopia.us/) | Creative studio providing design assets, color tools, and digital resources. |
 | [Design Index](https://www.designindex.xyz/colours) | Curated collection of color palettes, gradients, backgrounds, and design tools for creative projects. |
 | [Digital Color Fidget](https://petertdonahue.com/color-fidget.html) | Interactive browser-based tool for exploring and playing with digital color combinations. |
 | [Eva Design](https://colors.eva.design/) | Deep learning-powered color palette generator that creates harmonious color systems for UI design. |
-| [Figma](https://www.figma.com/community/shapes-colors/texture) | Figma Community tutorials and editable design resources for user interface and user experience workflows. |
+| [Figma](https://www.figma.com/community/shapes-colors/texture) | Figma Community texture files and plugins. |
 | [Figma Color meanings](https://www.figma.com/colors/) | Guide to color meanings, symbolism, and curated color palettes by Figma. |
 | [Found Color](https://foundcolor.co/) | Curated gallery of accidental color schemes extracted from real-world photography and architecture. |
 | [Google Arts Experiments (Find art from palette)](https://artsexperiments.withgoogle.com/artpalette/) | Upload or snap a photo to discover artworks matching your color palette from Google's cultural collections. |
-| [Halftones, Watercolors](https://designdell.com/?s=free&download_category=&submit=Search) | DesignDell offers tutorials and free resources for graphic designers covering halftones and watercolor techniques. |
+| [Halftones, Watercolors](https://designdell.com/) | DesignDell offers tutorials and free resources for graphic designers covering halftones and watercolor techniques. |
 | [Image Colorizer](https://huggingface.co/spaces/fffiloni/text-guided-image-colorization) | AI tool for text-guided colorization of black-and-white images. |
 | [Mindfully curated color palettes](https://access.mymind.com/colors) | Minimalist color palette combinations from mymind with one-click HEX copying. |
 | [Movies in color](https://moviesincolor.com/) | Color Palettes inspired by movie scenes Movies color palettes |
@@ -61,7 +59,7 @@
 | [Raw Color](https://www.rawcolor.nl/welcome/) | Eindhoven-based design studio working across graphic design, photography, and product design disciplines. |
 | [Relax](https://www.relaxdesign.it/it/sanitari-sys/sys-s/) | Italian bathroom design collection showcasing product colors and finishes. |
 | [Scheme Color](https://www.schemecolor.com/) | Thousands of color schemes and palettes created by artists with tools for gradient and palette generation. |
-| [Shape and Color](https://www.figma.com/community/shapes-colors?resource_type=mixed&editor_type=all&price=all&sort_by=all_time&creators=all) | Figma Community collection of shapes, color palettes, and UI assets. |
+| [Shape and Color](https://www.figma.com/community/shapes-colors) | Figma Community collection of shapes, color palettes, and UI assets. |
 | [Step Inside Colors World](https://colors.dopely.top/inside-colors/) | Dopely's color companion with tools for palette generation, color mixing, accessibility checking, and more. |
 | [Super Color Palette](https://supercolorpalette.com/) | Free color palette generator using hue, saturation, and lightness shifting with up to 24 colors. |
 | [Texture Pack](https://aescripts.com/fs-texture-palette/) | Collection of handmade animated and still textures plus animated shapes for After Effects. |
@@ -75,7 +73,6 @@
 | [Adobe Color](https://color.adobe.com/) | Create color schemes with the color wheel or browse thousands of color combinations. |
 | [Adobe Color](https://color.adobe.com/create) | Create color palettes, extract gradients from images, etc. |
 | [Adobe Trends](https://color.adobe.com/trends) | Discover current color trends in different industries from the creative communities on Behance and Adobe Stock |
-| [AiSeka](https://www.aiseka.com/) | Discover Created the best Color Palette & Color Tools. |
 | [BRAND PALETTES](https://brandpalettes.com/) | Logo Color Codes and Palettes |
 | [BrandColors](https://brandcolors.net/) | A collection of major brand color codes for easy reference and use in design projects. |
 | [Color Brewer 2](https://colorbrewer2.org/) | The original color palette generator, also supporting color blindness. Probably the scientifically best option. Also probably not the prettiest. |
@@ -106,7 +103,6 @@
 | [ColorsWall](https://colorswall.com/) | Place to store your color palettes and generate palette in one click |
 | [Colorzilla](https://www.colorzilla.com/) | A powerful online Photoshop-like CSS gradient editor |
 | [Colour Lovers](https://www.colourlovers.com/) | Creative community where people from around the world create and share colors, palettes, and patterns. |
-| [CombineCOLORS](https://combinecolors.com/) | Color mixing tool |
 | [coolbackgrounds generator](https://coolbackgrounds.io/) | Explore a beautifully curated selection of cool backgrounds that you can add to blogs, websites. |
 | [CoolHue](https://webkul.github.io/coolhue/) | Specializes in providing a wide range of beautiful gradient combinations for design inspiration. |
 | [Coolors](https://coolors.co/) | Generate color schemes and palettes. |
@@ -150,12 +146,10 @@
 | [Pigment by ShapeFactory](https://pigment.shapefactory.co/) | A tool for generating beautiful color palettes using gradient combinations and color harmonies. |
 | [Placeholder Contrast Checker](https://kit.chcbz.net/tools/wcag-placeholder-alpha-contrast-readback/) | Free browser tool that combines a CSS placeholder color's alpha with its computed opacity, composites it over an opaque field background, and checks the resulting contrast ratio. |
 | [Realtime Colors](https://www.realtimecolors.com) | Visualize your color palette on a real website template instantly — export to CSS variables. |
-| [Saruwakakun](https://saruwakakun.com/en/color-ideas) | The stunning color scheme for website & App Designs with previews |
 | [ShadeSwash](https://shadeswash.netlify.app/) | Quickly generate shades of any color |
 | [UI Colors](https://uicolors.app/create) | Tailwind CSS color palette generator |
 | [UI Gradients](https://uigradients.com/) | UI gradients color generator |
 | [UIColor Picker](https://uicolorpicker.com/) | A collection of UI Colors with hex codes available to be copied in just one click. |
-| [Veranda Color](https://verandacolor.com) | Browse color palettes made by other designers, generate and submit your own |
 | [Volume](https://www.volumecolor.io/) | 3D OKLCH color palette generator. |
 | [Web Gradients](https://webgradients.com/) | A free website to find good CSS gradients |
 
