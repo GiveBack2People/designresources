@@ -15,7 +15,7 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# Python & Scraper Scripts (Secret compilation)
+# Local import and cleanup scripts
 merge_resources.py
 merge_spreadsheets.py
 detect_readme.py
@@ -33,8 +33,18 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Raw source reference files (private ingestion inputs)
+# Raw source files used by the import scripts
 read1.md
 read2.md
 read3.md
-*.html
+/*.html
+
+# Local reports
+link-report*.md
+/AUDIT_REPORT.md
+
+# Environment and editor files
+.env
+.env.*
+.vscode/
+.idea/

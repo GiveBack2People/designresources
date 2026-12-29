@@ -8,7 +8,28 @@ concurrency:
   group: pr-${{ github.ref }}
   cancel-in-progress: true
 
+permissions:
+  contents: read
+
 jobs:
+  entries:
+    name: Check New Entries
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      # The checkout is the pull request merged into main, so HEAD^1 is main.
+      - name: Check added resources
+        run: node scripts/check-entries.mjs HEAD^1
+
   validate:
     name: Build & Verify VitePress Site
     runs-on: ubuntu-latest

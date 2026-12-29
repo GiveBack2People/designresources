@@ -29,6 +29,7 @@ Thank you for your interest in contributing! This is a community-driven design r
 5. **Verify Locally**
    ```bash
    npm install
+   npm run check:entries
    npm run docs:build
    ```
 
@@ -46,12 +47,14 @@ Thank you for your interest in contributing! This is a community-driven design r
 
 ## Guidelines
 
+Every pull request is checked automatically for duplicates, tracking codes, search links, and descriptions that sound paid-only. If the check fails, it shows which line to fix.
+
 - **Free or meaningful free tier (General Categories)** — resources in general categories must be 100% free, open source, or have a functional free tier. Paid-only tools in these sections will be declined.
-- **Creative Marketplaces Exception** — paid-only resources belong strictly in `docs/marketplaces.md` and must be established, recognized, top-tier platforms (e.g., Envato Elements, Motion Array, Artlist). Personal storefronts, newly created sites, or unvetted commercial listings will be declined.
+- **Creative Marketplaces Exception** — paid-only resources belong strictly in [Creative Marketplaces](https://giveback2people.github.io/designresources/marketplaces) (`docs/marketplaces.md`) and must be established, recognized, top-tier platforms (e.g., Envato Elements, Motion Array, Artlist). Personal storefronts, newly created sites, or unvetted commercial listings will be declined.
 - **Working HTTPS links only** — verify the site is live before submitting
-- **Accurate, objective descriptions** — no marketing hype or tracking parameters
+- **Accurate, objective descriptions** — no marketing hype, affiliate links or tracking parameters
 - **No duplicates or raw search queries** — link to the main tool/platform rather than fragmented search URLs
-- **No piracy, warez, or Telegram channels** — only legitimate, sanctioned resources
+- **No piracy, warez, or Telegram channels** — only legitimate, sanctioned resources. This includes sites that re-upload paid assets for free and tools for ripping fonts or files from other websites
 
 ---
 

@@ -1,7 +1,7 @@
-name: 🔗 Report a Broken or Dead Link
-description: Notify maintainers about a 404, expired domain, or unreachable resource.
+name: 🔗 Report a Broken or Hijacked Link
+description: Report a 404, an expired domain, or a site that now shows spam.
 title: "Broken Link: [Resource Name or Domain]"
-labels: ["bug", "dead-link"]
+labels: ["broken-link"]
 body:
   - type: markdown
     attributes:
@@ -30,7 +30,11 @@ body:
       label: Page Found On
       description: Which documentation page contains this link?
       options:
+        - "docs/top-hubs.md"
+        - "docs/marketplaces.md"
         - "docs/design-inspiration.md"
+        - "docs/graphic-brand-inspiration.md"
+        - "docs/spatial-product-inspiration.md"
         - "docs/stock-photos.md"
         - "docs/stock-video-music.md"
         - "docs/vectors-illustrations.md"
