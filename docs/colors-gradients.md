@@ -148,6 +148,7 @@
 | [Paletton](https://paletton.com/) | Color scheme designer with various tools to generate color combinations. |
 | [Palettte App](https://palettte.app) | Build smooth color schemes that flow from one color to another. |
 | [Pigment by ShapeFactory](https://pigment.shapefactory.co/) | A tool for generating beautiful color palettes using gradient combinations and color harmonies. |
+| [Placeholder Contrast Checker](https://kit.chcbz.net/tools/wcag-placeholder-alpha-contrast-readback/) | Free browser tool that combines a CSS placeholder color's alpha with its computed opacity, composites it over an opaque field background, and checks the resulting contrast ratio. |
 | [Realtime Colors](https://www.realtimecolors.com) | Visualize your color palette on a real website template instantly — export to CSS variables. |
 | [Saruwakakun](https://saruwakakun.com/en/color-ideas) | The stunning color scheme for website & App Designs with previews |
 | [ShadeSwash](https://shadeswash.netlify.app/) | Quickly generate shades of any color |
