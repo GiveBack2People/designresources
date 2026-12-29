@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/public/og-image.png" alt="Design Resources Hub Banner" width="100%" />
-</p>
-
 # Design Resources Hub
 
 [![Deploy VitePress site to Pages](https://github.com/GiveBack2People/designresources/actions/workflows/deploy.yml/badge.svg)](https://github.com/GiveBack2People/designresources/actions/workflows/deploy.yml)
