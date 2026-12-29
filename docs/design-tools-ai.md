@@ -139,6 +139,7 @@
 | [Shadow Palette Generator](https://www.joshwcomeau.com/shadow-palette/) | Create a set of lush, realistic CSS shadows. |
 | [Slickr](https://slickr.vercel.app/) | A tool for designing cover image for your blog. |
 | [Smart Upscaler](https://icons8.com/upscaler) | Upscale images by 2-4x resolution (4 free) |
+| [SpriteSheet.dev](https://spritesheet.dev) | Free browser tools for packing images into sprite sheets, cutting sheets into frames, and converting GIFs to sheets and back. Runs locally with no sign-up. |
 | [TableConvert](https://tableconvert.com/) | Table Convert Online is a web-based tool to converts Excel, URL, HTML, Markdown table and CSV to Markdown table, CSV/TSV, JSON, XML, YAML, insert SQL, HTML, Excel and LaTeX table. |
 | [Taler](https://www.taler.app/) | Create social media banner designs in minutes from hundreds of customizable templates |
 | [Trace](https://stickermule.com/trace) | Instantly remove the background from your photos |
